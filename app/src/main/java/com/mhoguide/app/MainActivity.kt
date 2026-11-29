@@ -6,6 +6,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.BorderStroke
@@ -89,7 +90,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun BuildsScreen(builds: List<Build>, prefs: SharedPreferences) {
+fun BuildsList(builds: List<Build>, prefs: SharedPreferences, onOpen: (Build) -> Unit) {
     var weapon by remember { mutableStateOf<String?>(null) }
     var element by remember { mutableStateOf<String?>(null) }
     var query by remember { mutableStateOf("") }
@@ -138,7 +139,7 @@ fun BuildsScreen(builds: List<Build>, prefs: SharedPreferences) {
             Text("No builds match. Try clearing a filter.", color = Color(0xFFB8B8C0))
         }
         items(shown, key = { it.name }) { b ->
-            BuildCard(b, b.name in favs) {
+            BuildCard(b, b.name in favs, { onOpen(b) }) {
                 if (b.name in favs) favs.remove(b.name) else favs.add(b.name)
                 prefs.edit().putStringSet("favs", favs.toSet()).apply()
             }
@@ -182,7 +183,7 @@ fun Pill(text: String, color: Color, selected: Boolean, icon: String?, onClick: 
 }
 
 @Composable
-fun BuildCard(b: Build, fav: Boolean, onFav: () -> Unit) {
+fun BuildCard(b: Build, fav: Boolean, onOpen: () -> Unit, onFav: () -> Unit) {
     var open by remember { mutableStateOf(false) }
     val accent = ELEMENT_COLOR[b.element] ?: Color(0xFF8E8E98)
     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).background(Card, RoundedCornerShape(18.dp))) {
@@ -206,6 +207,7 @@ fun BuildCard(b: Build, fav: Boolean, onFav: () -> Unit) {
                 Text(it, color = Color.White, fontSize = 13.sp,
                     modifier = Modifier.fillMaxWidth().background(Card2, RoundedCornerShape(10.dp)).padding(10.dp, 8.dp))
             }
+            Text("Open full guide ›", color = Gold, fontWeight = FontWeight.Bold, modifier = Modifier.clickable(onClick = onOpen))
             Text(if (open) "Hide tips ▲" else "Show tips & weapon ▼", color = Gold, fontWeight = FontWeight.Bold,
                 modifier = Modifier.clickable { open = !open })
             if (open) Text(b.note, color = Color(0xFFB8B8C0), fontSize = 13.sp, lineHeight = 19.sp)
@@ -243,7 +245,7 @@ fun Root(builds: List<Build>, weapons: List<Weapon>, armors: List<Armor>, skills
     Column(Modifier.fillMaxSize()) {
         Box(Modifier.weight(1f)) {
             when (tab) {
-                0 -> BuildsScreen(builds, prefs); 1 -> WeaponsScreen(weapons); 2 -> ArmorScreen(armors, armorSets)
+                0 -> BuildsScreen(builds, prefs, skills); 1 -> WeaponsScreen(weapons); 2 -> ArmorScreen(armors, armorSets)
                 3 -> SkillsScreen(skills); 4 -> VisagesScreen(visages); 5 -> MonstersScreen(monsters)
                 6 -> CharactersScreen(characters)
                 else -> BuddiesScreen(buddies)
@@ -663,5 +665,61 @@ fun BuddiesScreen(all: List<Buddy>) {
                 }
             }
         }
+    }
+}
+
+@Composable
+fun BuildsScreen(builds: List<Build>, prefs: SharedPreferences, skills: SkillData) {
+    var selected by remember { mutableStateOf<Build?>(null) }
+    val sel = selected
+    if (sel == null) BuildsList(builds, prefs) { selected = it }
+    else { BackHandler { selected = null }; BuildDetail(sel, skills) { selected = null } }
+}
+
+private val LV_RE = Regex("^(.*?)\\s+Lv\\.?\\s?(\\d+)")
+private val SET_RE = Regex("^(.*?)\\s*\\(set\\)")
+
+@Composable
+fun BuildDetail(b: Build, data: SkillData, onBack: () -> Unit) {
+    val accent = ELEMENT_COLOR[b.element] ?: Gold
+    LazyColumn(Modifier.fillMaxSize().statusBarsPadding(), contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 32.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item { Text("‹ Back to builds", color = Gold, fontWeight = FontWeight.Bold, modifier = Modifier.clickable(onClick = onBack).padding(vertical = 8.dp)) }
+        item {
+            Column(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(18.dp)).padding(18.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(b.name, fontSize = 22.sp, fontWeight = FontWeight.Black, color = Color.White)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    if (b.element in ELEMENTS) { AsyncImage(elementIcon(b.element), null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)) }
+                    Text("${b.element} · " + b.weapons.joinToString().replace("Any", "All weapons"), color = accent)
+                }
+            }
+        }
+        item { Label("ARMOR") }
+        items(b.armor.split(", ")) { piece ->
+            Text("▸ $piece", color = Color.White, modifier = Modifier.fillMaxWidth().background(Card, RoundedCornerShape(12.dp)).padding(12.dp))
+        }
+        item { Label("SKILLS AND WHAT THEY DO") }
+        items(b.skills) { raw -> SkillRow(raw, data) }
+        item { Label("TIPS") }
+        item { Text(b.note, color = Color(0xFFD8D8E0), fontSize = 14.sp, lineHeight = 21.sp,
+            modifier = Modifier.fillMaxWidth().background(Card, RoundedCornerShape(12.dp)).padding(14.dp)) }
+    }
+}
+
+@Composable
+fun SkillRow(raw: String, data: SkillData) {
+    val set = SET_RE.find(raw)
+    val lv = LV_RE.find(raw)
+    val (title, badge, effect) = when {
+        set != null -> { val n = set.groupValues[1]; val x = data.sets.firstOrNull { it.name.equals(n, true) }
+            Triple(n, "Set bonus", x?.let { "${it.bonus}: ${it.effect}" }) }
+        lv != null -> { val n = lv.groupValues[1]; val x = data.skills.firstOrNull { it.name.equals(n, true) }
+            Triple("$n Lv${lv.groupValues[2]}", x?.let { "max Lv${it.maxLevel}" } ?: "", x?.effect) }
+        else -> Triple(raw, "", null as String?)
+    }
+    Column(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(12.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Row { Text(title, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 14.sp)
+            if (badge.isNotBlank()) Text(badge, color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold) }
+        if (effect != null) Text(effect, color = Color(0xFFB8B8C0), fontSize = 13.sp)
     }
 }
