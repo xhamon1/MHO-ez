@@ -110,7 +110,7 @@
 {
 "name": "Ravinge",
 "tier": "A",
-"type": "Unknown",
+"type": "Support",
 "image": "49e9b995f5dd7c886cc9dcf0cb063e1e.png",
 "note": "Strong damage buffs from its Ultimate and support effect; can also support other adventurers.",
 "best": "",
@@ -182,7 +182,7 @@
 {
 "name": "Golden Bell",
 "tier": "B",
-"type": "Unknown",
+"type": "Support",
 "image": "e5d707259348ecf25b20f6ddf7df0844.png",
 "note": "Boosts stamina recovery and damage; can buff other adventurers.",
 "best": "",

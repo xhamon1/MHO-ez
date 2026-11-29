@@ -9,7 +9,32 @@
 "defense": 490,
 "elemental": 100,
 "how": "Standard Recruitment / Adventurer's Chronicles",
-"image": "277c2b6488f8e643d90924cfba3feb7a.png"
+"image": "277c2b6488f8e643d90924cfba3feb7a.png",
+"details": {
+"tiers": "Overall A · Attacker A · Reroll C · Offensive/Defensive Support C",
+"review": [
+"Skills grant Unwavering, so your attacks push through monster hits (watch your health).",
+"Parrying monster attacks with Skill 1 raises Fervor Level; at Level 3 you can use Fortifying Slash for big damage.",
+"The Ultimate (Blazing Fury) is pure damage with no Fervor effect, so use it as soon as it charges."
+],
+"passive": "With dragon specialization active, every 1% dragon damage bonus adds 0.2% damage (up to 22.5%). Above 1500 dragon attack, each extra 100 adds 2.5% damage.",
+"tips": [
+"Basic Attack and Skill 1 both raise Fervor Level, so build it first.",
+"Parry with Skill 1 to gain Fervor; at Level 3 go straight into Skill 3.",
+"Hold Skill 3 and take a hit mid-charge to cut the charge time (it triggers ferocity into True Fortifying Slash).",
+"Use the Ultimate when charged; a downed monster is the ideal time."
+],
+"insights": [
+"Fleeting Strike (30 pts): +40% dragon damage for 15s after an optimal-charge slash.",
+"Fatal Blow (30 pts): Fortifying Slash +30% skill damage, True Fortifying Slash +60%.",
+"Rampage (30 pts): heal when Skill 1's parry or Skill 3's ferocity hits; 0.5% of damage dealt becomes health (up to 40).",
+"Inferno: Battle Ready (30 pts): Ultimate damage +60%.",
+"Unyielding Roar (30 pts): after the Ultimate hits, charging starts at level 1 for 20s."
+],
+"buddies": "Daisho (motif Buddy, +21% dragon damage after a parry or ferocity). Alternative: Tidal Claw (party part-break efficiency).",
+"team": "Pyro + Keres (dragon buffer, easier part breaks) + Arkaya + Haze. Swap: Fated Adventurer (Great Sword).",
+"tier": "A"
+}
 },
 {
 "name": "Midori",
@@ -21,7 +46,17 @@
 "defense": 490,
 "elemental": 100,
 "how": "Limited Recruitment",
-"image": "9d1497be7cea177f0a21aca743a2121a.png"
+"image": "9d1497be7cea177f0a21aca743a2121a.png",
+"details": {
+"tier": "SS",
+"tiers": "Overall tier SS",
+"review": [
+"Moment of Insight, a perfect-timing input, is the best move for both offense and defense.",
+"The damage-focused Ultimate suits playing Midori as your main.",
+"The first hit of a special move counts as a dodge and raises the Spirit Gauge, so Perfect Evade plus the dodge window pushes damage even higher."
+],
+"team": "Midori + Ryunosuke + Fated Adventurer (Long Sword) + Haze. Fire team: Midori, Ryunosuke, Fated Adventurer (Great Sword), Haze."
+}
 },
 {
 "name": "Keres",
@@ -33,7 +68,16 @@
 "defense": 490,
 "elemental": 100,
 "how": "Standard Recruitment",
-"image": "12a98419be010ebfecf5586c86192438.png"
+"image": "12a98419be010ebfecf5586c86192438.png",
+"details": {
+"tier": "SS",
+"tiers": "Overall tier SS",
+"review": [
+"Spinning lunges deal high damage and stick to monsters well, especially in Demon Mode.",
+"Raises allies' Dragon damage as well as its own, so Dragon teammates benefit.",
+"Gains a lot from duplicates, and is strong against monsters weak to dragon such as most Elder Dragons."
+]
+}
 },
 {
 "name": "Haze",
@@ -45,7 +89,16 @@
 "defense": 490,
 "elemental": 100,
 "how": "Adventurers' Guild Shop",
-"image": "47f5a8ce3326ec59d6b59fe4cf19d449.jpg"
+"image": "47f5a8ce3326ec59d6b59fe4cf19d449.jpg",
+"details": {
+"tier": "S",
+"tiers": "Overall tier S",
+"review": [
+"Best all-round buffer: stacks Affinity and Elemental Critical Damage through the Ultimate and Squadmate Skill.",
+"Shines as a sub member thanks to powerful Squadmate Skills.",
+"Controlled, it keeps up flurries of attacks while canceling monster attacks. Obtainable through Adventurers' Guild events."
+]
+}
 },
 {
 "name": "Arkaya",
@@ -57,7 +110,16 @@
 "defense": 490,
 "elemental": 100,
 "how": "Standard Recruitment",
-"image": "21c5ee258e8939517b09a0dc879cb345.png"
+"image": "21c5ee258e8939517b09a0dc879cb345.png",
+"details": {
+"tier": "S",
+"tiers": "Overall tier S",
+"review": [
+"The Ultimate gives the party shields and an Affinity buff.",
+"Controlled, it balances damage and support as a Dragon attacker with charges, guards and Unwavering.",
+"Using Perfect Guard makes hunts smoother."
+]
+}
 },
 {
 "name": "Rhodes",
@@ -69,7 +131,16 @@
 "defense": 490,
 "elemental": 100,
 "how": "Standard Recruitment",
-"image": "2f27ad2ae451a139897535bab08a2204.png"
+"image": "2f27ad2ae451a139897535bab08a2204.png",
+"details": {
+"tier": "A",
+"tiers": "Overall tier A",
+"review": [
+"Spends Core Energy to deal big damage.",
+"Builds Steam Energy and converts it into Core Energy.",
+"Perfect Evade and counters remove openings."
+]
+}
 },
 {
 "name": "Pepper",
@@ -81,7 +152,16 @@
 "defense": 490,
 "elemental": 100,
 "how": "Standard Recruitment",
-"image": "0587e356a64cd6c2c6cf3177ce92b2db.png"
+"image": "0587e356a64cd6c2c6cf3177ce92b2db.png",
+"details": {
+"tier": "S",
+"tiers": "Overall tier S",
+"review": [
+"Strong support from the Ultimate (paralysis suppression) and passives.",
+"Long airtime keeps damage steady while dodging attacks in the air.",
+"Burst damage during openings is somewhat modest."
+]
+}
 },
 {
 "name": "Luka",
@@ -93,7 +173,16 @@
 "defense": 490,
 "elemental": 100,
 "how": "Standard Recruitment / Surging Lightning Event",
-"image": "9e4000429ded9c44b30801954d0d8b72.png"
+"image": "9e4000429ded9c44b30801954d0d8b72.png",
+"details": {
+"tier": "S",
+"tiers": "Overall tier S",
+"review": [
+"Piercing arrows deal high damage to large monsters (more hits the bigger the target).",
+"Step movement lets you dodge while fighting.",
+"Burst damage during openings is especially high; positioning matters."
+]
+}
 },
 {
 "name": "Luxheart",
@@ -105,7 +194,16 @@
 "defense": 490,
 "elemental": 71,
 "how": "Standard Recruitment / Rank Rush Event",
-"image": "acf40125ac8531df471d64c15aaa7799.png"
+"image": "acf40125ac8531df471d64c15aaa7799.png",
+"details": {
+"tier": "A",
+"tiers": "Overall tier A",
+"review": [
+"The Ultimate's flash leaves monsters dazed for a long time.",
+"Core Passive raises the damage dazed monsters take.",
+"Controlled, no charged attacks are needed, so a Great Sword user has few openings."
+]
+}
 },
 {
 "name": "Ryunosuke",
@@ -117,7 +215,16 @@
 "defense": 490,
 "elemental": 71,
 "how": "Standard Recruitment / Rank Rush Event",
-"image": "14dcb977934d9922a1d297a23f61c228.png"
+"image": "14dcb977934d9922a1d297a23f61c228.png",
+"details": {
+"tier": "B",
+"tiers": "Overall tier B",
+"review": [
+"The Ultimate boosts allies' Fire damage and nullifies status ailments.",
+"The Squadmate Skill can also cure ailments and heal.",
+"Controlled, it stacks buffs over time to enter an enhanced state."
+]
+}
 },
 {
 "name": "Raya",
@@ -129,7 +236,16 @@
 "defense": 490,
 "elemental": 71,
 "how": "Standard Recruitment",
-"image": "44bdfe618d56832ab23b27546f9224c8.png"
+"image": "44bdfe618d56832ab23b27546f9224c8.png",
+"details": {
+"tier": "B",
+"tiers": "Overall tier B",
+"review": [
+"The Ultimate sets a trap that binds monsters.",
+"In Demon Mode, more hits and mobility deliver high fire damage.",
+"Dodging with Skill 2 enables a powerful counter with Rising Whirling Dance."
+]
+}
 },
 {
 "name": "Ouyang Varen",
@@ -141,7 +257,16 @@
 "defense": 490,
 "elemental": 71,
 "how": "Standard Recruitment",
-"image": "43a43cfcf16d501ccb28ffdfb09811b0.png"
+"image": "43a43cfcf16d501ccb28ffdfb09811b0.png",
+"details": {
+"tier": "C",
+"tiers": "Overall tier C",
+"review": [
+"Perfect Guards and counters let you play safely.",
+"Build Sharpness for high damage with charges and counters.",
+"The Ultimate protects allies, useful solo and in multiplayer."
+]
+}
 },
 {
 "name": "Madelyn",
@@ -153,7 +278,16 @@
 "defense": 490,
 "elemental": 71,
 "how": "Standard Recruitment",
-"image": "7f066202ea8e4192737ab4032d52e86a.png"
+"image": "7f066202ea8e4192737ab4032d52e86a.png",
+"details": {
+"tier": "A",
+"tiers": "Overall tier A",
+"review": [
+"The Ultimate boosts the squad's damage and heals them.",
+"The Squadmate Skill greatly boosts allies' water damage.",
+"Controlled, long range and high mobility let you fight safely."
+]
+}
 },
 {
 "name": "Fated Adventurer (Great Sword)",
@@ -165,7 +299,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "B",
+"tiers": "Overall tier B",
+"review": [
+"Basic attacks chaining into True Charged Slash are powerful.",
+"Managing charges and using Perfect Guard boosts burst damage.",
+"The better you know each monster, the smoother hunts become."
+]
+}
 },
 {
 "name": "Fated Adventurer (Long Sword)",
@@ -177,7 +320,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "B",
+"tiers": "Overall tier B",
+"review": [
+"Powering up the Spirit Gauge leads to a high-damage Spirit Helm Breaker - Sever.",
+"Strong counters suit solo play.",
+"Excellent mobility and attack speed let you land many hits."
+]
+}
 },
 {
 "name": "Fated Adventurer (Dual Blades)",
@@ -189,7 +341,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "A",
+"tiers": "Overall tier A",
+"review": [
+"Fast Demon Mode combos deliver an overwhelming number of hits.",
+"Evasive attacks and spinning slashes let you attack on the move.",
+"Staying close to the enemy is somewhat difficult."
+]
+}
 },
 {
 "name": "Fated Adventurer (Lance)",
@@ -201,7 +362,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "B",
+"tiers": "Overall tier B",
+"review": [
+"Strong guarding and counters let you fight steadily.",
+"Dash Attack mobility keeps you on monsters.",
+"Power Guard blocks even strong attacks while you strike back."
+]
+}
 },
 {
 "name": "Fated Adventurer (Hammer)",
@@ -213,7 +383,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "A",
+"tiers": "Overall tier A",
+"review": [
+"Deals high damage while inducing stun and exhaustion.",
+"Turns charged attacks and Perfect Evades into counterattacks.",
+"The first Insight, Strike Frenzy, greatly boosts burst damage during openings."
+]
+}
 },
 {
 "name": "Fated Adventurer (Charge Blade)",
@@ -225,7 +404,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "A",
+"tiers": "Overall tier A",
+"review": [
+"Balances offense and defense: sword mode leaves no openings and axe mode hits hard.",
+"Mastering sword mode's Perfect Guard and guard points smooths hunts.",
+"In Power Axe Mode, axe attacks hit a wide area and are very strong against large monsters."
+]
+}
 },
 {
 "name": "Fated Adventurer (Heavy Bowgun)",
@@ -237,7 +425,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "SS",
+"tiers": "Overall tier SS",
+"review": [
+"Can use every ammo type, so it plays flexibly (tail severs, stuns).",
+"Special moves deal very high burst damage during openings (Wyvernheart).",
+"Auto-guard lets even beginners contribute; Heavy Bowgun is its only SS weapon class."
+]
+}
 },
 {
 "name": "Fated Adventurer (Bow)",
@@ -249,7 +446,16 @@
 "defense": 490,
 "elemental": 0,
 "how": "Your own adventurer",
-"image": "cd96695f67ffdcfebc7b72769dc6e810.png"
+"image": "cd96695f67ffdcfebc7b72769dc6e810.png",
+"details": {
+"tier": "A",
+"tiers": "Overall tier A",
+"review": [
+"Slide Shot gives high mobility.",
+"Can aim at weak points safely from a distance.",
+"Unlocking Insights makes it more comfortable to play."
+]
+}
 },
 {
 "name": "Freya",
@@ -261,7 +467,16 @@
 "defense": 490,
 "elemental": 100,
 "how": "Festival Recruitment",
-"image": "1f90476b408f5c2c78cbc1cc41180515.png"
+"image": "1f90476b408f5c2c78cbc1cc41180515.png",
+"details": {
+"tier": "SS",
+"tiers": "Overall tier SS",
+"review": [
+"Flame Dance and Dragonbreaker Slash hit very hard once Inner Flame is built up.",
+"The Ultimate topples the monster and keeps Inner Flame at max.",
+"The Squadmate Skill makes monsters take 15% more damage from all elements, so Freya helps even from the sub slot."
+]
+}
 },
 {
 "name": "Stylia",
@@ -273,6 +488,15 @@
 "defense": 490,
 "elemental": 100,
 "how": "Limited Recruitment",
-"image": "95c6e406fde04c5704cc1c82ef3e08bc.png"
+"image": "95c6e406fde04c5704cc1c82ef3e08bc.png",
+"details": {
+"tier": "SS",
+"tiers": "Overall tier SS",
+"review": [
+"The Ultimate gives the whole squad a strong all-element damage boost for 15s.",
+"An Insight adds Elemental Critical Damage for the squad, and more ice damage makes the boost bigger.",
+"Shines as a sub member rather than a main attacker."
+]
+}
 }
 ]

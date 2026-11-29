@@ -245,7 +245,7 @@ fun Root(builds: List<Build>, weapons: List<Weapon>, armors: List<Armor>, skills
     Column(Modifier.fillMaxSize()) {
         Box(Modifier.weight(1f)) {
             when (tab) {
-                0 -> BuildsScreen(builds, prefs, skills); 1 -> WeaponsScreen(weapons); 2 -> ArmorScreen(armors, armorSets)
+                0 -> BuildsScreen(builds, prefs, skills, weapons, visages); 1 -> WeaponsScreen(weapons); 2 -> ArmorScreen(armors, armorSets)
                 3 -> SkillsScreen(skills); 4 -> VisagesScreen(visages); 5 -> MonstersScreen(monsters)
                 6 -> CharactersScreen(characters)
                 else -> BuddiesScreen(buddies)
@@ -555,19 +555,20 @@ fun MonstersScreen(all: List<Monster>) {
 }
 
 data class Character(val name: String, val rarity: String, val weapon: String, val role: String, val element: String,
-                     val attack: Int, val defense: Int, val elemental: Int, val how: String, val image: String)
+                     val attack: Int, val defense: Int, val elemental: Int, val how: String, val image: String,
+                     val details: org.json.JSONObject? = null)
 
 fun loadCharacters(ctx: Context): List<Character> {
     val arr = JSONArray(ctx.assets.open("characters.json").bufferedReader().readText())
     return (0 until arr.length()).map {
         val o = arr.getJSONObject(it)
         Character(o.getString("name"), o.getString("rarity"), o.getString("weapon"), o.getString("role"), o.getString("element"),
-            o.getInt("attack"), o.getInt("defense"), o.getInt("elemental"), o.getString("how"), o.getString("image"))
+            o.getInt("attack"), o.getInt("defense"), o.getInt("elemental"), o.getString("how"), o.getString("image"), o.optJSONObject("details"))
     }
 }
 
 @Composable
-fun CharactersScreen(all: List<Character>) {
+fun CharactersList(all: List<Character>, onOpen: (Character) -> Unit) {
     var weapon by remember { mutableStateOf<String?>(null) }
     var role by remember { mutableStateOf<String?>(null) }
     var rarity by remember { mutableStateOf<String?>(null) }
@@ -589,7 +590,7 @@ fun CharactersScreen(all: List<Character>) {
         item { Text("${shown.size} adventurer(s)", color = Color(0xFF8E8E98), fontSize = 13.sp) }
         items(shown, key = { it.name }) { c ->
             val col = ELEMENT_COLOR[c.element] ?: Color(0xFF8E8E98)
-            Row(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(16.dp)).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(16.dp)).clickable { if (c.details != null) onOpen(c) }.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(64.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
                     AsyncImage(CDN + "img/" + c.image, c.name, Modifier.size(60.dp))
                 }
@@ -610,6 +611,7 @@ fun CharactersScreen(all: List<Character>) {
                         Text("  ATK ${c.attack}  DEF ${c.defense}" + if (c.elemental > 0) "  ELE ${c.elemental}" else "", color = Gold, fontSize = 12.sp)
                     }
                     Text(c.how, color = Color(0xFF8E8E98), fontSize = 11.sp)
+                    if (c.details != null) Text("Tier ${c.details.optString("tier")}  ·  Open guide ›", color = Gold, fontWeight = FontWeight.Bold, fontSize = 12.sp)
                 }
             }
         }
@@ -669,19 +671,24 @@ fun BuddiesScreen(all: List<Buddy>) {
 }
 
 @Composable
-fun BuildsScreen(builds: List<Build>, prefs: SharedPreferences, skills: SkillData) {
+fun BuildsScreen(builds: List<Build>, prefs: SharedPreferences, skills: SkillData, weapons: List<Weapon>, visages: VisageData) {
     var selected by remember { mutableStateOf<Build?>(null) }
     val sel = selected
     if (sel == null) BuildsList(builds, prefs) { selected = it }
-    else { BackHandler { selected = null }; BuildDetail(sel, skills) { selected = null } }
+    else { BackHandler { selected = null }; BuildDetail(sel, skills, weapons, visages) { selected = null } }
 }
 
 private val LV_RE = Regex("^(.*?)\\s+Lv\\.?\\s?(\\d+)")
 private val SET_RE = Regex("^(.*?)\\s*\\(set\\)")
 
 @Composable
-fun BuildDetail(b: Build, data: SkillData, onBack: () -> Unit) {
+fun BuildDetail(b: Build, data: SkillData, weapons: List<Weapon>, visages: VisageData, onBack: () -> Unit) {
     val accent = ELEMENT_COLOR[b.element] ?: Gold
+    val roman = Regex("\\s+[IVX]+$")
+    val weapon = Regex("Weapon: (.*?) \\(").find(b.note)?.groupValues?.get(1)?.let { n ->
+        weapons.firstOrNull { it.name.replace(roman, "").equals(n.replace(roman, ""), true) } }
+    val visage = Regex("Visage: (.*?) \\(").find(b.note)?.groupValues?.get(1)?.let { n ->
+        visages.visages.firstOrNull { it.name.equals(n, true) } }
     LazyColumn(Modifier.fillMaxSize().statusBarsPadding(), contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 32.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item { Text("‹ Back to builds", color = Gold, fontWeight = FontWeight.Bold, modifier = Modifier.clickable(onClick = onBack).padding(vertical = 8.dp)) }
@@ -691,6 +698,32 @@ fun BuildDetail(b: Build, data: SkillData, onBack: () -> Unit) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     if (b.element in ELEMENTS) { AsyncImage(elementIcon(b.element), null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)) }
                     Text("${b.element} · " + b.weapons.joinToString().replace("Any", "All weapons"), color = accent)
+                }
+            }
+        }
+        if (weapon != null) {
+            item { Label("WEAPON") }
+            item { WeaponCard(weapon) }
+            item { Text("Stats shown at max upgrade; early tiers are lower.", color = Color(0xFF8E8E98), fontSize = 12.sp) }
+        }
+        if (visage != null) {
+            item { Label("VISAGE") }
+            item {
+                Column(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
+                            AsyncImage(CDN + "img/" + visage.image, visage.name, Modifier.size(52.dp))
+                        }
+                        Spacer(Modifier.width(12.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text("Visage: ${visage.name}", fontWeight = FontWeight.Bold, color = Color.White)
+                            Text("Cost ${visage.cost}", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                        }
+                    }
+                    visage.sets.forEach { sn ->
+                        val vs = visages.sets.firstOrNull { it.name == sn }
+                        Text(sn + (if (vs != null) " · 2-piece: ${vs.two}" else ""), color = Color(0xFFB8B8C0), fontSize = 12.sp)
+                    }
                 }
             }
         }
@@ -721,5 +754,47 @@ fun SkillRow(raw: String, data: SkillData) {
         Row { Text(title, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 14.sp)
             if (badge.isNotBlank()) Text(badge, color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold) }
         if (effect != null) Text(effect, color = Color(0xFFB8B8C0), fontSize = 13.sp)
+    }
+}
+
+@Composable
+fun CharactersScreen(all: List<Character>) {
+    var selected by remember { mutableStateOf<Character?>(null) }
+    val sel = selected
+    if (sel == null) CharactersList(all) { selected = it }
+    else { BackHandler { selected = null }; CharacterDetail(sel) { selected = null } }
+}
+
+@Composable
+fun CharacterDetail(c: Character, onBack: () -> Unit) {
+    val d = c.details ?: return
+    fun list(k: String): List<String> = d.optJSONArray(k)?.let { a -> (0 until a.length()).map { a.getString(it) } } ?: emptyList()
+    LazyColumn(Modifier.fillMaxSize().statusBarsPadding(), contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 32.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item { Text("‹ Back to adventurers", color = Gold, fontWeight = FontWeight.Bold, modifier = Modifier.clickable(onClick = onBack).padding(vertical = 8.dp)) }
+        item {
+            Row(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(18.dp)).padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                AsyncImage(CDN + "img/" + c.image, c.name, Modifier.size(72.dp))
+                Spacer(Modifier.width(14.dp))
+                Column {
+                    Text(c.name, fontSize = 22.sp, fontWeight = FontWeight.Black, color = Color.White)
+                    Text("${c.rarity} · ${c.weapon} · ${c.role} · ${c.element}", color = Color(0xFFB8B8C0), fontSize = 13.sp)
+                    Text(d.optString("tiers"), color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                }
+            }
+        }
+        fun section(title: String, all: List<String>) {
+            val lines = all.filter { it.isNotBlank() }
+            if (lines.isEmpty()) return
+            item { Label(title) }
+            items(lines) { Text(it, color = Color(0xFFD8D8E0), fontSize = 14.sp, lineHeight = 20.sp,
+                modifier = Modifier.fillMaxWidth().background(Card, RoundedCornerShape(12.dp)).padding(12.dp)) }
+        }
+        section("QUICK REVIEW", list("review"))
+        section("CORE PASSIVE", listOf(d.optString("passive")))
+        section("HOW TO PLAY", list("tips"))
+        section("BEST INSIGHTS", list("insights"))
+        section("BEST BUDDIES", listOf(d.optString("buddies")))
+        section("BEST TEAM", listOf(d.optString("team")))
     }
 }
