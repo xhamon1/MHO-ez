@@ -1,0 +1,9230 @@
+[
+{
+"weapon": "Great Sword",
+"element": "Fire",
+"weaponPick": {
+"name": "Luminous Durandal (Fire)",
+"type": "Great Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "luminous-durandal-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Rathalos Mail",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_217",
+"skills": [
+"Wrecker Lv2",
+"Critical Element Lv1",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rathalos Greaves",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_220",
+"skills": [
+"Adversity Lv1",
+"Fire Damage Up Lv2",
+"Critical Element Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 7,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Wrecker",
+"level": 2,
+"max": 4,
+"effect": "Great Sword: damage boost after a stagger or part break.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 3,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Suppression Recovery",
+"level": 2,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Rathalos's Fervor",
+"pieces": 4,
+"needed": 3,
+"active": true,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 968,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv7/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv3, Wrecker Lv2 keep your own attack pattern powered up.",
+"Critical Element Lv3 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Rathalos's Fervor (4 pieces) is active: Critical Element +1: +5% elemental damage on critical hits.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Luminous Durandal (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Great Sword",
+"element": "Water",
+"weaponPick": {
+"name": "Luminous Durandal (Water)",
+"type": "Great Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Water",
+"elementValue": 520,
+"sharpness": "",
+"image": "luminous-durandal-water"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Rath Heart Helm",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_232",
+"skills": [
+"Unshaken Resolve Lv1",
+"Critical Element Lv2",
+"Grace Under Pressure Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Tzitzi Mail",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_172",
+"skills": [
+"Water Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Tzitzi Greaves",
+"set": "Radiant Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_205",
+"skills": [
+"Sleep Resistance Lv1",
+"Water Damage Up Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 6,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 2,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 1,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 2,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 966,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv6/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv6 keep your own attack pattern powered up.",
+"Critical Element Lv2 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Luminous Durandal (Water) (ATK 1040, Water 520, affinity 0%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Great Sword",
+"element": "Thunder",
+"weaponPick": {
+"name": "Luminous Durandal (Thunder)",
+"type": "Great Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "luminous-durandal-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Baan Helm",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_161",
+"skills": [
+"Charge Enhancement Lv2",
+"Fearless Lv1",
+"Bleeding Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Baan Greaves",
+"set": "Radiant Baan Set",
+"defense": 194,
+"image": "armor_231",
+"skills": [
+"Immovable Stance Lv2",
+"Fearless Lv1",
+"Sleep Resistance Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Immovable Stance",
+"level": 2,
+"max": 7,
+"effect": "Damage boost when ferocity triggers.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 3,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 2,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Iron Skin",
+"level": 1,
+"max": 3,
+"effect": "Protects against Defense Down.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Bleeding Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against bleeding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Radobaan's Bulwark",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Iron Skin +1: Defense Down lasts 50% shorter.",
+"armorSet": "Baan Set"
+},
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 962,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv5, Immovable Stance Lv2 keep your own attack pattern powered up.",
+"Radobaan's Bulwark (2 pieces) is active: Iron Skin +1: Defense Down lasts 50% shorter.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Luminous Durandal (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Great Sword",
+"element": "Ice",
+"weaponPick": {
+"name": "Luminous Durandal (Ice)",
+"type": "Great Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Ice",
+"elementValue": 520,
+"sharpness": "",
+"image": "luminous-durandal-ice"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Rathalos Mail",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_217",
+"skills": [
+"Wrecker Lv2",
+"Critical Element Lv1",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Legiana Vambraces",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_183",
+"skills": [
+"Ice Damage Up Lv2",
+"Weakspot Exploit Lv1",
+"Blessing Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Baan Greaves",
+"set": "Radiant Baan Set",
+"defense": 194,
+"image": "armor_231",
+"skills": [
+"Immovable Stance Lv2",
+"Fearless Lv1",
+"Sleep Resistance Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Wrecker",
+"level": 2,
+"max": 4,
+"effect": "Great Sword: damage boost after a stagger or part break.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Immovable Stance",
+"level": 2,
+"max": 7,
+"effect": "Damage boost when ferocity triggers.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 1,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 2,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Rathalos's Fervor",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 968,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv5/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv3, Wrecker Lv2, Immovable Stance Lv2 keep your own attack pattern powered up.",
+"Critical Element Lv1 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Luminous Durandal (Ice) (ATK 1040, Ice 520, affinity 0%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Great Sword",
+"element": "Dragon",
+"weaponPick": {
+"name": "Luminous Durandal (Dragon)",
+"type": "Great Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Dragon",
+"elementValue": 520,
+"sharpness": "",
+"image": "luminous-durandal-dragon"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Baan Helm",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_161",
+"skills": [
+"Charge Enhancement Lv2",
+"Fearless Lv1",
+"Bleeding Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Diablos Mail",
+"set": "Diablos Set",
+"defense": 192,
+"image": "armor_157",
+"skills": [
+"Dragon Damage Up Lv3",
+"Defense Up Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Diablos Nero Coil",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_240",
+"skills": [
+"Dragon Damage Up Lv3",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Baan Greaves",
+"set": "Radiant Baan Set",
+"defense": 194,
+"image": "armor_231",
+"skills": [
+"Immovable Stance Lv2",
+"Fearless Lv1",
+"Sleep Resistance Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Immovable Stance",
+"level": 2,
+"max": 7,
+"effect": "Damage boost when ferocity triggers.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 2,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Defense Up",
+"level": 1,
+"max": 7,
+"effect": "Raises defense.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 2,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Iron Skin",
+"level": 1,
+"max": 3,
+"effect": "Protects against Defense Down.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Bleeding Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against bleeding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Radobaan's Bulwark",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Iron Skin +1: Defense Down lasts 50% shorter.",
+"armorSet": "Baan Set"
+}
+],
+"defense": 966,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv6/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv5, Immovable Stance Lv2 keep your own attack pattern powered up.",
+"Radobaan's Bulwark (2 pieces) is active: Iron Skin +1: Defense Down lasts 50% shorter.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Luminous Durandal (Dragon) (ATK 1040, Dragon 520, affinity 0%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Long Sword",
+"element": "Fire",
+"weaponPick": {
+"name": "Dawnlit Joyeuse (Fire)",
+"type": "Long Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "dawnlit-joyeuse-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Legiana Mail",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_182",
+"skills": [
+"Flash Draw Lv2",
+"Weakspot Exploit Lv1",
+"Windproof Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Diablos Coil",
+"set": "Radiant Diablos Set",
+"defense": 194,
+"image": "armor_225",
+"skills": [
+"Flash Draw Lv3",
+"Tremor Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rathalos Greaves",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_220",
+"skills": [
+"Adversity Lv1",
+"Fire Damage Up Lv2",
+"Critical Element Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 7,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Flash Draw",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after Draw attacks.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 1,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Tremor Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against ground tremors.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Rathalos's Fervor",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 966,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv7/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Flash Draw Lv5 keep your own attack pattern powered up.",
+"Critical Element Lv1 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Dawnlit Joyeuse (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Long Sword",
+"element": "Water",
+"weaponPick": {
+"name": "Dawnlit Joyeuse (Water)",
+"type": "Long Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Water",
+"elementValue": 520,
+"sharpness": "",
+"image": "dawnlit-joyeuse-water"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Kadachi Helm",
+"set": "Radiant Kadachi Set",
+"defense": 192,
+"image": "armor_151",
+"skills": [
+"Counter Boost Lv2",
+"Battle Spirit Lv1",
+"Thunder Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Tzitzi Mail",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_172",
+"skills": [
+"Water Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rath Heart Braces",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_234",
+"skills": [
+"Insight Lv2",
+"Unshaken Resolve Lv1",
+"Grace Under Pressure Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Diablos Coil",
+"set": "Radiant Diablos Set",
+"defense": 194,
+"image": "armor_225",
+"skills": [
+"Flash Draw Lv3",
+"Tremor Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Tzitzi Greaves",
+"set": "Radiant Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_205",
+"skills": [
+"Sleep Resistance Lv1",
+"Water Damage Up Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Flash Draw",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after Draw attacks.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Counter Boost",
+"level": 2,
+"max": 7,
+"effect": "Damage boost after a Perfect Evade or Parry.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 2,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 1,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Battle Spirit",
+"level": 1,
+"max": 5,
+"effect": "Affinity boost when large monsters are enraged or in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Tremor Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against ground tremors.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Thunder Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises thunder resistance.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 966,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv6/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Flash Draw Lv3, Counter Boost Lv2 keep your own attack pattern powered up.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Dawnlit Joyeuse (Water) (ATK 1040, Water 520, affinity 0%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Long Sword",
+"element": "Thunder",
+"weaponPick": {
+"name": "Dawnlit Joyeuse (Thunder)",
+"type": "Long Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "dawnlit-joyeuse-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Kadachi Helm",
+"set": "Radiant Kadachi Set",
+"defense": 192,
+"image": "armor_151",
+"skills": [
+"Counter Boost Lv2",
+"Battle Spirit Lv1",
+"Thunder Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rath Heart Braces",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_234",
+"skills": [
+"Insight Lv2",
+"Unshaken Resolve Lv1",
+"Grace Under Pressure Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Kadachi Greaves",
+"set": "Radiant Kadachi Set",
+"defense": 192,
+"image": "armor_155",
+"skills": [
+"Counter Boost Lv3",
+"Deterrence Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Counter Boost",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after a Perfect Evade or Parry.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 2,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 1,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Battle Spirit",
+"level": 1,
+"max": 5,
+"effect": "Affinity boost when large monsters are enraged or in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Thunder Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises thunder resistance.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Tobi-Kadachi Surge",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Unleashed +1: After 90s of hunting or 100 total damage taken, +3% affinity for 180s.",
+"armorSet": "Radiant Kadachi Set"
+},
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 964,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Counter Boost Lv5 keep your own attack pattern powered up.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Dawnlit Joyeuse (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Long Sword",
+"element": "Ice",
+"weaponPick": {
+"name": "Dawnlit Joyeuse (Ice)",
+"type": "Long Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Ice",
+"elementValue": 520,
+"sharpness": "",
+"image": "dawnlit-joyeuse-ice"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Legiana Mail",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_182",
+"skills": [
+"Flash Draw Lv2",
+"Weakspot Exploit Lv1",
+"Windproof Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Legiana Vambraces",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_183",
+"skills": [
+"Ice Damage Up Lv2",
+"Weakspot Exploit Lv1",
+"Blessing Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Diablos Coil",
+"set": "Radiant Diablos Set",
+"defense": 194,
+"image": "armor_225",
+"skills": [
+"Flash Draw Lv3",
+"Tremor Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Kadachi Greaves",
+"set": "Radiant Kadachi Set",
+"defense": 192,
+"image": "armor_155",
+"skills": [
+"Counter Boost Lv3",
+"Deterrence Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Flash Draw",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after Draw attacks.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Counter Boost",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after a Perfect Evade or Parry.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 2,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 2,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Tremor Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against ground tremors.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Ice Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises ice resistance.",
+"kind": "other",
+"setBonus": 1
+}
+],
+"sets": [
+{
+"name": "Legiana Dance",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Ice Resistance +1: Ice resistance +6.",
+"armorSet": "Legiana Set"
+}
+],
+"defense": 964,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv5/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Flash Draw Lv5, Counter Boost Lv3 keep your own attack pattern powered up.",
+"Legiana Dance (2 pieces) is active: Ice Resistance +1: Ice resistance +6.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Dawnlit Joyeuse (Ice) (ATK 1040, Ice 520, affinity 0%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Long Sword",
+"element": "Dragon",
+"weaponPick": {
+"name": "Dawnlit Joyeuse (Dragon)",
+"type": "Long Sword",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Dragon",
+"elementValue": 520,
+"sharpness": "",
+"image": "dawnlit-joyeuse-dragon"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Diablos Nero Helm",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_icon1",
+"skills": [
+"Dragon Damage Up Lv2",
+"Fearless Lv1",
+"Guard Technique Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Diablos Mail",
+"set": "Diablos Set",
+"defense": 192,
+"image": "armor_157",
+"skills": [
+"Dragon Damage Up Lv3",
+"Defense Up Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rath Heart Braces",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_234",
+"skills": [
+"Insight Lv2",
+"Unshaken Resolve Lv1",
+"Grace Under Pressure Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Diablos Coil",
+"set": "Radiant Diablos Set",
+"defense": 194,
+"image": "armor_225",
+"skills": [
+"Flash Draw Lv3",
+"Tremor Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Kadachi Greaves",
+"set": "Radiant Kadachi Set",
+"defense": 192,
+"image": "armor_155",
+"skills": [
+"Counter Boost Lv3",
+"Deterrence Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Flash Draw",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after Draw attacks.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Counter Boost",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after a Perfect Evade or Parry.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 2,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 1,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Defense Up",
+"level": 1,
+"max": 7,
+"effect": "Raises defense.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Guard Technique",
+"level": 1,
+"max": 5,
+"effect": "Less stagger and stamina cost when guarding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Tremor Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against ground tremors.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 970,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv5/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Flash Draw Lv3, Counter Boost Lv3 keep your own attack pattern powered up.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Dawnlit Joyeuse (Dragon) (ATK 1040, Dragon 520, affinity 0%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Dual Blades",
+"element": "Fire",
+"weaponPick": {
+"name": "Lucent Hauteclaire (Fire)",
+"type": "Dual Blades",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "lucent-hauteclaire-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Odogaron Mail",
+"set": "Radiant Odogaron Set",
+"defense": 194,
+"image": "armor_207",
+"skills": [
+"Combo Enhancement Lv3",
+"Rejuvenation Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Odogaron Coil",
+"set": "Radiant Odogaron Set",
+"defense": 194,
+"image": "armor_209",
+"skills": [
+"Demonic Strength Lv2",
+"Health Cycle Lv1",
+"Relentless Pursuit Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rathalos Greaves",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_220",
+"skills": [
+"Adversity Lv1",
+"Fire Damage Up Lv2",
+"Critical Element Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 7,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Demonic Strength",
+"level": 2,
+"max": 4,
+"effect": "More damage in Demon Mode.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 1,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 1,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Rejuvenation",
+"level": 2,
+"max": 3,
+"effect": "Health slowly regenerates up to a set value.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Cycle",
+"level": 1,
+"max": 3,
+"effect": "Heal when hitting a broken part of a large monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Odogaron's Surge",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Rejuvenation +1: Health auto-recovers up to 75.",
+"armorSet": "Radiant Odogaron Set"
+},
+{
+"name": "Rathalos's Fervor",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 968,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv7/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv3, Demonic Strength Lv2 keep your own attack pattern powered up.",
+"Critical Element Lv1 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Odogaron's Surge (2 pieces) is active: Rejuvenation +1: Health auto-recovers up to 75.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Lucent Hauteclaire (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Dual Blades",
+"element": "Water",
+"weaponPick": {
+"name": "Radiant Diablos Hatchets VI",
+"type": "Dual Blades",
+"rarity": "11–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Water",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-diablos-hatchets-v"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Girros Mask",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_146",
+"skills": [
+"Combo Enhancement Lv2",
+"Radiant Sense Lv1",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Tzitzi Mail",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_172",
+"skills": [
+"Water Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Odogaron Coil",
+"set": "Radiant Odogaron Set",
+"defense": 194,
+"image": "armor_209",
+"skills": [
+"Demonic Strength Lv2",
+"Health Cycle Lv1",
+"Relentless Pursuit Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Tzitzi Greaves",
+"set": "Radiant Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_205",
+"skills": [
+"Sleep Resistance Lv1",
+"Water Damage Up Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Demonic Strength",
+"level": 2,
+"max": 4,
+"effect": "More damage in Demon Mode.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 1,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Radiant Sense",
+"level": 1,
+"max": 5,
+"effect": "More damage against monsters in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Cycle",
+"level": 1,
+"max": 3,
+"effect": "Heal when hitting a broken part of a large monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 962,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv6/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv5, Demonic Strength Lv2 keep your own attack pattern powered up.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Radiant Diablos Hatchets VI (ATK 1078, Water 539, affinity -8%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Dual Blades",
+"element": "Thunder",
+"weaponPick": {
+"name": "Lucent Hauteclaire (Thunder)",
+"type": "Dual Blades",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "lucent-hauteclaire-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Girros Mask",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_146",
+"skills": [
+"Combo Enhancement Lv2",
+"Radiant Sense Lv1",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Diablos Nero Greaves",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_241",
+"skills": [
+"Stamina Conversion Lv3",
+"Guard Technique Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Stamina Conversion",
+"level": 3,
+"max": 7,
+"effect": "Stamina-cost attack skills deal more damage.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Radiant Sense",
+"level": 1,
+"max": 5,
+"effect": "More damage against monsters in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Guard Technique",
+"level": 1,
+"max": 5,
+"effect": "Less stagger and stamina cost when guarding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 2,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 4,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 964,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv5, Stamina Conversion Lv3 keep your own attack pattern powered up.",
+"Great Girros's Command (4 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Lucent Hauteclaire (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Dual Blades",
+"element": "Ice",
+"weaponPick": {
+"name": "Diablos Clubs VI",
+"type": "Dual Blades",
+"rarity": "13–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Ice",
+"elementValue": 539,
+"sharpness": "",
+"image": "diablos-clubs-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Odogaron Mail",
+"set": "Radiant Odogaron Set",
+"defense": 194,
+"image": "armor_207",
+"skills": [
+"Combo Enhancement Lv3",
+"Rejuvenation Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Odogaron Coil",
+"set": "Radiant Odogaron Set",
+"defense": 194,
+"image": "armor_209",
+"skills": [
+"Demonic Strength Lv2",
+"Health Cycle Lv1",
+"Relentless Pursuit Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Diablos Nero Greaves",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_241",
+"skills": [
+"Stamina Conversion Lv3",
+"Guard Technique Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 3,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 6,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Demonic Strength",
+"level": 2,
+"max": 4,
+"effect": "More damage in Demon Mode.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Stamina Conversion",
+"level": 3,
+"max": 7,
+"effect": "Stamina-cost attack skills deal more damage.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 1,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Rejuvenation",
+"level": 2,
+"max": 3,
+"effect": "Health slowly regenerates up to a set value.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Cycle",
+"level": 1,
+"max": 3,
+"effect": "Heal when hitting a broken part of a large monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Guard Technique",
+"level": 1,
+"max": 5,
+"effect": "Less stagger and stamina cost when guarding.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Odogaron's Surge",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Rejuvenation +1: Health auto-recovers up to 75.",
+"armorSet": "Radiant Odogaron Set"
+}
+],
+"defense": 970,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv3/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv6, Demonic Strength Lv2, Stamina Conversion Lv3 keep your own attack pattern powered up.",
+"Odogaron's Surge (2 pieces) is active: Rejuvenation +1: Health auto-recovers up to 75.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Diablos Clubs VI (ATK 1078, Ice 539, affinity -8%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Dual Blades",
+"element": "Dragon",
+"weaponPick": {
+"name": "Radiant Diablos Clubs VI",
+"type": "Dual Blades",
+"rarity": "14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Dragon",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-diablos-clubs-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Girros Mask",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_146",
+"skills": [
+"Combo Enhancement Lv2",
+"Radiant Sense Lv1",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Diablos Mail",
+"set": "Diablos Set",
+"defense": 192,
+"image": "armor_157",
+"skills": [
+"Dragon Damage Up Lv3",
+"Defense Up Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Diablos Nero Coil",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_240",
+"skills": [
+"Dragon Damage Up Lv3",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Diablos Nero Greaves",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_241",
+"skills": [
+"Stamina Conversion Lv3",
+"Guard Technique Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Stamina Conversion",
+"level": 3,
+"max": 7,
+"effect": "Stamina-cost attack skills deal more damage.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Radiant Sense",
+"level": 1,
+"max": 5,
+"effect": "More damage against monsters in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Defense Up",
+"level": 1,
+"max": 7,
+"effect": "Raises defense.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Guard Technique",
+"level": 1,
+"max": 5,
+"effect": "Less stagger and stamina cost when guarding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sturdy Guard",
+"level": 1,
+"max": 1,
+"effect": "",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+},
+{
+"name": "Black Diablos's Rampart",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Sturdy Guard +1: Lets you guard normally unblockable attacks.",
+"armorSet": "Black Diablos Set"
+}
+],
+"defense": 968,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv6/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv5, Stamina Conversion Lv3 keep your own attack pattern powered up.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Black Diablos's Rampart (2 pieces) is active: Sturdy Guard +1: Lets you guard normally unblockable attacks.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Radiant Diablos Clubs VI (ATK 1078, Dragon 539, affinity -8%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Hammer",
+"element": "Fire",
+"weaponPick": {
+"name": "Sonorous Olifant (Fire)",
+"type": "Hammer",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "sonorous-olifant-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Baan Mail",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_162",
+"skills": [
+"Intimidation Lv2",
+"Fearless Lv1",
+"Bleeding Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rathalos Greaves",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_220",
+"skills": [
+"Adversity Lv1",
+"Fire Damage Up Lv2",
+"Critical Element Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 7,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Intimidation",
+"level": 2,
+"max": 4,
+"effect": "Blunt weapons: damage boost when building stun.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 2,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Bleeding Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against bleeding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Rathalos's Fervor",
+"pieces": 3,
+"needed": 3,
+"active": true,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 966,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv7/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv3, Intimidation Lv2 keep your own attack pattern powered up.",
+"Critical Element Lv2 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Rathalos's Fervor (3 pieces) is active: Critical Element +1: +5% elemental damage on critical hits.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Sonorous Olifant (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Hammer",
+"element": "Water",
+"weaponPick": {
+"name": "Radiant Diablos Sledge VI",
+"type": "Hammer",
+"rarity": "11–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Water",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-diablos-sledge-v"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Rath Heart Helm",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_232",
+"skills": [
+"Unshaken Resolve Lv1",
+"Critical Element Lv2",
+"Grace Under Pressure Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Tzitzi Mail",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_172",
+"skills": [
+"Water Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Tzitzi Greaves",
+"set": "Radiant Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_205",
+"skills": [
+"Sleep Resistance Lv1",
+"Water Damage Up Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 6,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 1,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 2,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 2,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 966,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv6/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv6, Unshaken Resolve Lv1 keep your own attack pattern powered up.",
+"Critical Element Lv2 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Radiant Diablos Sledge VI (ATK 1078, Water 539, affinity -8%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Hammer",
+"element": "Thunder",
+"weaponPick": {
+"name": "Sonorous Olifant (Thunder)",
+"type": "Hammer",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "sonorous-olifant-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Baan Helm",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_161",
+"skills": [
+"Charge Enhancement Lv2",
+"Fearless Lv1",
+"Bleeding Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Odogaron Greaves",
+"set": "Odogaron Set",
+"defense": 192,
+"image": "armor_170",
+"skills": [
+"Charge Up Lv2",
+"Weakspot Exploit Lv1",
+"Recovery Booster Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 2,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Charge Up",
+"level": 2,
+"max": 7,
+"effect": "More damage while stamina stays full.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Recovery Booster",
+"level": 1,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Iron Skin",
+"level": 1,
+"max": 3,
+"effect": "Protects against Defense Down.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Bleeding Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against bleeding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Radobaan's Bulwark",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Iron Skin +1: Defense Down lasts 50% shorter.",
+"armorSet": "Baan Set"
+},
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 960,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv5 keep your own attack pattern powered up.",
+"Radobaan's Bulwark (2 pieces) is active: Iron Skin +1: Defense Down lasts 50% shorter.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Sonorous Olifant (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Hammer",
+"element": "Ice",
+"weaponPick": {
+"name": "Diablos Shatterer VI",
+"type": "Hammer",
+"rarity": "13–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Ice",
+"elementValue": 539,
+"sharpness": "",
+"image": "diablos-shatterer-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Baan Mail",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_162",
+"skills": [
+"Intimidation Lv2",
+"Fearless Lv1",
+"Bleeding Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Odogaron Greaves",
+"set": "Odogaron Set",
+"defense": 192,
+"image": "armor_170",
+"skills": [
+"Charge Up Lv2",
+"Weakspot Exploit Lv1",
+"Recovery Booster Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 3,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 6,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Intimidation",
+"level": 2,
+"max": 4,
+"effect": "Blunt weapons: damage boost when building stun.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Charge Up",
+"level": 2,
+"max": 7,
+"effect": "More damage while stamina stays full.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Recovery Booster",
+"level": 1,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Iron Skin",
+"level": 1,
+"max": 3,
+"effect": "Protects against Defense Down.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Bleeding Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against bleeding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Radobaan's Bulwark",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Iron Skin +1: Defense Down lasts 50% shorter.",
+"armorSet": "Baan Set"
+}
+],
+"defense": 964,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv3/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv6, Intimidation Lv2 keep your own attack pattern powered up.",
+"Radobaan's Bulwark (2 pieces) is active: Iron Skin +1: Defense Down lasts 50% shorter.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Diablos Shatterer VI (ATK 1078, Ice 539, affinity -8%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Hammer",
+"element": "Dragon",
+"weaponPick": {
+"name": "Radiant Diablos Shatterer VI",
+"type": "Hammer",
+"rarity": "14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Dragon",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-diablos-shatterer-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Baan Helm",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_161",
+"skills": [
+"Charge Enhancement Lv2",
+"Fearless Lv1",
+"Bleeding Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Diablos Mail",
+"set": "Diablos Set",
+"defense": 192,
+"image": "armor_157",
+"skills": [
+"Dragon Damage Up Lv3",
+"Defense Up Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Diablos Nero Coil",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_240",
+"skills": [
+"Dragon Damage Up Lv3",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Odogaron Greaves",
+"set": "Odogaron Set",
+"defense": 192,
+"image": "armor_170",
+"skills": [
+"Charge Up Lv2",
+"Weakspot Exploit Lv1",
+"Recovery Booster Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Charge Up",
+"level": 2,
+"max": 7,
+"effect": "More damage while stamina stays full.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Defense Up",
+"level": 1,
+"max": 7,
+"effect": "Raises defense.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Recovery Booster",
+"level": 1,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Iron Skin",
+"level": 1,
+"max": 3,
+"effect": "Protects against Defense Down.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Bleeding Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against bleeding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Radobaan's Bulwark",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Iron Skin +1: Defense Down lasts 50% shorter.",
+"armorSet": "Baan Set"
+}
+],
+"defense": 964,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv6/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv5 keep your own attack pattern powered up.",
+"Radobaan's Bulwark (2 pieces) is active: Iron Skin +1: Defense Down lasts 50% shorter.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Radiant Diablos Shatterer VI (ATK 1078, Dragon 539, affinity -8%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Lance",
+"element": "Fire",
+"weaponPick": {
+"name": "Gleaming Curtana (Fire)",
+"type": "Lance",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "gleaming-curtana-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Rath Heart Mail",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_233",
+"skills": [
+"Unshaken Resolve Lv2",
+"Grace Under Pressure Lv1",
+"Critical Element Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rathalos Greaves",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_220",
+"skills": [
+"Adversity Lv1",
+"Fire Damage Up Lv2",
+"Critical Element Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 7,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 3,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Unshaken Resolve",
+"level": 2,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Rathalos's Fervor",
+"pieces": 3,
+"needed": 3,
+"active": true,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 970,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv7/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv3 keep your own attack pattern powered up.",
+"Critical Element Lv3 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Rathalos's Fervor (3 pieces) is active: Critical Element +1: +5% elemental damage on critical hits.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Gleaming Curtana (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Lance",
+"element": "Water",
+"weaponPick": {
+"name": "Gleaming Curtana (Water)",
+"type": "Lance",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Water",
+"elementValue": 520,
+"sharpness": "",
+"image": "gleaming-curtana-water"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Diablos Helm",
+"set": "Radiant Diablos Set",
+"defense": 194,
+"image": "armor_222",
+"skills": [
+"Tremor Resistance Lv1",
+"Pierce Lv2",
+"Battle Spirit Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Tzitzi Mail",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_172",
+"skills": [
+"Water Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Tzitzi Greaves",
+"set": "Radiant Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_205",
+"skills": [
+"Sleep Resistance Lv1",
+"Water Damage Up Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 6,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Pierce",
+"level": 2,
+"max": 4,
+"effect": "Lance: damage boost for repeated hits on the same part.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Battle Spirit",
+"level": 1,
+"max": 5,
+"effect": "Affinity boost when large monsters are enraged or in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 2,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Tremor Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against ground tremors.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 964,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv6/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv6, Pierce Lv2 keep your own attack pattern powered up.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Gleaming Curtana (Water) (ATK 1040, Water 520, affinity 0%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Lance",
+"element": "Thunder",
+"weaponPick": {
+"name": "Gleaming Curtana (Thunder)",
+"type": "Lance",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "gleaming-curtana-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Baan Helm",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_161",
+"skills": [
+"Charge Enhancement Lv2",
+"Fearless Lv1",
+"Bleeding Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Lumu Greaves",
+"set": "Paolumu Set",
+"defense": 192,
+"image": "armor_180",
+"skills": [
+"Offensive Defense Lv2",
+"Flawless Lv1",
+"Windproof Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Offensive Defense",
+"level": 2,
+"max": 7,
+"effect": "Damage boost after a Perfect Guard.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 2,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flawless",
+"level": 1,
+"max": 3,
+"effect": "More damage while at full health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Iron Skin",
+"level": 1,
+"max": 3,
+"effect": "Protects against Defense Down.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Bleeding Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against bleeding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Radobaan's Bulwark",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Iron Skin +1: Defense Down lasts 50% shorter.",
+"armorSet": "Baan Set"
+},
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 960,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv5, Offensive Defense Lv2 keep your own attack pattern powered up.",
+"Radobaan's Bulwark (2 pieces) is active: Iron Skin +1: Defense Down lasts 50% shorter.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Gleaming Curtana (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Lance",
+"element": "Ice",
+"weaponPick": {
+"name": "Gleaming Curtana (Ice)",
+"type": "Lance",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Ice",
+"elementValue": 520,
+"sharpness": "",
+"image": "gleaming-curtana-ice"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Lumu Mail",
+"set": "Paolumu Set",
+"defense": 192,
+"image": "armor_177",
+"skills": [
+"Offensive Defense Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Legiana Vambraces",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_183",
+"skills": [
+"Ice Damage Up Lv2",
+"Weakspot Exploit Lv1",
+"Blessing Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Rathalos Coil",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_219",
+"skills": [
+"Charge Enhancement Lv3",
+"Deterrence Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Lumu Greaves",
+"set": "Paolumu Set",
+"defense": 192,
+"image": "armor_180",
+"skills": [
+"Offensive Defense Lv2",
+"Flawless Lv1",
+"Windproof Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Offensive Defense",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after a Perfect Guard.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 3,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flawless",
+"level": 1,
+"max": 3,
+"effect": "More damage while at full health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Deterrence",
+"level": 1,
+"max": 3,
+"effect": "Spotted small monsters attack less often (not Neopterons).",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Paolumu's Presence",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Health Recovery +1: Gray health recovers 2x faster after taking damage.",
+"armorSet": "Paolumu Set"
+}
+],
+"defense": 964,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv5/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv3, Offensive Defense Lv5 keep your own attack pattern powered up.",
+"Paolumu's Presence (2 pieces) is active: Health Recovery +1: Gray health recovers 2x faster after taking damage.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Gleaming Curtana (Ice) (ATK 1040, Ice 520, affinity 0%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Lance",
+"element": "Dragon",
+"weaponPick": {
+"name": "Gleaming Curtana (Dragon)",
+"type": "Lance",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Dragon",
+"elementValue": 520,
+"sharpness": "",
+"image": "gleaming-curtana-dragon"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Diablos Helm",
+"set": "Radiant Diablos Set",
+"defense": 194,
+"image": "armor_222",
+"skills": [
+"Tremor Resistance Lv1",
+"Pierce Lv2",
+"Battle Spirit Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Diablos Mail",
+"set": "Diablos Set",
+"defense": 192,
+"image": "armor_157",
+"skills": [
+"Dragon Damage Up Lv3",
+"Defense Up Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Baan Vambraces",
+"set": "Baan Set",
+"defense": 192,
+"image": "armor_163",
+"skills": [
+"Charge Enhancement Lv3",
+"Sleep Resistance Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Diablos Nero Coil",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_240",
+"skills": [
+"Dragon Damage Up Lv3",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Lumu Greaves",
+"set": "Paolumu Set",
+"defense": 192,
+"image": "armor_180",
+"skills": [
+"Offensive Defense Lv2",
+"Flawless Lv1",
+"Windproof Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charge Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost after charged slash or blunt hits.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Pierce",
+"level": 2,
+"max": 4,
+"effect": "Lance: damage boost for repeated hits on the same part.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Offensive Defense",
+"level": 2,
+"max": 7,
+"effect": "Damage boost after a Perfect Guard.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Battle Spirit",
+"level": 1,
+"max": 5,
+"effect": "Affinity boost when large monsters are enraged or in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flawless",
+"level": 1,
+"max": 3,
+"effect": "More damage while at full health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Defense Up",
+"level": 1,
+"max": 7,
+"effect": "Raises defense.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Tremor Resistance",
+"level": 1,
+"max": 3,
+"effect": "Protects against ground tremors.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 966,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv6/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Charge Enhancement Lv3, Pierce Lv2, Offensive Defense Lv2 keep your own attack pattern powered up.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Gleaming Curtana (Dragon) (ATK 1040, Dragon 520, affinity 0%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Charge Blade",
+"element": "Fire",
+"weaponPick": {
+"name": "Resplendent Montauban (Fire)",
+"type": "Charge Blade",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "resplendent-montauban-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Odogaron Mail",
+"set": "Radiant Odogaron Set",
+"defense": 194,
+"image": "armor_207",
+"skills": [
+"Combo Enhancement Lv3",
+"Rejuvenation Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Odogaron Coil",
+"set": "Odogaron Set",
+"defense": 192,
+"image": "armor_169",
+"skills": [
+"Charge Up Lv3",
+"Rejuvenation Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rathalos Greaves",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_220",
+"skills": [
+"Adversity Lv1",
+"Fire Damage Up Lv2",
+"Critical Element Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 7,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 3,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Charge Up",
+"level": 3,
+"max": 7,
+"effect": "More damage while stamina stays full.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 1,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Rejuvenation",
+"level": 2,
+"max": 3,
+"effect": "Health slowly regenerates up to a set value.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Rathalos's Fervor",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 966,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv7/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv3 keep your own attack pattern powered up.",
+"Critical Element Lv1 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Resplendent Montauban (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Charge Blade",
+"element": "Water",
+"weaponPick": {
+"name": "Radiant Diablos Wall VI",
+"type": "Charge Blade",
+"rarity": "11–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Water",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-diablos-wall-v"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Girros Mask",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_146",
+"skills": [
+"Combo Enhancement Lv2",
+"Radiant Sense Lv1",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Tzitzi Mail",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_172",
+"skills": [
+"Water Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Tzitzi Coil",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_174",
+"skills": [
+"Water Damage Up Lv2",
+"Relentless Pursuit Lv1",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Ruger Aidal Resolve",
+"set": "Ruger Aidal Set",
+"defense": 196,
+"image": "armor_200",
+"skills": [
+"Relentless Pursuit Lv1",
+"Morph Boost Lv2",
+"Adversity Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Morph Boost",
+"level": 2,
+"max": 4,
+"effect": "Damage boost when your weapon transforms.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 2,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Radiant Sense",
+"level": 1,
+"max": 5,
+"effect": "More damage against monsters in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+},
+{
+"name": "Tzitzi-Ya-Ku's Pursuit",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Relentless Pursuit +1: +4% damage for 15s after a stagger or suppression.",
+"armorSet": "Tzitzi-Ya-Ku Set"
+}
+],
+"defense": 964,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv5/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv5, Morph Boost Lv2 keep your own attack pattern powered up.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Radiant Diablos Wall VI (ATK 1078, Water 539, affinity -8%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Charge Blade",
+"element": "Thunder",
+"weaponPick": {
+"name": "Resplendent Montauban (Thunder)",
+"type": "Charge Blade",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "resplendent-montauban-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Girros Mask",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_146",
+"skills": [
+"Combo Enhancement Lv2",
+"Radiant Sense Lv1",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Ruger Aidal Resolve",
+"set": "Ruger Aidal Set",
+"defense": 196,
+"image": "armor_200",
+"skills": [
+"Relentless Pursuit Lv1",
+"Morph Boost Lv2",
+"Adversity Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Morph Boost",
+"level": 2,
+"max": 4,
+"effect": "Damage boost when your weapon transforms.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 1,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Radiant Sense",
+"level": 1,
+"max": 5,
+"effect": "More damage against monsters in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 2,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 4,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 964,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv5, Morph Boost Lv2 keep your own attack pattern powered up.",
+"Great Girros's Command (4 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Resplendent Montauban (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Charge Blade",
+"element": "Ice",
+"weaponPick": {
+"name": "Diablos Tyrannis VI",
+"type": "Charge Blade",
+"rarity": "13–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Ice",
+"elementValue": 539,
+"sharpness": "",
+"image": "diablos-tyrannis-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Odogaron Mail",
+"set": "Radiant Odogaron Set",
+"defense": 194,
+"image": "armor_207",
+"skills": [
+"Combo Enhancement Lv3",
+"Rejuvenation Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Legiana Coil",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_184",
+"skills": [
+"Blessing Lv2",
+"Ice Damage Up Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Ruger Aidal Resolve",
+"set": "Ruger Aidal Set",
+"defense": 196,
+"image": "armor_200",
+"skills": [
+"Relentless Pursuit Lv1",
+"Morph Boost Lv2",
+"Adversity Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 4,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 6,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Morph Boost",
+"level": 2,
+"max": 4,
+"effect": "Damage boost when your weapon transforms.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 3,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 1,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Rejuvenation",
+"level": 1,
+"max": 3,
+"effect": "Health slowly regenerates up to a set value.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 968,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv4/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv6, Morph Boost Lv2 keep your own attack pattern powered up.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Diablos Tyrannis VI (ATK 1078, Ice 539, affinity -8%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Charge Blade",
+"element": "Dragon",
+"weaponPick": {
+"name": "Radiant Diablos Tyrannis VI",
+"type": "Charge Blade",
+"rarity": "14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Dragon",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-diablos-tyrannis-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Girros Mask",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_146",
+"skills": [
+"Combo Enhancement Lv2",
+"Radiant Sense Lv1",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Diablos Mail",
+"set": "Diablos Set",
+"defense": 192,
+"image": "armor_157",
+"skills": [
+"Dragon Damage Up Lv3",
+"Defense Up Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Girros Vambraces",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_148",
+"skills": [
+"Combo Enhancement Lv3",
+"Flinching-Free Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Diablos Nero Coil",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_240",
+"skills": [
+"Dragon Damage Up Lv3",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Ruger Aidal Resolve",
+"set": "Ruger Aidal Set",
+"defense": 196,
+"image": "armor_200",
+"skills": [
+"Relentless Pursuit Lv1",
+"Morph Boost Lv2",
+"Adversity Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Combo Enhancement",
+"level": 5,
+"max": 7,
+"effect": "Damage boost for chained hits (Pierce and rupture damage can't trigger it).",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Morph Boost",
+"level": 2,
+"max": 4,
+"effect": "Damage boost when your weapon transforms.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 1,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Radiant Sense",
+"level": 1,
+"max": 5,
+"effect": "More damage against monsters in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Flinching-Free",
+"level": 1,
+"max": 3,
+"effect": "Less flinching from minor hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Defense Up",
+"level": 1,
+"max": 7,
+"effect": "Raises defense.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 968,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv6/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Combo Enhancement Lv5, Morph Boost Lv2 keep your own attack pattern powered up.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Radiant Diablos Tyrannis VI (ATK 1078, Dragon 539, affinity -8%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Heavy Bowgun",
+"element": "Fire",
+"weaponPick": {
+"name": "Scintillant Bayard (Fire)",
+"type": "Heavy Bowgun",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "scintillant-bayard-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Rath Heart Mail",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_233",
+"skills": [
+"Unshaken Resolve Lv2",
+"Grace Under Pressure Lv1",
+"Critical Element Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Rath Heart Coil",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_189",
+"skills": [
+"Capacity Boost Lv2",
+"Insight Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rath Heart Greaves",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_236",
+"skills": [
+"Recovery Booster Lv1",
+"Capacity Boost Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Capacity Boost",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after reloading.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 2,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 1,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 1,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Radiant Frenzy",
+"level": 1,
+"max": 1,
+"effect": "Damage boost under radiant particles, then a damage and stamina penalty.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Health Boost",
+"level": 2,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Recovery Booster",
+"level": 1,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Pink Rathian's Acuity",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Hunting Instinct +1: Using environmental objects on a monster gives +4% damage for 120s.",
+"armorSet": "Pink Rathian Set"
+},
+{
+"name": "Pink Rathian's Rampage",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
+"armorSet": "Radiant Pink Rathian Set"
+}
+],
+"defense": 970,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv5/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Capacity Boost Lv5, Unshaken Resolve Lv2 keep your own attack pattern powered up.",
+"Critical Element Lv1 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Pink Rathian's Rampage (2 pieces) is active: Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Scintillant Bayard (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Heavy Bowgun",
+"element": "Water",
+"weaponPick": {
+"name": "Radiant Dual Threat VI",
+"type": "Heavy Bowgun",
+"rarity": "11–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Water",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-dual-threat-v"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Lumu Hat",
+"set": "Paolumu Set",
+"defense": 192,
+"image": "armor_176",
+"skills": [
+"Ammo Enhancement Lv2",
+"Windproof Lv1",
+"Flawless Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Tzitzi Mail",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_172",
+"skills": [
+"Water Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Rath Heart Braces",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_188",
+"skills": [
+"Capacity Boost Lv2",
+"Hunting Instinct Lv1",
+"Recovery Booster Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Rath Heart Coil",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_189",
+"skills": [
+"Capacity Boost Lv2",
+"Insight Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Tzitzi Greaves",
+"set": "Radiant Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_205",
+"skills": [
+"Sleep Resistance Lv1",
+"Water Damage Up Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Capacity Boost",
+"level": 4,
+"max": 7,
+"effect": "Damage boost after reloading.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Ammo Enhancement",
+"level": 2,
+"max": 4,
+"effect": "Stronger normal, spread and pierce bowgun ammo.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 1,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flawless",
+"level": 1,
+"max": 3,
+"effect": "More damage while at full health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Recovery Booster",
+"level": 1,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Pink Rathian's Acuity",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Hunting Instinct +1: Using environmental objects on a monster gives +4% damage for 120s.",
+"armorSet": "Pink Rathian Set"
+}
+],
+"defense": 960,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv6/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Capacity Boost Lv4, Ammo Enhancement Lv2 keep your own attack pattern powered up.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Radiant Dual Threat VI (ATK 1078, Water 539, affinity -8%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Heavy Bowgun",
+"element": "Thunder",
+"weaponPick": {
+"name": "Scintillant Bayard (Thunder)",
+"type": "Heavy Bowgun",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "scintillant-bayard-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Lumu Hat",
+"set": "Paolumu Set",
+"defense": 192,
+"image": "armor_176",
+"skills": [
+"Ammo Enhancement Lv2",
+"Windproof Lv1",
+"Flawless Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Rath Heart Braces",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_188",
+"skills": [
+"Capacity Boost Lv2",
+"Hunting Instinct Lv1",
+"Recovery Booster Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rath Heart Greaves",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_236",
+"skills": [
+"Recovery Booster Lv1",
+"Capacity Boost Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Capacity Boost",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after reloading.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Ammo Enhancement",
+"level": 2,
+"max": 4,
+"effect": "Stronger normal, spread and pierce bowgun ammo.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Flawless",
+"level": 1,
+"max": 3,
+"effect": "More damage while at full health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Recovery Booster",
+"level": 2,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 964,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Capacity Boost Lv5, Ammo Enhancement Lv2 keep your own attack pattern powered up.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Scintillant Bayard (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Heavy Bowgun",
+"element": "Ice",
+"weaponPick": {
+"name": "Griffon Blazooka VI",
+"type": "Heavy Bowgun",
+"rarity": "13–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Ice",
+"elementValue": 539,
+"sharpness": "",
+"image": "griffon-blazooka-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Rath Heart Mail",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_233",
+"skills": [
+"Unshaken Resolve Lv2",
+"Grace Under Pressure Lv1",
+"Critical Element Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Legiana Vambraces",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_183",
+"skills": [
+"Ice Damage Up Lv2",
+"Weakspot Exploit Lv1",
+"Blessing Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Rath Heart Coil",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_189",
+"skills": [
+"Capacity Boost Lv2",
+"Insight Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rath Heart Greaves",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_236",
+"skills": [
+"Recovery Booster Lv1",
+"Capacity Boost Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Capacity Boost",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after reloading.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 2,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 1,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 1,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 2,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Radiant Frenzy",
+"level": 1,
+"max": 1,
+"effect": "Damage boost under radiant particles, then a damage and stamina penalty.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Recovery Booster",
+"level": 1,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Pink Rathian's Rampage",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
+"armorSet": "Radiant Pink Rathian Set"
+}
+],
+"defense": 970,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv5/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Capacity Boost Lv5, Unshaken Resolve Lv2 keep your own attack pattern powered up.",
+"Critical Element Lv1 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Pink Rathian's Rampage (2 pieces) is active: Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Griffon Blazooka VI (ATK 1078, Ice 539, affinity -8%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Heavy Bowgun",
+"element": "Dragon",
+"weaponPick": {
+"name": "Radiant Griffon Blazooka VI",
+"type": "Heavy Bowgun",
+"rarity": "14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Dragon",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-griffon-blazooka-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Lumu Hat",
+"set": "Paolumu Set",
+"defense": 192,
+"image": "armor_176",
+"skills": [
+"Ammo Enhancement Lv2",
+"Windproof Lv1",
+"Flawless Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Diablos Mail",
+"set": "Diablos Set",
+"defense": 192,
+"image": "armor_157",
+"skills": [
+"Dragon Damage Up Lv3",
+"Defense Up Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Rath Heart Braces",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_188",
+"skills": [
+"Capacity Boost Lv2",
+"Hunting Instinct Lv1",
+"Recovery Booster Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Diablos Nero Coil",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_240",
+"skills": [
+"Dragon Damage Up Lv3",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rath Heart Greaves",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_236",
+"skills": [
+"Recovery Booster Lv1",
+"Capacity Boost Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 6,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Capacity Boost",
+"level": 5,
+"max": 7,
+"effect": "Damage boost after reloading.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Ammo Enhancement",
+"level": 2,
+"max": 4,
+"effect": "Stronger normal, spread and pierce bowgun ammo.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Flawless",
+"level": 1,
+"max": 3,
+"effect": "More damage while at full health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Recovery Booster",
+"level": 2,
+"max": 3,
+"effect": "Boosts healing from items and healing objects.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Defense Up",
+"level": 1,
+"max": 7,
+"effect": "Raises defense.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Windproof",
+"level": 1,
+"max": 3,
+"effect": "Protects against wind pressure.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 968,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv6/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Capacity Boost Lv5, Ammo Enhancement Lv2 keep your own attack pattern powered up.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Radiant Griffon Blazooka VI (ATK 1078, Dragon 539, affinity -8%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Bow",
+"element": "Fire",
+"weaponPick": {
+"name": "Brilliant Hippogriff (Fire)",
+"type": "Bow",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Fire",
+"elementValue": 520,
+"sharpness": "",
+"image": "brilliant-hippogriff-fire"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Rath Heart Helm",
+"set": "Pink Rathian Set",
+"defense": 192,
+"image": "armor_186",
+"skills": [
+"Fire Damage Up Lv2",
+"Hunting Instinct Lv1",
+"Health Boost Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Legiana Mail",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_212",
+"skills": [
+"Charged Power Shot Lv3",
+"Ice Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Rathalos Vambraces",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_218",
+"skills": [
+"Fire Damage Up Lv3",
+"Suppression Recovery Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Kadachi Coil",
+"set": "Radiant Kadachi Set",
+"defense": 192,
+"image": "armor_154",
+"skills": [
+"Thunder Resistance Lv1",
+"Bow Skill Boost Lv2",
+"Unleashed Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Rathalos Greaves",
+"set": "Radiant Rathalos Set",
+"defense": 194,
+"image": "armor_220",
+"skills": [
+"Adversity Lv1",
+"Fire Damage Up Lv2",
+"Critical Element Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Fire Damage Up",
+"level": 7,
+"max": 7,
+"effect": "More fire damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charged Power Shot",
+"level": 3,
+"max": 7,
+"effect": "More damage while holding a ranged charge level.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Bow Skill Boost",
+"level": 2,
+"max": 4,
+"effect": "More damage from Bow Skills 1 to 3.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 1,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Unleashed",
+"level": 1,
+"max": 5,
+"effect": "Temporary affinity boost once conditions are met.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Hunting Instinct",
+"level": 1,
+"max": 3,
+"effect": "Damage boost when using devices or endemic life.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Adversity",
+"level": 1,
+"max": 1,
+"effect": "After each faint (max 2), temporary damage and defense boost.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Boost",
+"level": 1,
+"max": 3,
+"effect": "Raises max health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Suppression Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heal when damaging a suppressed monster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Ice Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises ice resistance.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Thunder Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises thunder resistance.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Rathalos's Fervor",
+"pieces": 2,
+"needed": 3,
+"active": false,
+"text": "Critical Element +1: +5% elemental damage on critical hits.",
+"armorSet": "Radiant Rathalos Set"
+}
+],
+"defense": 966,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Radiant Rathalos",
+"cost": 3,
+"image": "5498322ec258915262c49cbafd48e4bc.png",
+"sets": [
+"Ink of Flames",
+"Ink of Guidance"
+]
+},
+{
+"name": "Kulu-Ya-Ku",
+"cost": 3,
+"image": "02389b6f84966778870fb76b25728568.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+},
+{
+"name": "Kestodon",
+"cost": 1,
+"image": "3eb158f9986bd7ebbd15b13c78b6fab4.png",
+"sets": [
+"Ink of Might",
+"Ink of Flames"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Flames",
+"count": 4,
+"text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Might",
+"count": 2,
+"text": "2-piece: Physical damage +5%."
+}
+],
+"why": [
+"Fire Damage Up Lv7/7: the biggest single damage boost against monsters weak to Fire, and stronger still against Radiant monsters.",
+"Weapon skills: Charged Power Shot Lv3, Bow Skill Boost Lv2 keep your own attack pattern powered up.",
+"Critical Element Lv1 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Visages 4331 (total cost 11/12): Radiant Kulu-Ya-Ku, Radiant Rathalos, Kulu-Ya-Ku, Kestodon. Ink of Flames x4; Ink of Guidance x2; Ink of Might x2.",
+"Weapon pick: Brilliant Hippogriff (Fire) (ATK 1040, Fire 520, affinity 0%); any Fire weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Bow",
+"element": "Water",
+"weaponPick": {
+"name": "Radiant Diablos Coilbender VI",
+"type": "Bow",
+"rarity": "11–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Water",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-diablos-coilbender-v"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Rath Heart Helm",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_232",
+"skills": [
+"Unshaken Resolve Lv1",
+"Critical Element Lv2",
+"Grace Under Pressure Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Legiana Mail",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_212",
+"skills": [
+"Charged Power Shot Lv3",
+"Ice Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Lumu Vambraces",
+"set": "Radiant Paolumu Set",
+"defense": 192,
+"image": "armor_193",
+"skills": [
+"Charged Power Shot Lv2",
+"Ballistics Lv1",
+"Gathering Master Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Tzitzi Coil",
+"set": "Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_174",
+"skills": [
+"Water Damage Up Lv2",
+"Relentless Pursuit Lv1",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Tzitzi Greaves",
+"set": "Radiant Tzitzi-Ya-Ku Set",
+"defense": 192,
+"image": "armor_205",
+"skills": [
+"Sleep Resistance Lv1",
+"Water Damage Up Lv3"
+]
+}
+],
+"skills": [
+{
+"name": "Water Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More water damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charged Power Shot",
+"level": 5,
+"max": 7,
+"effect": "More damage while holding a ranged charge level.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 1,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Ballistics",
+"level": 1,
+"max": 1,
+"effect": "Ammo and arrows reach max power at a shorter range.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 2,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Relentless Pursuit",
+"level": 1,
+"max": 3,
+"effect": "Damage boost after a stagger or suppression.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sleep Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter sleep.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Ice Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises ice resistance.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Gathering Master",
+"level": 1,
+"max": 1,
+"effect": "Gather faster without being staggered.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [],
+"defense": 966,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
+"sets": [
+"Ink of Water",
+"Ink of Protection"
+]
+},
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Radiant Barroth",
+"cost": 3,
+"image": "3324e82a4b42a04335937af407f11a73.png",
+"sets": [
+"Ink of Water"
+]
+},
+{
+"name": "Apceros",
+"cost": 1,
+"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"sets": [
+"Ink of Protection",
+"Ink of Water"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Water",
+"count": 4,
+"text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Water Damage Up Lv5/7: the biggest single damage boost against monsters weak to Water, and stronger still against Radiant monsters.",
+"Weapon skills: Charged Power Shot Lv5, Unshaken Resolve Lv1, Ballistics Lv1 keep your own attack pattern powered up.",
+"Critical Element Lv2 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Visages 4431 (total cost 12/12): Barroth, Jyuratodus, Radiant Barroth, Apceros. Ink of Water x4; Ink of Protection x2.",
+"Weapon pick: Radiant Diablos Coilbender VI (ATK 1078, Water 539, affinity -8%); any Water weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Bow",
+"element": "Thunder",
+"weaponPick": {
+"name": "Brilliant Hippogriff (Thunder)",
+"type": "Bow",
+"rarity": "9–14",
+"attack": 1040,
+"affinity": "0%",
+"element": "Thunder",
+"elementValue": 520,
+"sharpness": "",
+"image": "brilliant-hippogriff-thunder"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Rath Heart Helm",
+"set": "Radiant Pink Rathian Set",
+"defense": 196,
+"image": "armor_232",
+"skills": [
+"Unshaken Resolve Lv1",
+"Critical Element Lv2",
+"Grace Under Pressure Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Girros Mail",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_147",
+"skills": [
+"Thunder Damage Up Lv3",
+"Paralysis Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Lumu Vambraces",
+"set": "Radiant Paolumu Set",
+"defense": 192,
+"image": "armor_193",
+"skills": [
+"Charged Power Shot Lv2",
+"Ballistics Lv1",
+"Gathering Master Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Girros Coil",
+"set": "Radiant Great Girros Set",
+"defense": 192,
+"image": "armor_149",
+"skills": [
+"Thunder Damage Up Lv2",
+"Fearless Lv1",
+"Health Recovery Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Legiana Greaves",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_215",
+"skills": [
+"Blessing Lv1",
+"Charged Power Shot Lv2",
+"Insight Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Thunder Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More thunder damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charged Power Shot",
+"level": 4,
+"max": 7,
+"effect": "More damage while holding a ranged charge level.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Unshaken Resolve",
+"level": 1,
+"max": 3,
+"effect": "Damage boost during status ailments or Radiant Frenzy; shortens the Frenzy penalty.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Ballistics",
+"level": 1,
+"max": 1,
+"effect": "Ammo and arrows reach max power at a shorter range.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Critical Element",
+"level": 2,
+"max": 3,
+"effect": "More elemental damage on critical hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 1,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Grace Under Pressure",
+"level": 1,
+"max": 3,
+"effect": "Defense boost while Radiant monsters are in Radiant Rage.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Buddy Boost",
+"level": 1,
+"max": 1,
+"effect": "Raises buddy damage.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Blessing",
+"level": 1,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Health Recovery",
+"level": 1,
+"max": 3,
+"effect": "Heals the gray (recoverable) health faster.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Paralysis Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter paralysis.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Gathering Master",
+"level": 1,
+"max": 1,
+"effect": "Gather faster without being staggered.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Great Girros's Command",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Buddy Boost +1: Buddy damage x1.1.",
+"armorSet": "Radiant Great Girros Set"
+}
+],
+"defense": 966,
+"visagePattern": "4431",
+"visageCost": 12,
+"visages": [
+{
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Great Girros",
+"cost": 4,
+"image": "ae25ca060cbba447c7401de644412502.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Grace"
+]
+},
+{
+"name": "Radiant Tobi-Kadachi",
+"cost": 3,
+"image": "3e8db9f5a88aed85224990628920b679.png",
+"sets": [
+"Ink of Thunder"
+]
+},
+{
+"name": "Vespoid",
+"cost": 1,
+"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"sets": [
+"Ink of Thunder",
+"Ink of Guidance"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Thunder",
+"count": 4,
+"text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Thunder Damage Up Lv5/7: the biggest single damage boost against monsters weak to Thunder, and stronger still against Radiant monsters.",
+"Weapon skills: Charged Power Shot Lv4, Unshaken Resolve Lv1, Ballistics Lv1 keep your own attack pattern powered up.",
+"Critical Element Lv2 adds elemental damage on critical hits, so pair it with affinity skills and weak-point hits.",
+"Great Girros's Command (2 pieces) is active: Buddy Boost +1: Buddy damage x1.1.",
+"Visages 4431 (total cost 12/12): Tobi-Kadachi, Great Girros, Radiant Tobi-Kadachi, Vespoid. Ink of Thunder x4; Ink of Grace x2.",
+"Weapon pick: Brilliant Hippogriff (Thunder) (ATK 1040, Thunder 520, affinity 0%); any Thunder weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Bow",
+"element": "Ice",
+"weaponPick": {
+"name": "Cera Coilbender VI",
+"type": "Bow",
+"rarity": "13–14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Ice",
+"elementValue": 539,
+"sharpness": "",
+"image": "cera-coilbender-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Radiant Legiana Helm",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_211",
+"skills": [
+"Ice Damage Up Lv3",
+"Blessing Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Legiana Mail",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_212",
+"skills": [
+"Charged Power Shot Lv3",
+"Ice Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Legiana Vambraces",
+"set": "Legiana Set",
+"defense": 192,
+"image": "armor_183",
+"skills": [
+"Ice Damage Up Lv2",
+"Weakspot Exploit Lv1",
+"Blessing Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Radiant Kadachi Coil",
+"set": "Radiant Kadachi Set",
+"defense": 192,
+"image": "armor_154",
+"skills": [
+"Thunder Resistance Lv1",
+"Bow Skill Boost Lv2",
+"Unleashed Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Legiana Greaves",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_215",
+"skills": [
+"Blessing Lv1",
+"Charged Power Shot Lv2",
+"Insight Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Ice Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More ice damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charged Power Shot",
+"level": 5,
+"max": 7,
+"effect": "More damage while holding a ranged charge level.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Bow Skill Boost",
+"level": 2,
+"max": 4,
+"effect": "More damage from Bow Skills 1 to 3.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 4,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Weakspot Exploit",
+"level": 1,
+"max": 3,
+"effect": "Affinity boost on weak-point hits.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 1,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Unleashed",
+"level": 1,
+"max": 5,
+"effect": "Temporary affinity boost once conditions are met.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Ice Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises ice resistance.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Thunder Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises thunder resistance.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Legiana Blessing",
+"pieces": 3,
+"needed": 2,
+"active": true,
+"text": "Blessing +1: 25% chance to cut incoming damage by 15%.",
+"armorSet": "Radiant Legiana Set"
+}
+],
+"defense": 966,
+"visagePattern": "4411",
+"visageCost": 10,
+"visages": [
+{
+"name": "Jyuratodus",
+"cost": 4,
+"image": "3434d59033a60b013e626ecf1a2ce616.png",
+"sets": [
+"Ink of Water",
+"Ink of Frost"
+]
+},
+{
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
+"sets": [
+"Ink of Frost"
+]
+},
+{
+"name": "Kelbi",
+"cost": 1,
+"image": "1f8280040f26fbb0827586949c466295.png",
+"sets": [
+"Ink of Frost",
+"Ink of Grace"
+]
+},
+{
+"name": "Raphinos",
+"cost": 1,
+"image": "86b57d55a277e7170f68a4b80d2faa39.png",
+"sets": [
+"Ink of Grace",
+"Ink of Frost"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Frost",
+"count": 4,
+"text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
+},
+{
+"name": "Ink of Grace",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+}
+],
+"why": [
+"Ice Damage Up Lv5/7: the biggest single damage boost against monsters weak to Ice, and stronger still against Radiant monsters.",
+"Weapon skills: Charged Power Shot Lv5, Bow Skill Boost Lv2 keep your own attack pattern powered up.",
+"Legiana Blessing (3 pieces) is active: Blessing +1: 25% chance to cut incoming damage by 15%.",
+"Visages 4411 (total cost 10/12): Jyuratodus, Legiana, Kelbi, Raphinos. Ink of Frost x4; Ink of Grace x2.",
+"Weapon pick: Cera Coilbender VI (ATK 1078, Ice 539, affinity -8%); any Ice weapon of the same tier works if you don't own it yet."
+]
+},
+{
+"weapon": "Bow",
+"element": "Dragon",
+"weaponPick": {
+"name": "Radiant Cera Coilbender VI",
+"type": "Bow",
+"rarity": "14",
+"attack": 1078,
+"affinity": "-8%",
+"element": "Dragon",
+"elementValue": 539,
+"sharpness": "",
+"image": "radiant-cera-coilbender-vi"
+},
+"armor": [
+{
+"part": "Head",
+"name": "Diablos Nero Helm",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_icon1",
+"skills": [
+"Dragon Damage Up Lv2",
+"Fearless Lv1",
+"Guard Technique Lv1"
+]
+},
+{
+"part": "Chest",
+"name": "Radiant Legiana Mail",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_212",
+"skills": [
+"Charged Power Shot Lv3",
+"Ice Resistance Lv1"
+]
+},
+{
+"part": "Arms",
+"name": "Radiant Lumu Vambraces",
+"set": "Radiant Paolumu Set",
+"defense": 192,
+"image": "armor_193",
+"skills": [
+"Charged Power Shot Lv2",
+"Ballistics Lv1",
+"Gathering Master Lv1"
+]
+},
+{
+"part": "Waist",
+"name": "Diablos Nero Coil",
+"set": "Black Diablos Set",
+"defense": 196,
+"image": "armor_240",
+"skills": [
+"Dragon Damage Up Lv3",
+"Stun Resistance Lv1"
+]
+},
+{
+"part": "Legs",
+"name": "Radiant Legiana Greaves",
+"set": "Radiant Legiana Set",
+"defense": 194,
+"image": "armor_215",
+"skills": [
+"Blessing Lv1",
+"Charged Power Shot Lv2",
+"Insight Lv1"
+]
+}
+],
+"skills": [
+{
+"name": "Dragon Damage Up",
+"level": 5,
+"max": 7,
+"effect": "More dragon damage, stronger against Radiant monsters.",
+"kind": "element",
+"setBonus": 0
+},
+{
+"name": "Charged Power Shot",
+"level": 7,
+"max": 7,
+"effect": "More damage while holding a ranged charge level.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Ballistics",
+"level": 1,
+"max": 1,
+"effect": "Ammo and arrows reach max power at a shorter range.",
+"kind": "weapon",
+"setBonus": 0
+},
+{
+"name": "Insight",
+"level": 1,
+"max": 7,
+"effect": "Raises affinity.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Fearless",
+"level": 1,
+"max": 5,
+"effect": "More damage while you have gray (recoverable) health.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Blessing",
+"level": 2,
+"max": 5,
+"effect": "Chance to reduce damage taken.",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Guard Technique",
+"level": 1,
+"max": 5,
+"effect": "Less stagger and stamina cost when guarding.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Sturdy Guard",
+"level": 1,
+"max": 1,
+"effect": "",
+"kind": "other",
+"setBonus": 1
+},
+{
+"name": "Stun Resistance",
+"level": 1,
+"max": 3,
+"effect": "Shorter stun.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Ice Resistance",
+"level": 1,
+"max": 3,
+"effect": "Raises ice resistance.",
+"kind": "other",
+"setBonus": 0
+},
+{
+"name": "Gathering Master",
+"level": 1,
+"max": 1,
+"effect": "Gather faster without being staggered.",
+"kind": "other",
+"setBonus": 0
+}
+],
+"sets": [
+{
+"name": "Black Diablos's Rampart",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Sturdy Guard +1: Lets you guard normally unblockable attacks.",
+"armorSet": "Black Diablos Set"
+},
+{
+"name": "Legiana Blessing",
+"pieces": 2,
+"needed": 2,
+"active": true,
+"text": "Blessing +1: 25% chance to cut incoming damage by 15%.",
+"armorSet": "Radiant Legiana Set"
+}
+],
+"defense": 972,
+"visagePattern": "4331",
+"visageCost": 11,
+"visages": [
+{
+"name": "Radiant Pink Rathian",
+"cost": 4,
+"image": "530067e9687a5c2b1b90ec5e3af50214.jpg",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Radiant Diablos",
+"cost": 3,
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+},
+{
+"name": "Great Jagras",
+"cost": 3,
+"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
+"sets": [
+"Ink of Dragon",
+"Ink of Resonance"
+]
+},
+{
+"name": "Hornetaur",
+"cost": 1,
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
+"sets": [
+"Ink of Protection",
+"Ink of Dragon"
+]
+}
+],
+"visageEffects": [
+{
+"name": "Ink of Dragon",
+"count": 4,
+"text": "2-piece: Dragon damage +5%.  4-piece: After using an ultimate, dragon damage +24% for 60s."
+},
+{
+"name": "Ink of Protection",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
+},
+{
+"name": "Ink of Resonance",
+"count": 2,
+"text": "2-piece: Affinity +5%."
+}
+],
+"why": [
+"Dragon Damage Up Lv5/7: the biggest single damage boost against monsters weak to Dragon, and stronger still against Radiant monsters.",
+"Weapon skills: Charged Power Shot Lv7, Ballistics Lv1 keep your own attack pattern powered up.",
+"Black Diablos's Rampart (2 pieces) is active: Sturdy Guard +1: Lets you guard normally unblockable attacks.",
+"Legiana Blessing (2 pieces) is active: Blessing +1: 25% chance to cut incoming damage by 15%.",
+"Visages 4331 (total cost 11/12): Radiant Pink Rathian, Radiant Diablos, Great Jagras, Hornetaur. Ink of Dragon x4; Ink of Protection x2; Ink of Resonance x2.",
+"Weapon pick: Radiant Cera Coilbender VI (ATK 1078, Dragon 539, affinity -8%); any Dragon weapon of the same tier works if you don't own it yet."
+]
+}
+]

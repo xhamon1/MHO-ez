@@ -1,4 +1,4 @@
-@file:OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@file:OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class, androidx.compose.foundation.ExperimentalFoundationApi::class)
 
 package com.mhoguide.app
 
@@ -71,7 +71,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        val builds = loadBuilds(this)
+        val recs = loadRecs(this)
         val weapons = loadWeapons(this)
         val armors = loadArmors(this)
         val skills = loadSkills(this)
@@ -83,7 +83,7 @@ class MainActivity : ComponentActivity() {
         val prefs = getSharedPreferences("mho", MODE_PRIVATE)
         setContent {
             MaterialTheme(colorScheme = darkColorScheme(primary = Gold, background = Bg, surface = Card)) {
-                Surface(color = Bg, modifier = Modifier.fillMaxSize()) { Root(builds, weapons, armors, skills, visages, monsters, characters, buddies, armorSets, prefs) }
+                Surface(color = Bg, modifier = Modifier.fillMaxSize()) { Root(recs, weapons, armors, skills, visages, monsters, characters, buddies, armorSets, prefs) }
             }
         }
     }
@@ -238,14 +238,14 @@ private fun sharpColor(s: String) = when (s) {
 }
 
 @Composable
-fun Root(builds: List<Build>, weapons: List<Weapon>, armors: List<Armor>, skills: SkillData, visages: VisageData,
+fun Root(recs: List<Rec>, weapons: List<Weapon>, armors: List<Armor>, skills: SkillData, visages: VisageData,
          monsters: List<Monster>, characters: List<Character>, buddies: List<Buddy>, armorSets: List<ArmorSet>, prefs: SharedPreferences) {
     var tab by remember { mutableStateOf(0) }
     val tabs = listOf("★" to "Builds", "⚔" to "Weapons", "▣" to "Armor", "✦" to "Skills", "◈" to "Visage", "☠" to "Monsters", "♞" to "Heroes", "✚" to "Buddies")
     Column(Modifier.fillMaxSize()) {
         Box(Modifier.weight(1f)) {
             when (tab) {
-                0 -> BuildsScreen(builds, prefs, skills, weapons, visages); 1 -> WeaponsScreen(weapons); 2 -> ArmorScreen(armors, armorSets)
+                0 -> RecommendScreen(recs, prefs); 1 -> WeaponsScreen(weapons); 2 -> ArmorScreen(armors, armorSets)
                 3 -> SkillsScreen(skills); 4 -> VisagesScreen(visages); 5 -> MonstersScreen(monsters)
                 6 -> CharactersScreen(characters)
                 else -> BuddiesScreen(buddies)
@@ -797,5 +797,161 @@ fun CharacterDetail(c: Character, onBack: () -> Unit) {
         section("BEST BUDDIES", listOf(d.optString("buddies")))
         section("BEST TEAM", listOf(d.optString("team")))
         if (d.has("gear")) section("GEAR AND VISAGE", listOf(d.optString("gear")))
+    }
+}
+
+data class RecSkill(val name: String, val level: Int, val max: Int, val effect: String, val kind: String, val setBonus: Int)
+data class RecArmor(val part: String, val name: String, val set: String, val defense: Int, val image: String, val skills: List<String>)
+data class RecSet(val name: String, val pieces: Int, val needed: Int, val active: Boolean, val text: String)
+data class RecVisage(val name: String, val cost: Int, val image: String, val sets: List<String>)
+data class RecVisageEffect(val name: String, val count: Int, val text: String)
+data class Rec(val weapon: String, val element: String, val pick: Weapon?, val armor: List<RecArmor>, val skills: List<RecSkill>,
+               val sets: List<RecSet>, val defense: Int, val pattern: String, val visageCost: Int, val visages: List<RecVisage>,
+               val visageEffects: List<RecVisageEffect>, val why: List<String>)
+
+fun loadRecs(ctx: Context): List<Rec> {
+    val arr = JSONArray(ctx.assets.open("recommend.json").bufferedReader().readText())
+    fun JSONArray.objs() = (0 until length()).map { getJSONObject(it) }
+    return arr.objs().map { o ->
+        val wp = o.optJSONObject("weaponPick")?.let { Weapon(it.getString("name"), it.getString("type"), it.getString("rarity"), it.getInt("attack"),
+            it.getString("affinity"), it.getString("element"), it.getInt("elementValue"), it.optString("sharpness"), it.optString("image")) }
+        Rec(o.getString("weapon"), o.getString("element"), wp,
+            o.getJSONArray("armor").objs().map { RecArmor(it.getString("part"), it.getString("name"), it.getString("set"), it.getInt("defense"), it.getString("image"), it.getJSONArray("skills").strs()) },
+            o.getJSONArray("skills").objs().map { RecSkill(it.getString("name"), it.getInt("level"), it.getInt("max"), it.getString("effect"), it.getString("kind"), it.getInt("setBonus")) },
+            o.getJSONArray("sets").objs().map { RecSet(it.getString("name"), it.getInt("pieces"), it.getInt("needed"), it.getBoolean("active"), it.getString("text")) },
+            o.getInt("defense"), o.getString("visagePattern"), o.getInt("visageCost"),
+            o.getJSONArray("visages").objs().map { RecVisage(it.getString("name"), it.getInt("cost"), it.getString("image"), it.getJSONArray("sets").strs()) },
+            o.getJSONArray("visageEffects").objs().map { RecVisageEffect(it.getString("name"), it.getInt("count"), it.getString("text")) },
+            o.getJSONArray("why").strs())
+    }
+}
+
+@Composable
+fun SectionTitle(text: String) = Text(text, color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp,
+    modifier = Modifier.padding(16.dp, 18.dp, 16.dp, 2.dp))
+
+@Composable
+fun StatChip(label: String, value: String, modifier: Modifier = Modifier) {
+    Column(modifier.background(Card2, RoundedCornerShape(12.dp)).padding(vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(value, color = Gold, fontSize = 20.sp, fontWeight = FontWeight.Black)
+        Text(label, color = Color(0xFF8E8E98), fontSize = 11.sp)
+    }
+}
+
+@Composable
+fun RecommendScreen(recs: List<Rec>, prefs: SharedPreferences) {
+    val weapons = remember { recs.map { it.weapon }.distinct() }
+    var weapon by remember { mutableStateOf(prefs.getString("sel_w", null)?.takeIf { it in weapons } ?: weapons.first()) }
+    var element by remember { mutableStateOf(prefs.getString("sel_e", null)?.takeIf { it in ELEMENTS } ?: "Fire") }
+    val rec = recs.firstOrNull { it.weapon == weapon && it.element == element }
+    val accent = ELEMENT_COLOR[element] ?: Gold
+    val m = Modifier.padding(horizontal = 16.dp, vertical = 5.dp)
+    LazyColumn(Modifier.fillMaxSize().statusBarsPadding(), contentPadding = PaddingValues(bottom = 32.dp)) {
+        stickyHeader {
+            Column(Modifier.fillMaxWidth().background(Bg).padding(16.dp, 8.dp, 16.dp, 10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("MHO-ez", fontSize = 22.sp, fontWeight = FontWeight.Black, color = Gold)
+                    Spacer(Modifier.width(10.dp))
+                    Text("Pick a weapon and an element", color = Color(0xFF8E8E98), fontSize = 12.sp)
+                }
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(weapons) { w -> Pill(w, Gold, weapon == w, WEAPON_ICONS[w]) { weapon = w; prefs.edit().putString("sel_w", w).apply() } }
+                }
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(ELEMENTS) { e -> Pill(e, ELEMENT_COLOR[e]!!, element == e, elementIcon(e)) { element = e; prefs.edit().putString("sel_e", e).apply() } }
+                }
+            }
+        }
+        if (rec == null) { item { Text("No build for this selection.", color = Color(0xFFB8B8C0), modifier = m) }; return@LazyColumn }
+        item {
+            Column(m.fillMaxWidth().background(Card, RoundedCornerShape(18.dp)).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    AsyncImage(elementIcon(element), null, Modifier.size(34.dp)); Spacer(Modifier.width(10.dp))
+                    Column {
+                        Text("${rec.weapon} · ${rec.element}", fontSize = 22.sp, fontWeight = FontWeight.Black, color = Color.White)
+                        Text("Best build against monsters weak to ${rec.element}", color = accent, fontSize = 13.sp)
+                    }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    StatChip("TOTAL DEF", "${rec.defense}", Modifier.weight(1f))
+                    StatChip("VISAGE", rec.pattern, Modifier.weight(1f))
+                    StatChip("VISAGE COST", "${rec.visageCost}/12", Modifier.weight(1f))
+                }
+            }
+        }
+        item { SectionTitle("WEAPON") }
+        rec.pick?.let { w -> item { Box(m) { WeaponCard(w) } } }
+        item { Text("Stats at max upgrade. Any ${rec.element} ${rec.weapon} of a similar tier works.", color = Color(0xFF8E8E98), fontSize = 12.sp, modifier = Modifier.padding(horizontal = 16.dp)) }
+        item { SectionTitle("ARMOR") }
+        items(rec.armor) { a ->
+            Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp)) {
+                Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
+                    if (a.image.isNotBlank()) AsyncImage(CDN + "article_tools/mhoutlanders/gacha/" + a.image + ".png", a.name, Modifier.size(52.dp))
+                }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                    Text(a.name, fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                    Text("${a.part} · ${a.set} · DEF ${a.defense}", color = Color(0xFF8E8E98), fontSize = 12.sp)
+                    a.skills.forEach { Text("• $it", color = Color(0xFFD8D8E0), fontSize = 13.sp) }
+                }
+            }
+        }
+        item { SectionTitle("SKILLS AND WHAT THEY DO") }
+        items(rec.skills) { s ->
+            val col = when (s.kind) { "element" -> accent; "weapon" -> Gold; else -> Color(0xFF9A9AA6) }
+            Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Row {
+                    Text(s.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                    Text("Lv ${s.level}/${s.max}" + if (s.setBonus > 0) "  (+${s.setBonus} set)" else "", color = col, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                }
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+                    repeat(s.max) { i -> Box(Modifier.weight(1f).height(6.dp).background(if (i < s.level) col else Color(0xFF33333A), RoundedCornerShape(3.dp))) }
+                }
+                Text(s.effect, color = Color(0xFFB8B8C0), fontSize = 13.sp)
+            }
+        }
+        if (rec.sets.isNotEmpty()) {
+            item { SectionTitle("SET BONUSES") }
+            items(rec.sets) { st ->
+                Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Row {
+                        Text(st.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                        Text(if (st.active) "ACTIVE ${st.pieces}/${st.needed}" else "${st.pieces}/${st.needed}", color = if (st.active) Color(0xFF5CC85C) else Color(0xFF8E8E98), fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                    }
+                    Text(st.text, color = Color(0xFFB8B8C0), fontSize = 13.sp)
+                }
+            }
+        }
+        item { SectionTitle("VISAGE  ${rec.pattern}") }
+        item { Text("Equip these 4 visages: total cost ${rec.visageCost} of 12. Two visages of one set unlock its 2-piece bonus, four unlock the 4-piece bonus.",
+            color = Color(0xFF8E8E98), fontSize = 12.sp, modifier = Modifier.padding(horizontal = 16.dp)) }
+        items(rec.visages) { v ->
+            Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
+                    AsyncImage(CDN + "img/" + v.image, v.name, Modifier.size(52.dp))
+                }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("Visage: ${v.name}", fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                    Text(v.sets.joinToString("  ·  "), color = Color(0xFFB8B8C0), fontSize = 12.sp)
+                }
+                Text("Cost ${v.cost}", color = Gold, fontWeight = FontWeight.Bold)
+            }
+        }
+        items(rec.visageEffects) { e ->
+            Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Row {
+                    Text(e.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                    Text("x${e.count}", color = Gold, fontWeight = FontWeight.Bold)
+                }
+                Text(e.text, color = Color(0xFFB8B8C0), fontSize = 13.sp)
+            }
+        }
+        item { SectionTitle("WHY THIS BUILD") }
+        items(rec.why) { w ->
+            Text(w, color = Color(0xFFD8D8E0), fontSize = 14.sp, lineHeight = 20.sp, modifier = m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp))
+        }
+        item { Text("Computed from the armor (21 sets at max upgrade), weapon, skill and visage data in this app. Visage Core Effects are not included, so choose the Core slot in game.",
+            color = Color(0xFF6E6E78), fontSize = 11.sp, modifier = Modifier.padding(16.dp, 12.dp)) }
     }
 }
