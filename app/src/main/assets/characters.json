@@ -48,14 +48,31 @@
 "how": "Limited Recruitment",
 "image": "9d1497be7cea177f0a21aca743a2121a.png",
 "details": {
-"tier": "SS",
-"tiers": "Overall tier SS",
+"tiers": "Tier S · Assault · Long Sword · Fire",
 "review": [
-"Moment of Insight, a perfect-timing input, is the best move for both offense and defense.",
-"The damage-focused Ultimate suits playing Midori as your main.",
-"The first hit of a special move counts as a dodge and raises the Spirit Gauge, so Perfect Evade plus the dodge window pushes damage even higher."
+"Mobile Assault fighter: builds up her Spirit Gauge quickly, then releases it in explosive combos.",
+"Skill 2 (Blade of Truth) raises the gauge level in one hit and is great for cutting tails.",
+"Works best with fire gear and a mono-fire team."
 ],
-"team": "Midori + Ryunosuke + Fated Adventurer (Long Sword) + Haze. Fire team: Midori, Ryunosuke, Fated Adventurer (Great Sword), Haze."
+"passive": "Exclusive trait Grand Entrance: spending a Spirit Gauge level gives +5% damage for 5s, stacking up to 3 times.",
+"tips": [
+"Fill the Spirit Gauge with a full Basic Attack combo (Chain Slash).",
+"At about 70% gauge, use Skill 2 (Blade of Truth) to raise the gauge level; repeat until level 3.",
+"Land Perfect Evade combos whenever possible: they raise the gauge level even when the gauge is empty.",
+"Apply team buffs and enemy debuffs first, then use the Ultimate (Curtain Call) while the gauge is red.",
+"Chain Skill 3 (Moment of Insight) three times; press when the circles overlap for extra damage. Timing the first cast on an enemy attack parries it.",
+"Priority for engravings: Elemental Specialization, Ultimate, Core Passive, Skill Boost, Core Attribute."
+],
+"insights": [
+"Maple Season Melody (30 pts): Skill 2 or Standing Spin Slash hits give a Maple Season stack (+9% skill damage for 30s, up to 3).",
+"Momentary Resonance (30 pts): longer dodge invincibility and easier Perfect Evade.",
+"Majestic Fireworks (30 pts): using the Ultimate gives +18% fire skill damage for 30s.",
+"Maple Season Echo (30 pts): Skill 3 deals +34% damage during Maple Season.",
+"Shadow Legion (30 pts): on Ultimate, +40% skill damage and +20% part-break efficiency."
+],
+"buddies": "Kojiro (+30% fire damage for 10s after rupture damage, easy with Blade of Truth). Alternative: Banako (+0.6% squad Affinity).",
+"team": "Midori + Fated Adventurer (Fire weapon) + Raya (disrupts and traps) + Ryunosuke (heals, fire buff, status immunity).",
+"gear": "Around AR 29: Wyvern Blade \"Fall\" II with Rathalos Helm II, Rathalos Mail II, Rathian Vambraces II, Rathalos Coil II and Anja Greaves II for Fire Damage Up, Weakspot Exploit, Flash Draw, Breaker and Health Cycle. Visage: Radiant Rathian with the Ink of Flames set (4 pieces); prioritize Affinity and elemental damage stats. Source: Gamingdeputy."
 }
 },
 {
@@ -73,6 +90,7 @@
 "tier": "SS",
 "tiers": "Overall tier SS",
 "review": [
+"Agile aerial Disruptor that applies dragon debuffs to a chosen monster part, boosting damage from dragon allies. One of the best supports for a full-dragon team: fast attacks and a suppressing Ultimate raise her allies' damage ceiling.",
 "Spinning lunges deal high damage and stick to monsters well, especially in Demon Mode.",
 "Raises allies' Dragon damage as well as its own, so Dragon teammates benefit.",
 "Gains a lot from duplicates, and is strong against monsters weak to dragon such as most Elder Dragons."
@@ -94,6 +112,7 @@
 "tier": "S",
 "tiers": "Overall tier S",
 "review": [
+"Versatile thunder support: fast attacks while raising Affinity and elemental critical damage for the whole team, whatever the element, so Haze fits almost any composition.",
 "Best all-round buffer: stacks Affinity and Elemental Critical Damage through the Ultimate and Squadmate Skill.",
 "Shines as a sub member thanks to powerful Squadmate Skills.",
 "Controlled, it keeps up flurries of attacks while canceling monster attacks. Obtainable through Adventurers' Guild events."
@@ -115,6 +134,7 @@
 "tier": "S",
 "tiers": "Overall tier S",
 "review": [
+"Shield-based support: provides a shield, heals through his Buddy, and gives Affinity buffs to himself and allies. Good dragon damage and a defensive moveset keep him durable all fight.",
 "The Ultimate gives the party shields and an Affinity buff.",
 "Controlled, it balances damage and support as a Dragon attacker with charges, guards and Unwavering.",
 "Using Perfect Guard makes hunts smoother."
@@ -136,6 +156,7 @@
 "tier": "A",
 "tiers": "Overall tier A",
 "review": [
+"Ice Assaulter who deals huge charged damage and stuns targets with the Hammer. His kit removes the Hammer's sluggish repositioning normally needed to hit the monster's head.",
 "Spends Core Energy to deal big damage.",
 "Builds Steam Energy and converts it into Core Energy.",
 "Perfect Evade and counters remove openings."
@@ -157,6 +178,7 @@
 "tier": "S",
 "tiers": "Overall tier S",
 "review": [
+"Agile Disruptor with the Heavy Bowgun. Charging into monsters launches her airborne for aerial strikes, and her fully charged Ultimate fires a projectile that paralyzes enemies for a long time.",
 "Strong support from the Ultimate (paralysis suppression) and passives.",
 "Long airtime keeps damage steady while dodging attacks in the air.",
 "Burst damage during openings is somewhat modest."
@@ -178,6 +200,7 @@
 "tier": "S",
 "tiers": "Overall tier S",
 "review": [
+"Elusive, mobile Assaulter who deals thunder damage with the Bow and repositions easily without losing momentum.",
 "Piercing arrows deal high damage to large monsters (more hits the bigger the target).",
 "Step movement lets you dodge while fighting.",
 "Burst damage during openings is especially high; positioning matters."
@@ -199,6 +222,7 @@
 "tier": "A",
 "tiers": "Overall tier A",
 "review": [
+"Slow but powerful Disruptor who stacks Heat through offensive and defensive actions.",
 "The Ultimate's flash leaves monsters dazed for a long time.",
 "Core Passive raises the damage dazed monsters take.",
 "Controlled, no charged attacks are needed, so a Great Sword user has few openings."
@@ -220,6 +244,7 @@
 "tier": "B",
 "tiers": "Overall tier B",
 "review": [
+"Support who deals fire damage with the Long Sword. His kit runs on the Feast mechanic, which gives up to three specific buffs; once all are active he enters an empowered state with even more damage.",
 "The Ultimate boosts allies' Fire damage and nullifies status ailments.",
 "The Squadmate Skill can also cure ailments and heal.",
 "Controlled, it stacks buffs over time to enter an enhanced state."
@@ -241,6 +266,7 @@
 "tier": "B",
 "tiers": "Overall tier B",
 "review": [
+"Fast fire Disruptor with Dual Blades. Deals sustained damage and can trap enemies in place, which makes the team's work easier.",
 "The Ultimate sets a trap that binds monsters.",
 "In Demon Mode, more hits and mobility deliver high fire damage.",
 "Dodging with Skill 2 enables a powerful counter with Rising Whirling Dance."
@@ -262,6 +288,7 @@
 "tier": "C",
 "tiers": "Overall tier C",
 "review": [
+"Assault Lance user who builds Sharpness through attacks and counters. At max Sharpness his skills are empowered and deal far more damage, and his Ultimate blocks monster attacks and fully interrupts their chains.",
 "Perfect Guards and counters let you play safely.",
 "Build Sharpness for high damage with charges and counters.",
 "The Ultimate protects allies, useful solo and in multiplayer."
@@ -283,6 +310,7 @@
 "tier": "A",
 "tiers": "Overall tier A",
 "review": [
+"Support archer who applies spore stacks to enemies and can detonate them for rupture damage. Also heals and boosts team damage through her Ultimate and Squadmate Skill.",
 "The Ultimate boosts the squad's damage and heals them.",
 "The Squadmate Skill greatly boosts allies' water damage.",
 "Controlled, long range and high mobility let you fight safely."

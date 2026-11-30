@@ -796,5 +796,6 @@ fun CharacterDetail(c: Character, onBack: () -> Unit) {
         section("BEST INSIGHTS", list("insights"))
         section("BEST BUDDIES", listOf(d.optString("buddies")))
         section("BEST TEAM", listOf(d.optString("team")))
+        if (d.has("gear")) section("GEAR AND VISAGE", listOf(d.optString("gear")))
     }
 }
