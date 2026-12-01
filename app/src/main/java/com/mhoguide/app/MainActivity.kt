@@ -473,7 +473,7 @@ fun VisagesScreen(data: VisageData) {
             items(list, key = { it.name }) { v ->
                 Row(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
                     Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-                        AsyncImage(CDN + "img/" + v.image, v.name, Modifier.size(52.dp))
+                        GoldIcon(CDN + "img/" + v.image, v.name, 52.dp)
                     }
                     Spacer(Modifier.width(12.dp))
                     Column(Modifier.weight(1f)) {
@@ -926,13 +926,14 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
             }
         }
     }
+    if (rec.visages.isNotEmpty()) {
     item { SectionTitle("VISAGE  ${rec.pattern}") }
     item { Text("Order: Core slot first, then the rest. Cost ${rec.visageCost}/12. Use Superior (gold) visages at max level. Proof of Mastery counts the Core slot visage as +1 in its set. Two visages of a set unlock its 2-piece bonus, four unlock the 4-piece bonus.",
         color = dim, fontSize = 12.sp, modifier = Modifier.padding(horizontal = 16.dp)) }
     items(rec.visages) { v ->
         Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(56.dp).border(2.dp, Gold, RoundedCornerShape(12.dp)).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-                AsyncImage(CDN + "img/" + v.image, v.name, Modifier.size(52.dp))
+                GoldIcon(CDN + "img/" + v.image, v.name, 52.dp)
             }
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
@@ -951,11 +952,12 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
             Text(e.text, color = Color(0xFFB8B8C0), fontSize = 13.sp)
         }
     }
+    }
     item { SectionTitle("WHY THIS BUILD") }
     items(rec.why) { w ->
         Text(w, color = Color(0xFFD8D8E0), fontSize = 14.sp, lineHeight = 20.sp, modifier = m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp))
     }
-    item { Text("Computed from the armor (21 sets at max upgrade), weapon, skill and visage data in this app. Visage Core Effects are not included, so choose the Core slot in game.",
+    item { Text("Computed from armor of rarity 11 and above (max upgrade), weapon, skill and visage data in this app. Visage core effects are included only for the visages where the effect is known.",
         color = Color(0xFF6E6E78), fontSize = 11.sp, modifier = Modifier.padding(16.dp, 12.dp)) }
 }
 
@@ -993,8 +995,10 @@ fun RecommendScreen(recs: List<Rec>, prefs: SharedPreferences) {
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     StatChip("TOTAL DEF", "${rec.defense}", Modifier.weight(1f))
-                    StatChip("VISAGE", rec.pattern, Modifier.weight(1f))
-                    StatChip("VISAGE COST", "${rec.visageCost}/12", Modifier.weight(1f))
+                    if (rec.visages.isNotEmpty()) {
+                        StatChip("VISAGE", rec.pattern, Modifier.weight(1f))
+                        StatChip("VISAGE COST", "${rec.visageCost}/12", Modifier.weight(1f))
+                    }
                 }
             }
         }
@@ -1158,4 +1162,27 @@ fun DatabaseScreen(weapons: List<Weapon>, armors: List<Armor>, skills: SkillData
             }
         }
     }
+}
+
+private val HUE_TO_GOLD = androidx.compose.ui.graphics.ColorMatrix(floatArrayOf(-0.4129f, 0.5394f, 0.8735f, 0.0000f, 0.0000f, 0.4523f, 0.6662f, -0.1185f, 0.0000f, 0.0000f, -0.3095f, 1.7108f, -0.4013f, 0.0000f, 0.0000f, 0.0000f, 0.0000f, 0.0000f, 1.0000f, 0.0000f))
+
+@Composable
+fun GoldIcon(url: String, desc: String, size: androidx.compose.ui.unit.Dp) {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    var purple by remember(url) { mutableStateOf(false) }
+    val req = remember(url) { coil.request.ImageRequest.Builder(ctx).data(url).allowHardware(false).build() }
+    AsyncImage(model = req, contentDescription = desc, modifier = Modifier.size(size),
+        colorFilter = if (purple) androidx.compose.ui.graphics.ColorFilter.colorMatrix(HUE_TO_GOLD) else null,
+        onSuccess = { st ->
+            val bmp = (st.result.drawable as? android.graphics.drawable.BitmapDrawable)?.bitmap
+            if (bmp != null && bmp.width > 8 && bmp.height > 8) {
+                var hits = 0
+                val hsv = FloatArray(3)
+                listOf(0.10f to 0.25f, 0.10f to 0.5f, 0.10f to 0.75f, 0.90f to 0.25f, 0.90f to 0.5f, 0.90f to 0.75f).forEach { (fx, fy) ->
+                    android.graphics.Color.colorToHSV(bmp.getPixel((bmp.width * fx).toInt(), (bmp.height * fy).toInt()), hsv)
+                    if (hsv[0] in 230f..340f && hsv[1] > 0.10f) hits++
+                }
+                purple = hits >= 3
+            }
+        })
 }
