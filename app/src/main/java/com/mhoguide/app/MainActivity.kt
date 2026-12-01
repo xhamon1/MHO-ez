@@ -11,11 +11,13 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -809,7 +811,7 @@ data class RecWeapon(val name: String, val type: String, val rarity: String, val
 data class Rec(val weapon: String, val element: String, val mode: String, val options: List<RecWeapon>, val armor: List<RecArmor>,
                val skills: List<RecSkill>, val sets: List<RecSet>, val defense: Int, val pattern: String, val visageCost: Int,
                val visages: List<RecVisage>, val visageEffects: List<RecVisageEffect>, val why: List<String>)
-data class RecBuddy(val name: String, val tier: String, val type: String, val image: String, val note: String, val why: String)
+data class RecBuddy(val name: String, val tier: String, val type: String, val image: String, val note: String, val why: String, val match: Int)
 data class CharRec(val name: String, val buddies: List<RecBuddy>, val recs: List<Rec>)
 
 private fun JSONArray.objs() = (0 until length()).map { getJSONObject(it) }
@@ -831,7 +833,7 @@ fun loadRecs(ctx: Context): List<Rec> =
 fun loadCharRecs(ctx: Context): List<CharRec> =
     JSONArray(ctx.assets.open("character_recs.json").bufferedReader().readText()).objs().map { o ->
         CharRec(o.getString("name"),
-            o.getJSONArray("buddies").objs().map { RecBuddy(it.getString("name"), it.getString("tier"), it.getString("type"), it.getString("image"), it.getString("note"), it.getString("why")) },
+            o.getJSONArray("buddies").objs().map { RecBuddy(it.getString("name"), it.getString("tier"), it.getString("type"), it.getString("image"), it.getString("note"), it.getString("why"), it.getInt("match")) },
             o.getJSONArray("recs").objs().map { parseRec(it) })
     }
 
@@ -880,8 +882,8 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
             }
         }
     }
-    optionCards(normal, "Normal weapons")
     optionCards(s0, "Season 0 exclusive weapon")
+    optionCards(normal, "Normal weapons")
     item { SectionTitle("ARMOR") }
     items(rec.armor) { a ->
         Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp)) {
@@ -925,16 +927,16 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
         }
     }
     item { SectionTitle("VISAGE  ${rec.pattern}") }
-    item { Text("Total cost ${rec.visageCost}/12 across ${rec.visages.size} visages. Use Superior (gold) rarity for every visage. Two visages of one set unlock its 2-piece bonus, four unlock the 4-piece bonus.",
+    item { Text("Order: Core slot first, then the rest. Cost ${rec.visageCost}/12. Use Superior (gold) visages at max level. Proof of Mastery counts the Core slot visage as +1 in its set. Two visages of a set unlock its 2-piece bonus, four unlock the 4-piece bonus.",
         color = dim, fontSize = 12.sp, modifier = Modifier.padding(horizontal = 16.dp)) }
     items(rec.visages) { v ->
         Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
+            Box(Modifier.size(56.dp).border(2.dp, Gold, RoundedCornerShape(12.dp)).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
                 AsyncImage(CDN + "img/" + v.image, v.name, Modifier.size(52.dp))
             }
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
-                Text("Visage: ${v.name}", fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                Text((if (v === rec.visages.first()) "CORE SLOT · " else "") + "Visage: ${v.name}", fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
                 Text(v.sets.joinToString("  ·  "), color = Color(0xFFB8B8C0), fontSize = 12.sp)
             }
             Text("Cost ${v.cost}", color = Gold, fontWeight = FontWeight.Bold)
@@ -1075,6 +1077,13 @@ fun CharacterBuildDetail(c: Character, cr: CharRec, onBack: () -> Unit) {
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                     Row { Text(b.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
                         Text("${b.tier} · ${b.type}", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold) }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Box(Modifier.weight(1f).height(8.dp).background(Color(0xFF33333A), RoundedCornerShape(4.dp))) {
+                            Box(Modifier.fillMaxWidth(b.match / 100f).fillMaxHeight().background(Gold, RoundedCornerShape(4.dp)))
+                        }
+                        Spacer(Modifier.width(8.dp))
+                        Text("${b.match}% match", color = Gold, fontWeight = FontWeight.Black, fontSize = 13.sp)
+                    }
                     Text(b.why, color = Gold, fontSize = 12.sp)
                     Text(b.note, color = Color(0xFFB8B8C0), fontSize = 13.sp)
                 }

@@ -214,21 +214,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -264,19 +264,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -285,7 +290,7 @@
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.)",
 "Critical power: Critical Element Lv3 - affinity keeps Critical Element triggering.",
 "Set bonus active - Rathalos's Fervor (3 pieces): Critical Element +1: +5% elemental damage on critical hits.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -502,9 +507,17 @@
 }
 ],
 "defense": 962,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -515,21 +528,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -553,14 +556,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -569,7 +577,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Immovable Stance Lv3 (After ferocity triggers: damage +12% for 30s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (3 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -765,9 +773,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -775,15 +791,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -805,16 +812,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -824,16 +836,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -841,7 +843,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Immovable Stance Lv5 (After ferocity triggers: damage +20% for 30s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (3 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -1058,9 +1060,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -1077,15 +1087,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -1109,14 +1110,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -1129,7 +1130,7 @@
 "Ice Damage Up Lv3 gives +9% Ice damage against regular monsters.",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.); Immovable Stance Lv2 (After ferocity triggers: damage +8% for 30s.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -1347,9 +1348,17 @@
 }
 ],
 "defense": 970,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -1357,15 +1366,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -1378,25 +1378,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -1406,16 +1411,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -1423,7 +1418,7 @@
 "Dragon Damage Up Lv2 gives +6% Dragon damage against regular monsters.",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.); Immovable Stance Lv2 (After ferocity triggers: damage +8% for 30s.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -1640,21 +1635,21 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -1690,19 +1685,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -1710,7 +1710,7 @@
 "Fire Damage Up Lv3 gives +9% Fire damage against regular monsters.",
 "Weapon skills: Flash Draw Lv5 (After a Draw attack: damage +20% for 30s.); Counter Boost Lv5 (After a Perfect Evade or Parry: damage +20% for 20s.)",
 "Critical power: Weakspot Exploit Lv1, Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -1938,9 +1938,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -1951,21 +1959,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -1989,21 +1987,26 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Flash Draw Lv5 (After a Draw attack: damage +20% for 30s.); Counter Boost Lv5 (After a Perfect Evade or Parry: damage +20% for 20s.)",
 "Critical power: Insight Lv2, Weakspot Exploit Lv1, Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -2231,9 +2234,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -2241,15 +2252,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -2271,16 +2273,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -2290,23 +2297,13 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Flash Draw Lv5 (After a Draw attack: damage +20% for 30s.); Counter Boost Lv5 (After a Perfect Evade or Parry: damage +20% for 20s.)",
 "Critical power: Insight Lv2, Weakspot Exploit Lv1, Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -2501,9 +2498,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -2520,15 +2525,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -2552,14 +2548,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -2573,7 +2569,7 @@
 "Weapon skills: Flash Draw Lv5 (After a Draw attack: damage +20% for 30s.); Counter Boost Lv3 (After a Perfect Evade or Parry: damage +12% for 20s.)",
 "Critical power: Weakspot Exploit Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Dance (2 pieces): Ice Resistance +1: Ice resistance +6.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -2801,9 +2797,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -2811,15 +2815,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -2832,25 +2827,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -2860,23 +2860,13 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Flash Draw Lv5 (After a Draw attack: damage +20% for 30s.); Counter Boost Lv5 (After a Perfect Evade or Parry: damage +20% for 20s.)",
 "Critical power: Insight Lv2, Weakspot Exploit Lv1, Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -3104,21 +3094,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -3154,19 +3144,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -3175,7 +3170,7 @@
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -3413,9 +3408,17 @@
 }
 ],
 "defense": 962,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -3426,21 +3429,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -3464,14 +3457,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -3479,7 +3477,7 @@
 "Water Damage Up Lv3 gives +9% Water damage against regular monsters.",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Demonic Strength Lv4 (Elemental attack +25. While in Demon Mode: damage +20%.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -3717,9 +3715,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -3727,15 +3733,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -3757,16 +3754,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -3776,23 +3778,13 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Demonic Strength Lv4 (Elemental attack +25. While in Demon Mode: damage +20%.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -4008,9 +4000,17 @@
 }
 ],
 "defense": 970,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -4027,15 +4027,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -4059,14 +4050,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -4079,7 +4070,7 @@
 "Ice Damage Up Lv3 gives +9% Ice damage against regular monsters.",
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -4313,9 +4304,17 @@
 }
 ],
 "defense": 972,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -4323,15 +4322,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -4344,25 +4334,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -4372,16 +4367,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -4390,7 +4375,7 @@
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -4615,21 +4600,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -4665,19 +4650,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -4687,7 +4677,7 @@
 "Critical power: Critical Element Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Rathalos's Fervor (3 pieces): Critical Element +1: +5% elemental damage on critical hits.",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -4894,9 +4884,17 @@
 }
 ],
 "defense": 962,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -4907,21 +4905,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -4945,14 +4933,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -4960,7 +4953,7 @@
 "Water Damage Up Lv6 gives +20% Water damage against regular monsters.",
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Intimidation Lv2 (While building stun: damage +7% for 15s.)",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -5179,9 +5172,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -5189,15 +5190,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -5219,16 +5211,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -5238,16 +5235,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -5255,7 +5242,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Intimidation Lv4 (Elemental attack +25. While building stun: damage +16% for 15s.)",
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -5492,9 +5479,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -5511,15 +5506,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -5543,14 +5529,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -5564,7 +5550,7 @@
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Intimidation Lv2 (While building stun: damage +7% for 15s.)",
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -5802,9 +5788,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -5812,15 +5806,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -5833,25 +5818,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -5861,16 +5851,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -5879,7 +5859,7 @@
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Intimidation Lv2 (While building stun: damage +7% for 15s.)",
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -6106,21 +6086,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -6156,19 +6136,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -6176,7 +6161,7 @@
 "Fire Damage Up Lv2 gives +6% Fire damage against regular monsters.",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Pierce Lv2 (After 3 hits on the same part within 8s: damage +7% for 30s.); Offensive Defense Lv3 (After a Perfect Guard: damage +12% for 30s.)",
 "Critical power: Critical Element Lv1, Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -6352,9 +6337,17 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -6365,21 +6358,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -6403,14 +6386,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -6418,7 +6406,7 @@
 "Water Damage Up Lv6 gives +20% Water damage against regular monsters.",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Pierce Lv2 (After 3 hits on the same part within 8s: damage +7% for 30s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -6625,9 +6613,17 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -6635,15 +6631,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -6665,16 +6652,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -6684,16 +6676,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -6701,7 +6683,7 @@
 "Thunder Damage Up Lv3 gives +9% Thunder damage against regular monsters.",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Pierce Lv2 (After 3 hits on the same part within 8s: damage +7% for 30s.); Offensive Defense Lv2 (After a Perfect Guard: damage +8% for 30s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -6916,9 +6898,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -6935,15 +6925,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -6967,14 +6948,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -6987,7 +6968,7 @@
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Offensive Defense Lv5 (After a Perfect Guard: damage +20% for 30s.); Pierce Lv2 (After 3 hits on the same part within 8s: damage +7% for 30s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Paolumu's Presence (2 pieces): Health Recovery +1: Gray health recovers 2x faster after taking damage.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -7206,9 +7187,17 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -7216,15 +7205,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -7237,25 +7217,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -7265,16 +7250,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -7282,7 +7257,7 @@
 "Dragon Damage Up Lv3 gives +9% Dragon damage against regular monsters.",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Pierce Lv2 (After 3 hits on the same part within 8s: damage +7% for 30s.); Offensive Defense Lv2 (After a Perfect Guard: damage +8% for 30s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -7520,21 +7495,21 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -7570,26 +7545,31 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Morph Boost Lv4 (Elemental attack +25. When the weapon transforms: damage +16% for 60s.); Guard Technique Lv1 (Slightly reduces impact when guarding.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -7828,9 +7808,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -7841,21 +7829,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -7879,14 +7857,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -7894,7 +7877,7 @@
 "Water Damage Up Lv2 gives +6% Water damage against regular monsters.",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Morph Boost Lv4 (Elemental attack +25. When the weapon transforms: damage +16% for 60s.); Guard Technique Lv1 (Slightly reduces impact when guarding.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -8133,9 +8116,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -8143,15 +8134,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -8173,16 +8155,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -8192,16 +8179,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -8209,7 +8186,7 @@
 "Thunder Damage Up Lv2 gives +6% Thunder damage against regular monsters.",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Morph Boost Lv4 (Elemental attack +25. When the weapon transforms: damage +16% for 60s.); Guard Technique Lv1 (Slightly reduces impact when guarding.)",
 "Set bonus active - Great Girros's Command (3 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -8407,9 +8384,17 @@
 ],
 "sets": [],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -8426,15 +8411,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -8458,14 +8434,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -8477,7 +8453,7 @@
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Ice Damage Up Lv3 gives +9% Ice damage against regular monsters.",
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Morph Boost Lv2 (When the weapon transforms: damage +7% for 60s.)",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -8704,9 +8680,17 @@
 }
 ],
 "defense": 974,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -8714,15 +8698,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -8735,25 +8710,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -8763,16 +8743,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -8780,7 +8750,7 @@
 "Dragon Damage Up Lv5 gives +16% Dragon damage against regular monsters.",
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Morph Boost Lv2 (When the weapon transforms: damage +7% for 60s.); Guard Technique Lv1 (Slightly reduces impact when guarding.)",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -8999,21 +8969,21 @@
 ],
 "sets": [],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -9049,19 +9019,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -9069,7 +9044,7 @@
 "Fire Damage Up Lv3 gives +9% Fire damage against regular monsters.",
 "Weapon skills: Capacity Boost Lv5 (After reloading: damage +20% for 30s.); Ammo Enhancement Lv2 (Normal, Spread and Pierce ammo damage +7%.); Combo Enhancement Lv3 (Landing 5 hits within 3s: damage +12% for 12s.)",
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -9287,9 +9262,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -9300,21 +9283,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -9338,14 +9311,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -9353,7 +9331,7 @@
 "Water Damage Up Lv3 gives +9% Water damage against regular monsters.",
 "Weapon skills: Capacity Boost Lv7 (Elemental attack +50. After reloading: damage +31% for 30s.); Ammo Enhancement Lv2 (Normal, Spread and Pierce ammo damage +7%.)",
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -9571,9 +9549,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -9581,15 +9567,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -9611,16 +9588,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -9630,16 +9612,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -9647,7 +9619,7 @@
 "Thunder Damage Up Lv3 gives +9% Thunder damage against regular monsters.",
 "Weapon skills: Capacity Boost Lv7 (Elemental attack +50. After reloading: damage +31% for 30s.); Ammo Enhancement Lv2 (Normal, Spread and Pierce ammo damage +7%.)",
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -9865,9 +9837,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -9884,15 +9864,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -9916,14 +9887,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -9935,7 +9906,7 @@
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Capacity Boost Lv7 (Elemental attack +50. After reloading: damage +31% for 30s.); Ammo Enhancement Lv2 (Normal, Spread and Pierce ammo damage +7%.); Combo Enhancement Lv3 (Landing 5 hits within 3s: damage +12% for 12s.)",
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -10153,9 +10124,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -10163,15 +10142,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -10184,25 +10154,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -10212,16 +10187,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -10229,7 +10194,7 @@
 "Dragon Damage Up Lv3 gives +9% Dragon damage against regular monsters.",
 "Weapon skills: Capacity Boost Lv7 (Elemental attack +50. After reloading: damage +31% for 30s.); Ammo Enhancement Lv2 (Normal, Spread and Pierce ammo damage +7%.)",
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -10468,21 +10433,21 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -10518,19 +10483,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -10539,7 +10509,7 @@
 "Weapon skills: Charged Power Shot Lv7 (Elemental attack +50. While holding a charge level: damage +37%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Ballistics Lv1 (Ammo and arrows reach full power at a shorter range.)",
 "Critical power: Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (2 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -10778,9 +10748,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -10791,21 +10769,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -10829,14 +10797,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -10844,7 +10817,7 @@
 "Weapon skills: Charged Power Shot Lv7 (Elemental attack +50. While holding a charge level: damage +37%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Critical Element Lv2, Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (2 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -11071,9 +11044,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -11081,15 +11062,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -11111,16 +11083,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -11130,16 +11107,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -11147,7 +11114,7 @@
 "Weapon skills: Charged Power Shot Lv7 (Elemental attack +50. While holding a charge level: damage +37%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Critical Element Lv2, Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (2 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -11365,9 +11332,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -11384,15 +11359,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -11416,14 +11382,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -11437,7 +11403,7 @@
 "Weapon skills: Charged Power Shot Lv7 (Elemental attack +50. While holding a charge level: damage +37%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Ballistics Lv1 (Ammo and arrows reach full power at a shorter range.)",
 "Critical power: Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (3 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -11672,9 +11638,17 @@
 }
 ],
 "defense": 972,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -11682,15 +11656,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -11703,25 +11668,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -11731,16 +11701,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -11750,7 +11710,7 @@
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
 "Set bonus active - Legiana Blessing (2 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -11958,21 +11918,21 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -12008,19 +11968,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -12029,7 +11994,7 @@
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.)",
 "Critical power: Critical Element Lv3 - affinity keeps Critical Element triggering.",
 "Set bonus active - Rathalos's Fervor (4 pieces): Critical Element +1: +5% elemental damage on critical hits.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -12217,9 +12182,17 @@
 ],
 "sets": [],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -12230,21 +12203,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -12268,14 +12231,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -12283,7 +12251,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.)",
 "Critical power: Critical Element Lv2 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -12496,9 +12464,17 @@
 }
 ],
 "defense": 962,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -12506,15 +12482,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -12536,16 +12503,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -12555,16 +12527,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -12573,7 +12535,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Immovable Stance Lv2 (After ferocity triggers: damage +8% for 30s.)",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -12801,9 +12763,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -12820,15 +12790,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -12852,14 +12813,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -12872,7 +12833,7 @@
 "Ice Damage Up Lv5 gives +40% Ice damage against Radiant monsters (only +16% against regular ones).",
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.); Immovable Stance Lv2 (After ferocity triggers: damage +8% for 30s.)",
 "Critical power: Critical Element Lv1, Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -13079,9 +13040,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -13089,15 +13058,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -13110,25 +13070,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -13138,16 +13103,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -13155,7 +13110,7 @@
 "Dragon Damage Up Lv6 gives +50% Dragon damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Immovable Stance Lv2 (After ferocity triggers: damage +8% for 30s.)",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -13373,21 +13328,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -13423,19 +13378,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -13443,7 +13403,7 @@
 "Fire Damage Up Lv7 gives +70% Fire damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Flash Draw Lv5 (After a Draw attack: damage +20% for 30s.)",
 "Critical power: Weakspot Exploit Lv1, Critical Element Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -13660,9 +13620,17 @@
 }
 ],
 "defense": 970,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -13673,21 +13641,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -13711,14 +13669,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -13727,7 +13690,7 @@
 "Weapon skills: Flash Draw Lv3 (After a Draw attack: damage +12% for 30s.)",
 "Critical power: Critical Element Lv2, Insight Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Pink Rathian's Rampage (2 pieces): Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -13972,9 +13935,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -13982,15 +13953,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -14012,16 +13974,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -14031,16 +13998,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -14050,7 +14007,7 @@
 "Critical power: Critical Element Lv2, Insight Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Pink Rathian's Rampage (2 pieces): Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -14245,9 +14202,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -14264,15 +14229,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -14296,14 +14252,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -14317,7 +14273,7 @@
 "Weapon skills: Flash Draw Lv5 (After a Draw attack: damage +20% for 30s.); Counter Boost Lv3 (After a Perfect Evade or Parry: damage +12% for 20s.)",
 "Critical power: Weakspot Exploit Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Dance (2 pieces): Ice Resistance +1: Ice resistance +6.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -14534,9 +14490,17 @@
 }
 ],
 "defense": 972,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -14544,15 +14508,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -14565,25 +14520,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -14593,16 +14553,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -14611,7 +14561,7 @@
 "Weapon skills: Counter Boost Lv3 (After a Perfect Evade or Parry: damage +12% for 20s.)",
 "Critical power: Critical Element Lv2, Insight Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Pink Rathian's Rampage (2 pieces): Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -14846,21 +14796,21 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -14896,19 +14846,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -14917,7 +14872,7 @@
 "Weapon skills: Combo Enhancement Lv3 (Landing 5 hits within 3s: damage +12% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -15144,9 +15099,17 @@
 }
 ],
 "defense": 962,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -15157,21 +15120,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -15195,14 +15148,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -15210,7 +15168,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -15427,9 +15385,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -15437,15 +15403,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -15467,16 +15424,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -15486,16 +15448,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -15503,7 +15455,7 @@
 "Thunder Damage Up Lv5 gives +40% Thunder damage against Radiant monsters (only +16% against regular ones).",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Great Girros's Command (4 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -15720,9 +15672,17 @@
 }
 ],
 "defense": 970,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -15739,15 +15699,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -15771,14 +15722,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -15792,7 +15743,7 @@
 "Weapon skills: Combo Enhancement Lv3 (Landing 5 hits within 3s: damage +12% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -16025,9 +15976,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -16035,15 +15994,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -16056,25 +16006,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -16084,16 +16039,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -16102,7 +16047,7 @@
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -16330,21 +16275,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -16380,19 +16325,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -16401,7 +16351,7 @@
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Intimidation Lv2 (While building stun: damage +7% for 15s.)",
 "Critical power: Critical Element Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Rathalos's Fervor (3 pieces): Critical Element +1: +5% elemental damage on critical hits.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -16589,9 +16539,17 @@
 ],
 "sets": [],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -16602,21 +16560,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -16640,14 +16588,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -16655,7 +16608,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Critical Element Lv2 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -16900,9 +16853,17 @@
 }
 ],
 "defense": 960,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -16910,15 +16871,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -16940,16 +16892,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -16959,16 +16916,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -16978,7 +16925,7 @@
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -17188,9 +17135,17 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -17207,15 +17162,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -17239,14 +17185,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -17259,7 +17205,7 @@
 "Ice Damage Up Lv5 gives +40% Ice damage against Radiant monsters (only +16% against regular ones).",
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Intimidation Lv2 (While building stun: damage +7% for 15s.)",
 "Critical power: Weakspot Exploit Lv2 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -17486,9 +17432,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -17496,15 +17450,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -17517,25 +17462,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -17545,16 +17495,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -17563,7 +17503,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.)",
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -17781,21 +17721,21 @@
 }
 ],
 "defense": 970,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -17831,19 +17771,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -17852,7 +17797,7 @@
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.)",
 "Critical power: Critical Element Lv3 - affinity keeps Critical Element triggering.",
 "Set bonus active - Rathalos's Fervor (3 pieces): Critical Element +1: +5% elemental damage on critical hits.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -18028,9 +17973,17 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -18041,21 +17994,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -18079,14 +18022,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -18094,7 +18042,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Pierce Lv2 (After 3 hits on the same part within 8s: damage +7% for 30s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -18327,9 +18275,17 @@
 }
 ],
 "defense": 960,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -18337,15 +18293,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -18367,16 +18314,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -18386,16 +18338,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -18404,7 +18346,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Offensive Defense Lv2 (After a Perfect Guard: damage +8% for 30s.)",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -18612,9 +18554,17 @@
 ],
 "sets": [],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -18631,15 +18581,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -18663,14 +18604,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -18683,7 +18624,7 @@
 "Ice Damage Up Lv5 gives +40% Ice damage against Radiant monsters (only +16% against regular ones).",
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Offensive Defense Lv2 (After a Perfect Guard: damage +8% for 30s.)",
 "Critical power: Critical Element Lv1, Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -18902,9 +18843,17 @@
 ],
 "sets": [],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -18912,15 +18861,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -18933,25 +18873,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -18961,16 +18906,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -18978,7 +18913,7 @@
 "Dragon Damage Up Lv6 gives +50% Dragon damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Pierce Lv2 (After 3 hits on the same part within 8s: damage +7% for 30s.); Offensive Defense Lv2 (After a Perfect Guard: damage +8% for 30s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -19185,21 +19120,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -19235,19 +19170,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -19255,7 +19195,7 @@
 "Fire Damage Up Lv7 gives +70% Fire damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Combo Enhancement Lv3 (Landing 5 hits within 3s: damage +12% for 12s.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -19479,9 +19419,17 @@
 }
 ],
 "defense": 960,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -19492,21 +19440,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -19530,14 +19468,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -19545,7 +19488,7 @@
 "Water Damage Up Lv7 gives +70% Water damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -19773,9 +19716,17 @@
 }
 ],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -19783,15 +19734,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -19813,16 +19755,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -19832,16 +19779,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -19849,7 +19786,7 @@
 "Thunder Damage Up Lv5 gives +40% Thunder damage against Radiant monsters (only +16% against regular ones).",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Morph Boost Lv2 (When the weapon transforms: damage +7% for 60s.)",
 "Set bonus active - Great Girros's Command (4 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -20056,9 +19993,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -20075,15 +20020,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -20107,14 +20043,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -20128,7 +20064,7 @@
 "Weapon skills: Combo Enhancement Lv3 (Landing 5 hits within 3s: damage +12% for 12s.); Morph Boost Lv2 (When the weapon transforms: damage +7% for 60s.)",
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Dance (2 pieces): Ice Resistance +1: Ice resistance +6.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -20355,9 +20291,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -20365,15 +20309,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -20386,25 +20321,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -20414,16 +20354,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -20431,7 +20361,7 @@
 "Dragon Damage Up Lv6 gives +50% Dragon damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Morph Boost Lv2 (When the weapon transforms: damage +7% for 60s.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -20657,21 +20587,21 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -20707,19 +20637,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -20727,7 +20662,7 @@
 "Fire Damage Up Lv7 gives +70% Fire damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Capacity Boost Lv2 (After reloading: damage +8% for 30s.); Unshaken Resolve Lv2 (Damage +6%; Frenzy penalty 50% shorter.)",
 "Critical power: Critical Element Lv2, Insight Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -20955,9 +20890,17 @@
 }
 ],
 "defense": 960,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -20968,21 +20911,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -21006,14 +20939,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -21021,7 +20959,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Capacity Boost Lv4 (After reloading: damage +16% for 30s.); Ammo Enhancement Lv2 (Normal, Spread and Pierce ammo damage +7%.)",
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -21286,9 +21224,17 @@
 }
 ],
 "defense": 968,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -21296,15 +21242,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -21326,16 +21263,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -21345,16 +21287,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -21364,7 +21296,7 @@
 "Critical power: Insight Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
 "Set bonus active - Pink Rathian's Rampage (2 pieces): Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -21592,9 +21524,17 @@
 }
 ],
 "defense": 970,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -21611,15 +21551,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -21643,14 +21574,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -21664,7 +21595,7 @@
 "Weapon skills: Capacity Boost Lv5 (After reloading: damage +20% for 30s.); Unshaken Resolve Lv2 (Damage +6%; Frenzy penalty 50% shorter.)",
 "Critical power: Critical Element Lv1, Weakspot Exploit Lv1, Insight Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Pink Rathian's Rampage (2 pieces): Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -21901,9 +21832,17 @@
 }
 ],
 "defense": 972,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -21911,15 +21850,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -21932,25 +21862,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -21960,16 +21895,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -21978,7 +21903,7 @@
 "Weapon skills: Capacity Boost Lv3 (After reloading: damage +12% for 30s.); Ammo Enhancement Lv2 (Normal, Spread and Pierce ammo damage +7%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Insight Lv2 - affinity keeps Critical Element triggering.",
 "Set bonus active - Pink Rathian's Rampage (2 pieces): Radiant Frenzy +1: +10% damage for 30s under radiant particles, then -10% damage and -50 max stamina for 30s.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 },
 {
@@ -22206,21 +22131,21 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
 {
-"name": "Pink Rathian",
-"cost": 4,
-"image": "79a9471db9d317b84accd893a64a57c3.png",
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
 "sets": [
-"Ink of Combat"
+"Kushala Daora's Tempest"
 ]
 },
 {
-"name": "Radiant Rathalos",
-"cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames",
 "Ink of Guidance"
@@ -22256,19 +22181,24 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Flames",
 "count": 4,
 "text": "2-piece: Fire damage +5%.  4-piece: After hitting a part with good or decent hitzone values, fire damage +24% for 20s."
 },
 {
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
 "name": "Ink of Might",
 "count": 2,
 "text": "2-piece: Physical damage +5%."
+},
+{
+"name": "Ink of Guidance",
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -22276,7 +22206,7 @@
 "Fire Damage Up Lv7 gives +70% Fire damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Charged Power Shot Lv3 (While holding a charge level: damage +14%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.)",
 "Critical power: Critical Element Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Pink Rathian, Radiant Rathalos, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Guidance x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Kulu-Ya-Ku, Kulu-Ya-Ku, Kestodon, Noios. Active sets: Ink of Flames x4; Ink of Might x2; Ink of Guidance x2."
 ]
 },
 {
@@ -22506,9 +22436,17 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Barroth",
 "cost": 4,
@@ -22519,21 +22457,11 @@
 ]
 },
 {
-"name": "Radiant Diablos",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
-"Ink of Protection",
-"Ink of Dragon"
-]
-},
-{
-"name": "Radiant Jyuratodus",
-"cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
-"sets": [
-"Ink of Water",
-"Ink of Protection"
+"Ink of Water"
 ]
 },
 {
@@ -22557,14 +22485,19 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Water",
 "count": 4,
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
 "name": "Ink of Protection",
-"count": 4,
-"text": "2-piece: Ultimate charge rate +5%.  4-piece: When the adventurer and Buddy give a squadmate healing or a shield, that effect is +20% and squad damage is +6% for 45s."
+"count": 2,
+"text": "2-piece: Ultimate charge rate +5%."
 }
 ],
 "why": [
@@ -22572,7 +22505,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charged Power Shot Lv2 (While holding a charge level: damage +9%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Critical Element Lv2, Unleashed Lv1 - affinity keeps Critical Element triggering.",
-"Visages 43311 (cost 12/12), all Superior (gold): Barroth, Radiant Diablos, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x4."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Barroth, Radiant Barroth, Apceros, Gajau. Active sets: Ink of Water x4; Ink of Protection x2."
 ]
 },
 {
@@ -22809,9 +22742,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Tobi-Kadachi",
 "cost": 4,
@@ -22819,15 +22760,6 @@
 "sets": [
 "Ink of Thunder",
 "Ink of Grace"
-]
-},
-{
-"name": "Rathalos",
-"cost": 3,
-"image": "e649449a958552684ab6d95ef6a1f7a0.png",
-"sets": [
-"Ink of Guidance",
-"Ink of Combat"
 ]
 },
 {
@@ -22849,16 +22781,21 @@
 ]
 },
 {
-"name": "Girros",
+"name": "Mernos",
 "cost": 1,
-"image": "5bfd33ab00e8941773ddddca2d29841b.png",
+"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
 "sets": [
-"Ink of Thunder",
-"Ink of Combat"
+"Ink of Water",
+"Ink of Thunder"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Thunder",
 "count": 4,
@@ -22868,16 +22805,6 @@
 "name": "Ink of Grace",
 "count": 2,
 "text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Guidance",
-"count": 2,
-"text": "2-piece: Ultimate charge rate +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -22886,7 +22813,7 @@
 "Weapon skills: Charged Power Shot Lv4 (While holding a charge level: damage +19%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.); Ballistics Lv1 (Ammo and arrows reach full power at a shorter range.)",
 "Critical power: Critical Element Lv2, Insight Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 43311 (cost 12/12), all Superior (gold): Tobi-Kadachi, Rathalos, Radiant Great Girros, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Grace x2; Ink of Guidance x2; Ink of Combat x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Radiant Great Girros, Vespoid, Mernos. Active sets: Ink of Thunder x4; Ink of Grace x2."
 ]
 },
 {
@@ -23094,9 +23021,17 @@
 }
 ],
 "defense": 966,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Jyuratodus",
 "cost": 4,
@@ -23113,15 +23048,6 @@
 "sets": [
 "Ink of Resonance",
 "Ink of Frost"
-]
-},
-{
-"name": "Great Jagras",
-"cost": 3,
-"image": "2fd5e01a8c958eb094402ae577c1adfd.png",
-"sets": [
-"Ink of Dragon",
-"Ink of Resonance"
 ]
 },
 {
@@ -23145,14 +23071,14 @@
 ],
 "visageEffects": [
 {
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
+{
 "name": "Ink of Frost",
 "count": 4,
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
-},
-{
-"name": "Ink of Resonance",
-"count": 2,
-"text": "2-piece: Affinity +5%."
 },
 {
 "name": "Ink of Grace",
@@ -23166,7 +23092,7 @@
 "Weapon skills: Charged Power Shot Lv5 (While holding a charge level: damage +24%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.)",
 "Critical power: Weakspot Exploit Lv1, Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (3 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 43311 (cost 12/12), all Superior (gold): Jyuratodus, Radobaan, Great Jagras, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Resonance x2; Ink of Grace x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Jyuratodus, Radobaan, Kelbi, Raphinos. Active sets: Ink of Frost x4; Ink of Grace x2."
 ]
 },
 {
@@ -23394,9 +23320,17 @@
 }
 ],
 "defense": 970,
-"visagePattern": "43311",
+"visagePattern": "34311",
 "visageCost": 12,
 "visages": [
+{
+"name": "Kushala Daora",
+"cost": 3,
+"image": "3882398c72dd349671db569a8df0837a.png",
+"sets": [
+"Kushala Daora's Tempest"
+]
+},
 {
 "name": "Radiant Pink Rathian",
 "cost": 4,
@@ -23404,15 +23338,6 @@
 "sets": [
 "Ink of Dragon",
 "Ink of Resonance"
-]
-},
-{
-"name": "Odogaron",
-"cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
-"sets": [
-"Ink of Combat",
-"Ink of Dragon"
 ]
 },
 {
@@ -23425,25 +23350,30 @@
 ]
 },
 {
-"name": "Gastodon",
+"name": "Hornetaur",
 "cost": 1,
-"image": "3ef0be190d6ec9171f192eb5c02ebb06.png",
+"image": "616e3cd331d0c7988c4fcd4a120384bc.png",
 "sets": [
-"Ink of Might",
+"Ink of Protection",
 "Ink of Dragon"
 ]
 },
 {
-"name": "Warrior Atecoli",
+"name": "Barnos",
 "cost": 1,
-"image": "e8a56c1b306268d635aea300b302fe24.png",
+"image": "2c283a482529e3f81d8f735f10b049b0.png",
 "sets": [
-"Ink of Might",
-"Ink of Combat"
+"Ink of Flames",
+"Ink of Dragon"
 ]
 }
 ],
 "visageEffects": [
+{
+"name": "Core slot: Visage Kushala Daora (Season 0)",
+"count": 1,
+"text": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts. Proof of Mastery counts the Core slot visage as +1 in its set, so Kushala Daora's Tempest reaches 2/2: 1-piece Elemental damage +2%, 2-piece Elemental damage +3% (10% while the monster is suppressed)."
+},
 {
 "name": "Ink of Dragon",
 "count": 4,
@@ -23453,16 +23383,6 @@
 "name": "Ink of Resonance",
 "count": 2,
 "text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Combat",
-"count": 2,
-"text": "2-piece: Affinity +5%."
-},
-{
-"name": "Ink of Might",
-"count": 2,
-"text": "2-piece: Physical damage +5%."
 }
 ],
 "why": [
@@ -23471,7 +23391,7 @@
 "Weapon skills: Charged Power Shot Lv4 (While holding a charge level: damage +19%.); Ballistics Lv1 (Ammo and arrows reach full power at a shorter range.)",
 "Critical power: Insight Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
-"Visages 43311 (cost 12/12), all Superior (gold): Radiant Pink Rathian, Odogaron, Great Jagras, Gastodon, Warrior Atecoli. Active sets: Ink of Dragon x4; Ink of Resonance x2; Ink of Combat x2; Ink of Might x2."
+"Visages 34311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Pink Rathian, Great Jagras, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Ink of Resonance x2."
 ]
 }
 ]
