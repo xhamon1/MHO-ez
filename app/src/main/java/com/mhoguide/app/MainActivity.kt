@@ -12,6 +12,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.clickable
@@ -383,7 +384,7 @@ fun loadArmorSets(ctx: Context): List<ArmorSet> {
 fun ArmorCard(a: Armor) {
     Row(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(16.dp)).padding(12.dp)) {
         Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-            if (a.image.isNotBlank()) AsyncImage(CDN + "article_tools/mhoutlanders/gacha/" + a.image + ".png", a.name, Modifier.size(52.dp))
+            if (a.image.isNotBlank()) GoldIcon(CDN + "article_tools/mhoutlanders/gacha/" + a.image + ".png", a.name, 52.dp)
         }
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -650,8 +651,8 @@ fun BuddiesScreen(all: List<Buddy>) {
         item { Text("${shown.size} buddy(ies)", color = Color(0xFF8E8E98), fontSize = 13.sp) }
         items(shown, key = { it.name }) { b ->
             Row(Modifier.fillMaxWidth().background(Card, RoundedCornerShape(16.dp)).padding(12.dp)) {
-                Box(Modifier.size(60.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-                    AsyncImage(CDN + "img/" + b.image, b.name, Modifier.size(56.dp))
+                Box(Modifier.size(60.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF0D0D10))) {
+                    AsyncImage(CDN + "img/" + b.image, b.name, Modifier.requiredSize(76.dp).align(Alignment.BottomStart))
                 }
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -804,7 +805,7 @@ fun CharacterDetail(c: Character, onBack: () -> Unit) {
 data class RecSkill(val name: String, val level: Int, val max: Int, val general: String, val detail: String, val next: String, val kind: String, val setBonus: Int)
 data class RecArmor(val part: String, val name: String, val set: String, val defense: Int, val image: String, val skills: List<String>)
 data class RecSet(val name: String, val pieces: Int, val needed: Int, val active: Boolean, val text: String)
-data class RecVisage(val name: String, val cost: Int, val image: String, val sets: List<String>)
+data class RecVisage(val name: String, val cost: Int, val image: String, val sets: List<String>, val stats: String = "", val coreEffect: String = "")
 data class RecVisageEffect(val name: String, val count: Int, val text: String)
 data class RecWeapon(val name: String, val type: String, val rarity: String, val attack: Int, val affinity: String,
                      val element: String, val elementValue: Int, val image: String, val match: Int, val category: String)
@@ -823,7 +824,7 @@ fun parseRec(o: org.json.JSONObject): Rec = Rec(o.getString("weapon"), o.getStri
     o.getJSONArray("skills").objs().map { RecSkill(it.getString("name"), it.getInt("level"), it.getInt("max"), it.getString("general"), it.getString("detail"), it.getString("next"), it.getString("kind"), it.getInt("setBonus")) },
     o.getJSONArray("sets").objs().map { RecSet(it.getString("name"), it.getInt("pieces"), it.getInt("needed"), it.getBoolean("active"), it.getString("text")) },
     o.getInt("defense"), o.getString("visagePattern"), o.getInt("visageCost"),
-    o.getJSONArray("visages").objs().map { RecVisage(it.getString("name"), it.getInt("cost"), it.getString("image"), it.getJSONArray("sets").strs()) },
+    o.getJSONArray("visages").objs().map { RecVisage(it.getString("name"), it.getInt("cost"), it.getString("image"), it.getJSONArray("sets").strs(), it.optString("stats"), it.optString("coreEffect")) },
     o.getJSONArray("visageEffects").objs().map { RecVisageEffect(it.getString("name"), it.getInt("count"), it.getString("text")) },
     o.getJSONArray("why").strs())
 
@@ -888,7 +889,7 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
     items(rec.armor) { a ->
         Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp)) {
             Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-                if (a.image.isNotBlank()) AsyncImage(CDN + "article_tools/mhoutlanders/gacha/" + a.image + ".png", a.name, Modifier.size(52.dp))
+                if (a.image.isNotBlank()) GoldIcon(CDN + "article_tools/mhoutlanders/gacha/" + a.image + ".png", a.name, 52.dp)
             }
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
@@ -939,10 +940,13 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
             Column(Modifier.weight(1f)) {
                 Text((if (v === rec.visages.first()) "CORE SLOT · " else "") + "Visage: ${v.name}", fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
                 Text(v.sets.joinToString("  ·  "), color = Color(0xFFB8B8C0), fontSize = 12.sp)
+                if (v.stats.isNotBlank()) Text(v.stats, color = Color(0xFFD8D8E0), fontSize = 12.sp)
+                if (v.coreEffect.isNotBlank()) Text(v.coreEffect, color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Medium)
             }
             Text("Cost ${v.cost}", color = Gold, fontWeight = FontWeight.Bold)
         }
     }
+    item { Text("Active visage set bonuses", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp, modifier = Modifier.padding(16.dp, 10.dp, 16.dp, 0.dp)) }
     items(rec.visageEffects) { e ->
         Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Row {
@@ -1073,13 +1077,14 @@ fun CharacterBuildDetail(c: Character, cr: CharRec, onBack: () -> Unit) {
         }
         item { SectionTitle("RECOMMENDED BUDDY") }
         items(cr.buddies) { b ->
+            val best = b === cr.buddies.first()
             Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp)) {
-                Box(Modifier.size(60.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-                    AsyncImage(CDN + "img/" + b.image, b.name, Modifier.size(56.dp))
+                Box(Modifier.size(60.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF0D0D10))) {
+                    AsyncImage(CDN + "img/" + b.image, b.name, Modifier.requiredSize(76.dp).align(Alignment.BottomStart))
                 }
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                    Row { Text(b.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                    Row { Text((if (best) "👍 " else "") + b.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = if (best) Gold else Color.White, fontSize = 15.sp)
                         Text("${b.tier} · ${b.type}", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold) }
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Box(Modifier.weight(1f).height(8.dp).background(Color(0xFF33333A), RoundedCornerShape(4.dp))) {
