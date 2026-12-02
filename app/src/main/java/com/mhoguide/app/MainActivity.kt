@@ -894,7 +894,7 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Text(a.name, fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
-                Text("${a.part} · ${a.set} · DEF ${a.defense}", color = dim, fontSize = 12.sp)
+                Text("${a.part} · ${a.set} · DEF ${a.defense} · R12+ (gold)", color = dim, fontSize = 12.sp)
                 a.skills.forEach { Text("• $it", color = Color(0xFFD8D8E0), fontSize = 13.sp) }
             }
         }
@@ -1170,24 +1170,35 @@ fun DatabaseScreen(weapons: List<Weapon>, armors: List<Armor>, skills: SkillData
 }
 
 private val HUE_TO_GOLD = androidx.compose.ui.graphics.ColorMatrix(floatArrayOf(-0.4129f, 0.5394f, 0.8735f, 0.0000f, 0.0000f, 0.4523f, 0.6662f, -0.1185f, 0.0000f, 0.0000f, -0.3095f, 1.7108f, -0.4013f, 0.0000f, 0.0000f, 0.0000f, 0.0000f, 0.0000f, 1.0000f, 0.0000f))
+private val SEPIA_GOLD = androidx.compose.ui.graphics.ColorMatrix(floatArrayOf(
+    0.45f, 0.88f, 0.22f, 0f, 0f,
+    0.40f, 0.78f, 0.19f, 0f, 0f,
+    0.20f, 0.40f, 0.10f, 0f, 0f,
+    0f, 0f, 0f, 1f, 0f))
 
+/** Shows the icon with a gold frame: gold icons are untouched, purple ones are hue-shifted, others are tinted gold. */
 @Composable
 fun GoldIcon(url: String, desc: String, size: androidx.compose.ui.unit.Dp) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
-    var purple by remember(url) { mutableStateOf(false) }
+    var mode by remember(url) { mutableStateOf(0) }
     val req = remember(url) { coil.request.ImageRequest.Builder(ctx).data(url).allowHardware(false).build() }
     AsyncImage(model = req, contentDescription = desc, modifier = Modifier.size(size),
-        colorFilter = if (purple) androidx.compose.ui.graphics.ColorFilter.colorMatrix(HUE_TO_GOLD) else null,
+        colorFilter = when (mode) {
+            1 -> androidx.compose.ui.graphics.ColorFilter.colorMatrix(HUE_TO_GOLD)
+            2 -> androidx.compose.ui.graphics.ColorFilter.colorMatrix(SEPIA_GOLD)
+            else -> null
+        },
         onSuccess = { st ->
             val bmp = (st.result.drawable as? android.graphics.drawable.BitmapDrawable)?.bitmap
             if (bmp != null && bmp.width > 8 && bmp.height > 8) {
-                var hits = 0
+                var gold = 0; var purple = 0
                 val hsv = FloatArray(3)
                 listOf(0.10f to 0.25f, 0.10f to 0.5f, 0.10f to 0.75f, 0.90f to 0.25f, 0.90f to 0.5f, 0.90f to 0.75f).forEach { (fx, fy) ->
                     android.graphics.Color.colorToHSV(bmp.getPixel((bmp.width * fx).toInt(), (bmp.height * fy).toInt()), hsv)
-                    if (hsv[0] in 230f..340f && hsv[1] > 0.10f) hits++
+                    if (hsv[0] in 30f..65f && hsv[1] > 0.2f) gold++
+                    if (hsv[0] in 230f..340f && hsv[1] > 0.10f) purple++
                 }
-                purple = hits >= 3
+                mode = if (gold >= 3) 0 else if (purple >= 3) 1 else 2
             }
         })
 }
