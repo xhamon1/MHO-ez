@@ -802,11 +802,12 @@ fun CharacterDetail(c: Character, onBack: () -> Unit) {
     }
 }
 
-data class RecSkill(val name: String, val level: Int, val max: Int, val general: String, val detail: String, val next: String, val kind: String, val setBonus: Int)
-data class RecArmor(val part: String, val name: String, val set: String, val defense: Int, val image: String, val skills: List<String>)
+data class RecSkill(val name: String, val level: Int, val max: Int, val general: String, val detail: String, val next: String, val kind: String, val setBonus: Int, val levels: List<String> = emptyList())
+data class RecArmor(val part: String, val name: String, val set: String, val defense: Int, val image: String, val skills: List<String>, val details: List<String> = emptyList())
 data class RecSet(val name: String, val pieces: Int, val needed: Int, val active: Boolean, val text: String)
-data class RecVisage(val name: String, val cost: Int, val image: String, val sets: List<String>, val stats: String = "", val coreEffect: String = "")
-data class RecVisageEffect(val name: String, val count: Int, val text: String)
+data class RecVisage(val name: String, val cost: Int, val image: String, val sets: List<String>, val stats: String = "", val coreEffect: String = "", val setFull: String = "")
+data class VisageLine(val label: String, val text: String, val active: Boolean)
+data class RecVisageEffect(val name: String, val count: Int, val needed: Int, val lines: List<VisageLine>)
 data class RecWeapon(val name: String, val type: String, val rarity: String, val attack: Int, val affinity: String,
                      val element: String, val elementValue: Int, val image: String, val match: Int, val category: String)
 data class Rec(val weapon: String, val element: String, val mode: String, val options: List<RecWeapon>, val armor: List<RecArmor>,
@@ -820,12 +821,12 @@ private fun JSONArray.objs() = (0 until length()).map { getJSONObject(it) }
 fun parseRec(o: org.json.JSONObject): Rec = Rec(o.getString("weapon"), o.getString("element"), o.getString("mode"),
     o.getJSONArray("weaponOptions").objs().map { RecWeapon(it.getString("name"), it.getString("type"), it.getString("rarity"), it.getInt("attack"),
         it.getString("affinity"), it.getString("element"), it.getInt("elementValue"), it.optString("image"), it.getInt("match"), it.getString("category")) },
-    o.getJSONArray("armor").objs().map { RecArmor(it.getString("part"), it.getString("name"), it.getString("set"), it.getInt("defense"), it.getString("image"), it.getJSONArray("skills").strs()) },
-    o.getJSONArray("skills").objs().map { RecSkill(it.getString("name"), it.getInt("level"), it.getInt("max"), it.getString("general"), it.getString("detail"), it.getString("next"), it.getString("kind"), it.getInt("setBonus")) },
+    o.getJSONArray("armor").objs().map { RecArmor(it.getString("part"), it.getString("name"), it.getString("set"), it.getInt("defense"), it.getString("image"), it.getJSONArray("skills").strs(), it.optJSONArray("details")?.strs() ?: emptyList()) },
+    o.getJSONArray("skills").objs().map { RecSkill(it.getString("name"), it.getInt("level"), it.getInt("max"), it.getString("general"), it.getString("detail"), it.getString("next"), it.getString("kind"), it.getInt("setBonus"), it.optJSONArray("levels")?.strs() ?: emptyList()) },
     o.getJSONArray("sets").objs().map { RecSet(it.getString("name"), it.getInt("pieces"), it.getInt("needed"), it.getBoolean("active"), it.getString("text")) },
     o.getInt("defense"), o.getString("visagePattern"), o.getInt("visageCost"),
-    o.getJSONArray("visages").objs().map { RecVisage(it.getString("name"), it.getInt("cost"), it.getString("image"), it.getJSONArray("sets").strs(), it.optString("stats"), it.optString("coreEffect")) },
-    o.getJSONArray("visageEffects").objs().map { RecVisageEffect(it.getString("name"), it.getInt("count"), it.getString("text")) },
+    o.getJSONArray("visages").objs().map { RecVisage(it.getString("name"), it.getInt("cost"), it.getString("image"), it.getJSONArray("sets").strs(), it.optString("stats"), it.optString("coreEffect"), it.optString("setFull")) },
+    o.getJSONArray("visageEffects").objs().map { e -> RecVisageEffect(e.getString("name"), e.getInt("count"), e.getInt("needed"), e.getJSONArray("lines").objs().map { l -> VisageLine(l.getString("label"), l.getString("text"), l.getBoolean("active")) }) },
     o.getJSONArray("why").strs())
 
 fun loadRecs(ctx: Context): List<Rec> =
@@ -887,43 +888,62 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
     optionCards(normal, "Normal weapons")
     item { SectionTitle("ARMOR") }
     items(rec.armor) { a ->
-        Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp)) {
-            Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-                if (a.image.isNotBlank()) GoldIcon(CDN + "article_tools/mhoutlanders/gacha/" + a.image + ".png", a.name, 52.dp)
+        var open by remember { mutableStateOf(false) }
+        Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Row {
+                Box(Modifier.size(56.dp).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
+                    if (a.image.isNotBlank()) GoldIcon(CDN + "article_tools/mhoutlanders/gacha/" + a.image + ".png", a.name, 52.dp)
+                }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                    Text(a.name, fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                    Text("${a.part} · ${a.set} · DEF ${a.defense} · Max rarity (gold)", color = dim, fontSize = 12.sp)
+                    a.skills.forEach { Text("• $it", color = Color(0xFFD8D8E0), fontSize = 13.sp) }
+                }
             }
-            Spacer(Modifier.width(12.dp))
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                Text(a.name, fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
-                Text("${a.part} · ${a.set} · DEF ${a.defense} · R12+ (gold)", color = dim, fontSize = 12.sp)
-                a.skills.forEach { Text("• $it", color = Color(0xFFD8D8E0), fontSize = 13.sp) }
-            }
+            if (a.details.isNotEmpty()) Text(if (open) "Hide full description ▲" else "Full description ▼", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold,
+                modifier = Modifier.clickable { open = !open })
+            if (open) a.details.forEach { Text(it, color = Color(0xFFB8B8C0), fontSize = 12.sp, lineHeight = 17.sp) }
         }
     }
     item { SectionTitle("SKILLS AND WHAT THEY DO") }
     items(rec.skills) { s ->
+        var open by remember { mutableStateOf(false) }
         val col = when (s.kind) { "element" -> accent; "weapon" -> Gold; else -> Color(0xFF9A9AA6) }
         Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row {
                 Text(s.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
-                Text("Lv ${s.level}/${s.max}" + if (s.setBonus > 0) "  (+${s.setBonus} set)" else "", color = col, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                Text("Lv. ${s.level}/${s.max}" + if (s.setBonus > 0) "  (+${s.setBonus} set)" else "", color = col, fontWeight = FontWeight.Bold, fontSize = 13.sp)
             }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(3.dp)) {
                 repeat(s.max) { i -> Box(Modifier.weight(1f).height(6.dp).background(if (i < s.level) col else Color(0xFF33333A), RoundedCornerShape(3.dp))) }
             }
             if (s.detail.isNotBlank()) Text(s.detail, color = Color(0xFFEDEDF2), fontSize = 14.sp, lineHeight = 20.sp, fontWeight = FontWeight.Medium)
-            Text(s.general, color = dim, fontSize = 12.sp)
-            if (s.next.isNotBlank()) Text("Next level: ${s.next}", color = Color(0xFF6E6E78), fontSize = 12.sp)
+            Text(if (open) "Hide full description ▲" else "Full description ▼", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold,
+                modifier = Modifier.clickable { open = !open })
+            if (open) {
+                Text(s.general, color = dim, fontSize = 12.sp)
+                s.levels.forEachIndexed { i, t ->
+                    val cur = i + 1 == s.level
+                    Row(Modifier.fillMaxWidth().background(if (cur) Color(0x33E0B04A) else Color.Transparent, RoundedCornerShape(8.dp)).padding(6.dp, 4.dp)) {
+                        Text("Lv. ${i + 1}", color = if (cur) Gold else dim, fontWeight = if (cur) FontWeight.Black else FontWeight.Normal, fontSize = 12.sp, modifier = Modifier.width(46.dp))
+                        Text(t, color = if (cur) Color.White else Color(0xFF9A9AA6), fontSize = 12.sp, lineHeight = 17.sp)
+                    }
+                }
+                if (s.next.isNotBlank() && s.levels.isEmpty()) Text("Next level: ${s.next}", color = Color(0xFF6E6E78), fontSize = 12.sp)
+            }
         }
     }
     if (rec.sets.isNotEmpty()) {
         item { SectionTitle("SET BONUSES") }
         items(rec.sets) { st ->
-            Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Row {
-                    Text(st.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
-                    Text(if (st.active) "ACTIVE ${st.pieces}/${st.needed}" else "${st.pieces}/${st.needed}", color = if (st.active) Color(0xFF5CC85C) else dim, fontWeight = FontWeight.Bold, fontSize = 12.sp)
+            Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp))) {
+                Text("${st.name} (${st.pieces}/${st.needed})", color = Color(0xFFA6D86A), fontWeight = FontWeight.Bold, fontSize = 14.sp,
+                    modifier = Modifier.fillMaxWidth().background(Color(0xFF2B3A1A), RoundedCornerShape(topStart = 14.dp, topEnd = 14.dp)).padding(12.dp, 8.dp))
+                Row(Modifier.padding(12.dp)) {
+                    Text(if (st.active) "✓" else "⊘", color = if (st.active) Color(0xFF5CC85C) else dim, fontWeight = FontWeight.Bold, modifier = Modifier.width(22.dp))
+                    Text("[ ${st.needed}-Piece Set ] ${st.text}", color = if (st.active) Color(0xFFD8E8C0) else dim, fontSize = 13.sp)
                 }
-                Text(st.text, color = Color(0xFFB8B8C0), fontSize = 13.sp)
             }
         }
     }
@@ -932,28 +952,39 @@ fun LazyListScope.buildItems(rec: Rec, accent: Color) {
     item { Text("Order: Core slot first, then the rest. Cost ${rec.visageCost}/12. Use Superior (gold) visages at max level. Proof of Mastery counts the Core slot visage as +1 in its set. Two visages of a set unlock its 2-piece bonus, four unlock the 4-piece bonus.",
         color = dim, fontSize = 12.sp, modifier = Modifier.padding(horizontal = 16.dp)) }
     items(rec.visages) { v ->
-        Row(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.size(56.dp).border(2.dp, Gold, RoundedCornerShape(12.dp)).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
-                GoldIcon(CDN + "img/" + v.image, v.name, 52.dp)
+        var open by remember { mutableStateOf(false) }
+        Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(56.dp).border(2.dp, Gold, RoundedCornerShape(12.dp)).background(Color(0xFF0D0D10), RoundedCornerShape(12.dp)), Alignment.Center) {
+                    GoldIcon(CDN + "img/" + v.image, v.name, 52.dp)
+                }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text((if (v === rec.visages.first()) "CORE SLOT · " else "") + "Visage: ${v.name}", fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
+                    Text(v.sets.joinToString("  ·  "), color = Color(0xFFB8B8C0), fontSize = 12.sp)
+                }
+                Text("Cost ${v.cost}", color = Gold, fontWeight = FontWeight.Bold)
             }
-            Spacer(Modifier.width(12.dp))
-            Column(Modifier.weight(1f)) {
-                Text((if (v === rec.visages.first()) "CORE SLOT · " else "") + "Visage: ${v.name}", fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
-                Text(v.sets.joinToString("  ·  "), color = Color(0xFFB8B8C0), fontSize = 12.sp)
-                if (v.stats.isNotBlank()) Text(v.stats, color = Color(0xFFD8D8E0), fontSize = 12.sp)
-                if (v.coreEffect.isNotBlank()) Text(v.coreEffect, color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Medium)
-            }
-            Text("Cost ${v.cost}", color = Gold, fontWeight = FontWeight.Bold)
+            if (v.stats.isNotBlank()) Text(v.stats, color = Color(0xFFD8D8E0), fontSize = 12.sp)
+            if (v.coreEffect.isNotBlank()) Text(v.coreEffect, color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Medium)
+            if (v.setFull.isNotBlank()) Text(if (open) "Hide full description ▲" else "Full description ▼", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold,
+                modifier = Modifier.clickable { open = !open })
+            if (open) Text("Set effects: ${v.setFull}", color = Color(0xFFB8B8C0), fontSize = 12.sp, lineHeight = 17.sp)
         }
     }
     item { Text("Active visage set bonuses", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp, modifier = Modifier.padding(16.dp, 10.dp, 16.dp, 0.dp)) }
     items(rec.visageEffects) { e ->
-        Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp)).padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Row {
-                Text(e.name, Modifier.weight(1f), fontWeight = FontWeight.Bold, color = Color.White, fontSize = 15.sp)
-                Text("x${e.count}", color = Gold, fontWeight = FontWeight.Bold)
+        Column(m.fillMaxWidth().background(Card, RoundedCornerShape(14.dp))) {
+            Text("${e.name} (${e.count}/${e.needed})", color = Color(0xFFA6D86A), fontWeight = FontWeight.Bold, fontSize = 14.sp,
+                modifier = Modifier.fillMaxWidth().background(Color(0xFF2B3A1A), RoundedCornerShape(topStart = 14.dp, topEnd = 14.dp)).padding(12.dp, 8.dp))
+            Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                e.lines.forEach { l ->
+                    Row {
+                        Text(if (l.active) "✓" else "⊘", color = if (l.active) Color(0xFF5CC85C) else dim, fontWeight = FontWeight.Bold, modifier = Modifier.width(22.dp))
+                        Text("${l.label} ${l.text}", color = if (l.active) Color(0xFFD8E8C0) else dim, fontSize = 13.sp)
+                    }
+                }
             }
-            Text(e.text, color = Color(0xFFB8B8C0), fontSize = 13.sp)
         }
     }
     }
@@ -1094,7 +1125,11 @@ fun CharacterBuildDetail(c: Character, cr: CharRec, onBack: () -> Unit) {
                         Text("${b.match}% match", color = Gold, fontWeight = FontWeight.Black, fontSize = 13.sp)
                     }
                     Text(b.why, color = Gold, fontSize = 12.sp)
-                    Text(b.note, color = Color(0xFFB8B8C0), fontSize = 13.sp)
+                    var more by remember { mutableStateOf(false) }
+                    val short = b.note.substringBefore(". ").let { if (it.length < b.note.length) "$it." else it }
+                    Text(if (more) b.note else short, color = Color(0xFFB8B8C0), fontSize = 13.sp)
+                    if (short != b.note) Text(if (more) "Hide full description ▲" else "Full description ▼", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.Bold,
+                        modifier = Modifier.clickable { more = !more })
                 }
             }
         }
