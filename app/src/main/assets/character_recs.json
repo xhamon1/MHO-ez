@@ -234,8 +234,8 @@
 }
 ],
 "defense": 962,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -248,19 +248,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Radiant Diablos",
-"cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"name": "Black Diablos",
+"cost": 4,
+"image": "f199921e78ee824e3f613cd10d4af6fe.jpg",
 "sets": [
 "Ink of Dragon"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Odogaron",
+"name": "Radiant Diablos",
 "cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
 "sets": [
 "Ink of Dragon"
 ],
@@ -304,7 +304,7 @@
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Immovable Stance Lv6 (After ferocity triggers: damage +24% for 30s.); Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Counter Boost Lv3 (After a Perfect Evade or Parry: damage +12% for 20s.)",
 "Set bonus active - Radobaan's Bulwark (3 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Diablos, Odogaron, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Black Diablos, Radiant Diablos, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
 ]
 },
 {
@@ -511,8 +511,8 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -525,19 +525,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Radiant Diablos",
-"cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"name": "Black Diablos",
+"cost": 4,
+"image": "f199921e78ee824e3f613cd10d4af6fe.jpg",
 "sets": [
 "Ink of Dragon"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Odogaron",
+"name": "Radiant Diablos",
 "cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
 "sets": [
 "Ink of Dragon"
 ],
@@ -582,7 +582,7 @@
 "Dragon Damage Up Lv6 gives +50% Dragon damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Immovable Stance Lv2 (After ferocity triggers: damage +8% for 30s.)",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Diablos, Odogaron, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Black Diablos, Radiant Diablos, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
 ]
 }
 ]
@@ -835,8 +835,8 @@
 ],
 "sets": [],
 "defense": 968,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -849,19 +849,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Rathian",
-"cost": 3,
-"image": "f36f12e45c4279cf2935275576acd622.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Rathalos",
+"name": "Rathian",
 "cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"image": "f36f12e45c4279cf2935275576acd622.png",
 "sets": [
 "Ink of Flames"
 ],
@@ -906,7 +906,7 @@
 "Fire Damage Up Lv3 gives +9% Fire damage against regular monsters.",
 "Weapon skills: Counter Boost Lv5 (After a Perfect Evade or Parry: damage +20% for 20s.); Flash Draw Lv3 (After a Draw attack: damage +12% for 30s.); Spirit Bind Blade Lv2 (When the Spirit Gauge level rises: damage +7% for 30s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Rathian, Radiant Rathalos, Warrior Atecoli, Jagras. Active sets: Ink of Flames x4; Ink of Combat x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Radiant Kulu-Ya-Ku, Rathian, Warrior Atecoli, Jagras. Active sets: Ink of Flames x4; Ink of Combat x2."
 ]
 },
 {
@@ -1123,8 +1123,8 @@
 }
 ],
 "defense": 970,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -1137,19 +1137,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Rathian",
-"cost": 3,
-"image": "f36f12e45c4279cf2935275576acd622.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Rathalos",
+"name": "Rathian",
 "cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"image": "f36f12e45c4279cf2935275576acd622.png",
 "sets": [
 "Ink of Flames"
 ],
@@ -1194,7 +1194,7 @@
 "Fire Damage Up Lv7 gives +70% Fire damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Counter Boost Lv3 (After a Perfect Evade or Parry: damage +12% for 20s.); Flash Draw Lv3 (After a Draw attack: damage +12% for 30s.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Rathian, Radiant Rathalos, Warrior Atecoli, Jagras. Active sets: Ink of Flames x4; Ink of Combat x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Radiant Kulu-Ya-Ku, Rathian, Warrior Atecoli, Jagras. Active sets: Ink of Flames x4; Ink of Combat x2."
 ]
 }
 ]
@@ -1462,8 +1462,8 @@
 }
 ],
 "defense": 972,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -1476,19 +1476,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Radiant Diablos",
-"cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"name": "Black Diablos",
+"cost": 4,
+"image": "f199921e78ee824e3f613cd10d4af6fe.jpg",
 "sets": [
 "Ink of Dragon"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Odogaron",
+"name": "Radiant Diablos",
 "cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
 "sets": [
 "Ink of Dragon"
 ],
@@ -1534,7 +1534,7 @@
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Diablos, Odogaron, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Black Diablos, Radiant Diablos, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
 ]
 },
 {
@@ -1767,8 +1767,8 @@
 }
 ],
 "defense": 968,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -1781,19 +1781,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Radiant Diablos",
-"cost": 3,
-"image": "f815af3c7312a1dd433a63d0051d8a65.png",
+"name": "Black Diablos",
+"cost": 4,
+"image": "f199921e78ee824e3f613cd10d4af6fe.jpg",
 "sets": [
 "Ink of Dragon"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Odogaron",
+"name": "Radiant Diablos",
 "cost": 3,
-"image": "accaea630d81a1e031eb981965945a4a.png",
+"image": "f815af3c7312a1dd433a63d0051d8a65.png",
 "sets": [
 "Ink of Dragon"
 ],
@@ -1839,7 +1839,7 @@
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Diablos, Odogaron, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Black Diablos, Radiant Diablos, Hornetaur, Barnos. Active sets: Ink of Dragon x4; Kushala Daora's Tempest x2."
 ]
 }
 ]
@@ -2100,8 +2100,8 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -2114,19 +2114,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -2171,7 +2171,7 @@
 "Thunder Damage Up Lv3 gives +9% Thunder damage against regular monsters.",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Great Girros's Command (3 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 },
 {
@@ -2388,8 +2388,8 @@
 }
 ],
 "defense": 964,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -2402,19 +2402,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -2459,7 +2459,7 @@
 "Thunder Damage Up Lv5 gives +40% Thunder damage against Radiant monsters (only +16% against regular ones).",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.); Stamina Conversion Lv3 (The triggering stamina-cost attack deals +14% damage.)",
 "Set bonus active - Great Girros's Command (4 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 }
 ]
@@ -2732,8 +2732,8 @@
 }
 ],
 "defense": 960,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -2746,19 +2746,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -2803,7 +2803,7 @@
 "Weapon skills: Offensive Defense Lv7 (Elemental attack +50. After a Perfect Guard: damage +31% for 30s.); Pierce Lv4 (Elemental attack +25. After 3 hits on the same part within 8s: damage +16% for 30s.); Guard Technique Lv1 (Slightly reduces impact when guarding.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Paolumu's Presence (2 pieces): Health Recovery +1: Gray health recovers 2x faster after taking damage.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 },
 {
@@ -3058,8 +3058,8 @@
 }
 ],
 "defense": 970,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -3072,19 +3072,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -3131,7 +3131,7 @@
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Black Diablos's Rampart (2 pieces): Sturdy Guard +1: Lets you guard normally unblockable attacks.",
 "Set bonus active - Paolumu's Presence (2 pieces): Health Recovery +1: Gray health recovers 2x faster after taking damage.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 }
 ]
@@ -3402,18 +3402,18 @@
 }
 ],
 "defense": 964,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
 "sets": [
-"Kushala Daora's Tempest"
+"Ink of Frost"
 ],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with an Ice weapon, ice damage +7%."
 },
 {
 "name": "Nergigante",
@@ -3430,7 +3430,7 @@
 "cost": 3,
 "image": "5745a63638b0aebc658bf096b0539de6.png",
 "sets": [
-"Ink of Frost"
+"Ink of Resonance"
 ],
 "stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
 "coreEffect": ""
@@ -3446,11 +3446,11 @@
 "coreEffect": ""
 },
 {
-"name": "Gajau",
+"name": "Jagras",
 "cost": 1,
-"image": "79c6733d0514d9f6144c3629017ea132.png",
+"image": "a74b29ccd633f906dc5e5fde7a71814b.png",
 "sets": [
-"Ink of Frost"
+"Ink of Resonance"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -3463,9 +3463,9 @@
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Resonance",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -3474,7 +3474,7 @@
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Intimidation Lv2 (While building stun: damage +7% for 15s.)",
 "Critical power: Weakspot Exploit Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Nergigante, Radobaan, Kelbi, Gajau. Active sets: Ink of Frost x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Legiana, Nergigante, Radobaan, Kelbi, Jagras. Active sets: Ink of Frost x4; Ink of Resonance x2."
 ]
 },
 {
@@ -3684,18 +3684,18 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
+"name": "Legiana",
+"cost": 4,
+"image": "f59609fa5e31e3c7e0cb0d06bf3066d8.png",
 "sets": [
-"Kushala Daora's Tempest"
+"Ink of Frost"
 ],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with an Ice weapon, ice damage +7%."
 },
 {
 "name": "Nergigante",
@@ -3712,7 +3712,7 @@
 "cost": 3,
 "image": "5745a63638b0aebc658bf096b0539de6.png",
 "sets": [
-"Ink of Frost"
+"Ink of Resonance"
 ],
 "stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
 "coreEffect": ""
@@ -3728,11 +3728,11 @@
 "coreEffect": ""
 },
 {
-"name": "Gajau",
+"name": "Jagras",
 "cost": 1,
-"image": "79c6733d0514d9f6144c3629017ea132.png",
+"image": "a74b29ccd633f906dc5e5fde7a71814b.png",
 "sets": [
-"Ink of Frost"
+"Ink of Resonance"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -3745,9 +3745,9 @@
 "text": "2-piece: Ice damage +5%.  4-piece: After hitting a monster, ice damage +24% for 8s."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Resonance",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -3755,7 +3755,7 @@
 "Ice Damage Up Lv5 gives +40% Ice damage against Radiant monsters (only +16% against regular ones).",
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Intimidation Lv2 (While building stun: damage +7% for 15s.)",
 "Critical power: Weakspot Exploit Lv2 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Nergigante, Radobaan, Kelbi, Gajau. Active sets: Ink of Frost x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Legiana, Nergigante, Radobaan, Kelbi, Jagras. Active sets: Ink of Frost x4; Ink of Resonance x2."
 ]
 }
 ]
@@ -3998,33 +3998,33 @@
 ],
 "sets": [],
 "defense": 962,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
-"sets": [
-"Kushala Daora's Tempest"
-],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
-},
-{
-"name": "Radiant Barroth",
-"cost": 3,
-"image": "3324e82a4b42a04335937af407f11a73.png",
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
 "sets": [
 "Ink of Water"
+],
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a water weapon, water damage +7%."
+},
+{
+"name": "Rathalos",
+"cost": 3,
+"image": "e649449a958552684ab6d95ef6a1f7a0.png",
+"sets": [
+"Ink of Combat"
 ],
 "stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Jyuratodus",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
 "Ink of Water"
 ],
@@ -4042,11 +4042,11 @@
 "coreEffect": ""
 },
 {
-"name": "Gajau",
+"name": "Jagras",
 "cost": 1,
-"image": "79c6733d0514d9f6144c3629017ea132.png",
+"image": "a74b29ccd633f906dc5e5fde7a71814b.png",
 "sets": [
-"Ink of Water"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -4059,16 +4059,16 @@
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Ammo Enhancement Lv4 (Elemental attack +25. Normal, Spread and Pierce ammo damage +16%.); Airborne Lv3 ()",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Barroth, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Barroth, Rathalos, Radiant Barroth, Apceros, Jagras. Active sets: Ink of Water x4; Ink of Combat x2."
 ]
 },
 {
@@ -4292,33 +4292,33 @@
 }
 ],
 "defense": 960,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
-"sets": [
-"Kushala Daora's Tempest"
-],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
-},
-{
-"name": "Radiant Barroth",
-"cost": 3,
-"image": "3324e82a4b42a04335937af407f11a73.png",
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
 "sets": [
 "Ink of Water"
+],
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a water weapon, water damage +7%."
+},
+{
+"name": "Rathalos",
+"cost": 3,
+"image": "e649449a958552684ab6d95ef6a1f7a0.png",
+"sets": [
+"Ink of Combat"
 ],
 "stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Jyuratodus",
+"name": "Radiant Barroth",
 "cost": 3,
-"image": "16bb066fc6a41fdd4fbd8a24f6702a28.png",
+"image": "3324e82a4b42a04335937af407f11a73.png",
 "sets": [
 "Ink of Water"
 ],
@@ -4336,11 +4336,11 @@
 "coreEffect": ""
 },
 {
-"name": "Gajau",
+"name": "Jagras",
 "cost": 1,
-"image": "79c6733d0514d9f6144c3629017ea132.png",
+"image": "a74b29ccd633f906dc5e5fde7a71814b.png",
 "sets": [
-"Ink of Water"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -4353,9 +4353,9 @@
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -4363,7 +4363,7 @@
 "Water Damage Up Lv7 gives +70% Water damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Combo Enhancement Lv5 (Landing 5 hits within 3s: damage +20% for 12s.)",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Barroth, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Barroth, Rathalos, Radiant Barroth, Apceros, Jagras. Active sets: Ink of Water x4; Ink of Combat x2."
 ]
 }
 ]
@@ -4624,18 +4624,18 @@
 }
 ],
 "defense": 968,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
-"Kushala Daora's Tempest"
+"Ink of Thunder"
 ],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a thunder weapon, thunder damage +7%."
 },
 {
 "name": "Radiant Tobi-Kadachi",
@@ -4658,21 +4658,21 @@
 "coreEffect": ""
 },
 {
-"name": "Vespoid",
+"name": "Girros",
 "cost": 1,
-"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"image": "5bfd33ab00e8941773ddddca2d29841b.png",
 "sets": [
-"Ink of Thunder"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
 },
 {
-"name": "Mernos",
+"name": "Warrior Atecoli",
 "cost": 1,
-"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
+"image": "e8a56c1b306268d635aea300b302fe24.png",
 "sets": [
-"Ink of Thunder"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -4685,9 +4685,9 @@
 "text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -4695,7 +4695,7 @@
 "Weapon skills: Charged Power Shot Lv7 (Elemental attack +50. While holding a charge level: damage +37%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Critical Element Lv2, Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (2 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Tobi-Kadachi, Radiant Tzitzi-Ya-Ku, Vespoid, Mernos. Active sets: Ink of Thunder x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Tobi-Kadachi, Radiant Tobi-Kadachi, Radiant Tzitzi-Ya-Ku, Girros, Warrior Atecoli. Active sets: Ink of Thunder x4; Ink of Combat x2."
 ]
 },
 {
@@ -4932,18 +4932,18 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
-"Kushala Daora's Tempest"
+"Ink of Thunder"
 ],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a thunder weapon, thunder damage +7%."
 },
 {
 "name": "Radiant Tobi-Kadachi",
@@ -4966,21 +4966,21 @@
 "coreEffect": ""
 },
 {
-"name": "Vespoid",
+"name": "Girros",
 "cost": 1,
-"image": "0ba6e7a1e894a196c26d036adddf13fd.png",
+"image": "5bfd33ab00e8941773ddddca2d29841b.png",
 "sets": [
-"Ink of Thunder"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
 },
 {
-"name": "Mernos",
+"name": "Warrior Atecoli",
 "cost": 1,
-"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
+"image": "e8a56c1b306268d635aea300b302fe24.png",
 "sets": [
-"Ink of Thunder"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -4993,9 +4993,9 @@
 "text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -5004,7 +5004,7 @@
 "Weapon skills: Charged Power Shot Lv4 (While holding a charge level: damage +19%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.); Ballistics Lv1 (Ammo and arrows reach full power at a shorter range.)",
 "Critical power: Critical Element Lv2, Insight Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Tobi-Kadachi, Radiant Tzitzi-Ya-Ku, Vespoid, Mernos. Active sets: Ink of Thunder x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Tobi-Kadachi, Radiant Tobi-Kadachi, Radiant Tzitzi-Ya-Ku, Girros, Warrior Atecoli. Active sets: Ink of Thunder x4; Ink of Combat x2."
 ]
 }
 ]
@@ -5234,33 +5234,33 @@
 }
 ],
 "defense": 964,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
-"sets": [
-"Kushala Daora's Tempest"
-],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
-},
-{
-"name": "Radiant Tobi-Kadachi",
-"cost": 3,
-"image": "3e8db9f5a88aed85224990628920b679.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Thunder"
+],
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a thunder weapon, thunder damage +7%."
+},
+{
+"name": "Rathalos",
+"cost": 3,
+"image": "e649449a958552684ab6d95ef6a1f7a0.png",
+"sets": [
+"Ink of Combat"
 ],
 "stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Tzitzi-Ya-Ku",
+"name": "Radiant Tobi-Kadachi",
 "cost": 3,
-"image": "e04ea5d19110b0665456f9de177ca660.png",
+"image": "3e8db9f5a88aed85224990628920b679.png",
 "sets": [
 "Ink of Thunder"
 ],
@@ -5278,11 +5278,11 @@
 "coreEffect": ""
 },
 {
-"name": "Mernos",
+"name": "Girros",
 "cost": 1,
-"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
+"image": "5bfd33ab00e8941773ddddca2d29841b.png",
 "sets": [
-"Ink of Thunder"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -5295,9 +5295,9 @@
 "text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -5305,7 +5305,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Immovable Stance Lv5 (After ferocity triggers: damage +20% for 30s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Radobaan's Bulwark (3 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Tobi-Kadachi, Radiant Tzitzi-Ya-Ku, Vespoid, Mernos. Active sets: Ink of Thunder x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Tobi-Kadachi, Rathalos, Radiant Tobi-Kadachi, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Combat x2."
 ]
 },
 {
@@ -5518,33 +5518,33 @@
 }
 ],
 "defense": 962,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
-"sets": [
-"Kushala Daora's Tempest"
-],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
-},
-{
-"name": "Radiant Tobi-Kadachi",
-"cost": 3,
-"image": "3e8db9f5a88aed85224990628920b679.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Thunder"
+],
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a thunder weapon, thunder damage +7%."
+},
+{
+"name": "Rathalos",
+"cost": 3,
+"image": "e649449a958552684ab6d95ef6a1f7a0.png",
+"sets": [
+"Ink of Combat"
 ],
 "stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Tzitzi-Ya-Ku",
+"name": "Radiant Tobi-Kadachi",
 "cost": 3,
-"image": "e04ea5d19110b0665456f9de177ca660.png",
+"image": "3e8db9f5a88aed85224990628920b679.png",
 "sets": [
 "Ink of Thunder"
 ],
@@ -5562,11 +5562,11 @@
 "coreEffect": ""
 },
 {
-"name": "Mernos",
+"name": "Girros",
 "cost": 1,
-"image": "ec4ee8092975061be19eb3a8a3940c3d.png",
+"image": "5bfd33ab00e8941773ddddca2d29841b.png",
 "sets": [
-"Ink of Thunder"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -5579,9 +5579,9 @@
 "text": "2-piece: Thunder damage +5%.  4-piece: After damaging monsters, thunder damage +5% for 12s (up to 5 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -5590,7 +5590,7 @@
 "Weapon skills: Charge Enhancement Lv5 (After a charged slash or blunt hit, damage +20% for 15s.); Immovable Stance Lv2 (After ferocity triggers: damage +8% for 30s.)",
 "Set bonus active - Radobaan's Bulwark (2 pieces): Iron Skin +1: Defense Down lasts 50% shorter.",
 "Set bonus active - Great Girros's Command (2 pieces): Buddy Boost +1: Buddy damage x1.1.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Tobi-Kadachi, Radiant Tzitzi-Ya-Ku, Vespoid, Mernos. Active sets: Ink of Thunder x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Tobi-Kadachi, Rathalos, Radiant Tobi-Kadachi, Vespoid, Girros. Active sets: Ink of Thunder x4; Ink of Combat x2."
 ]
 }
 ]
@@ -5820,8 +5820,8 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -5834,19 +5834,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -5890,7 +5890,7 @@
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Fire Damage Up Lv5 gives +16% Fire damage against regular monsters.",
 "Weapon skills: Flash Draw Lv3 (After a Draw attack: damage +12% for 30s.)",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Ink of Flames x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Ink of Flames x2."
 ]
 },
 {
@@ -6114,8 +6114,8 @@
 }
 ],
 "defense": 968,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -6128,19 +6128,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -6185,7 +6185,7 @@
 "Fire Damage Up Lv7 gives +70% Fire damage against Radiant monsters (only +28% against regular ones).",
 "Weapon skills: Flash Draw Lv3 (After a Draw attack: damage +12% for 30s.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Ink of Flames x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Ink of Flames x2."
 ]
 }
 ]
@@ -6447,8 +6447,8 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -6461,19 +6461,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Rathian",
-"cost": 3,
-"image": "f36f12e45c4279cf2935275576acd622.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Rathalos",
+"name": "Rathian",
 "cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"image": "f36f12e45c4279cf2935275576acd622.png",
 "sets": [
 "Ink of Flames"
 ],
@@ -6519,7 +6519,7 @@
 "Weapon skills: Combo Enhancement Lv6 (Landing 5 hits within 3s: damage +24% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Rathian, Radiant Rathalos, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Radiant Kulu-Ya-Ku, Rathian, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
 ]
 },
 {
@@ -6754,8 +6754,8 @@
 }
 ],
 "defense": 968,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -6768,19 +6768,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Rathian",
-"cost": 3,
-"image": "f36f12e45c4279cf2935275576acd622.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Rathalos",
+"name": "Rathian",
 "cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"image": "f36f12e45c4279cf2935275576acd622.png",
 "sets": [
 "Ink of Flames"
 ],
@@ -6826,7 +6826,7 @@
 "Weapon skills: Combo Enhancement Lv3 (Landing 5 hits within 3s: damage +12% for 12s.); Demonic Strength Lv2 (While in Demon Mode: damage +8%.)",
 "Critical power: Critical Element Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Odogaron's Surge (2 pieces): Rejuvenation +1: Health auto-recovers up to 75.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Rathian, Radiant Rathalos, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Radiant Kulu-Ya-Ku, Rathian, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
 ]
 }
 ]
@@ -7057,18 +7057,18 @@
 ],
 "sets": [],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
 "sets": [
-"Kushala Daora's Tempest"
+"Ink of Water"
 ],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a water weapon, water damage +7%."
 },
 {
 "name": "Radiant Barroth",
@@ -7091,21 +7091,21 @@
 "coreEffect": ""
 },
 {
-"name": "Apceros",
+"name": "Warrior Atecoli",
 "cost": 1,
-"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"image": "e8a56c1b306268d635aea300b302fe24.png",
 "sets": [
-"Ink of Water"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
 },
 {
-"name": "Gajau",
+"name": "Jagras",
 "cost": 1,
-"image": "79c6733d0514d9f6144c3629017ea132.png",
+"image": "a74b29ccd633f906dc5e5fde7a71814b.png",
 "sets": [
-"Ink of Water"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -7118,16 +7118,16 @@
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
 "Built for regular (non-Radiant) monsters: element skills give a smaller bonus here, so this build leans on affinity, weapon skills and critical hits.",
 "Weapon skills: Counter Boost Lv6 (After a Perfect Evade or Parry: damage +24% for 20s.); Pierce Lv4 (Elemental attack +25. After 3 hits on the same part within 8s: damage +16% for 30s.); Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.)",
 "Critical power: Battle Spirit Lv1 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Barroth, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Barroth, Radiant Barroth, Radiant Jyuratodus, Warrior Atecoli, Jagras. Active sets: Ink of Water x4; Ink of Combat x2."
 ]
 },
 {
@@ -7325,18 +7325,18 @@
 ],
 "sets": [],
 "defense": 962,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
-"name": "Kushala Daora",
-"cost": 3,
-"image": "3882398c72dd349671db569a8df0837a.png",
+"name": "Barroth",
+"cost": 4,
+"image": "3c757f37db8ca026455401bd9c1faeda.png",
 "sets": [
-"Kushala Daora's Tempest"
+"Ink of Water"
 ],
-"stats": "Main stats (fixed): Elemental damage +8.5%, Ultimate charge +5.8%",
-"coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
+"coreEffect": "Core effect: When equipped with a water weapon, water damage +7%."
 },
 {
 "name": "Radiant Barroth",
@@ -7359,21 +7359,21 @@
 "coreEffect": ""
 },
 {
-"name": "Apceros",
+"name": "Warrior Atecoli",
 "cost": 1,
-"image": "95fd4dc62699b9a90129c4a40246acbb.png",
+"image": "e8a56c1b306268d635aea300b302fe24.png",
 "sets": [
-"Ink of Water"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
 },
 {
-"name": "Gajau",
+"name": "Jagras",
 "cost": 1,
-"image": "79c6733d0514d9f6144c3629017ea132.png",
+"image": "a74b29ccd633f906dc5e5fde7a71814b.png",
 "sets": [
-"Ink of Water"
+"Ink of Combat"
 ],
 "stats": "Main stats: 2 of Elemental damage +3.1-6.3%, Affinity +1.8-3.6%, Ultimate charge +1.8-3.6%",
 "coreEffect": ""
@@ -7386,9 +7386,9 @@
 "text": "2-piece: Water damage +5%.  4-piece: Each time a squadmate uses an ultimate, water damage +6% for 60s (up to 4 stacks)."
 },
 {
-"name": "Kushala Daora's Tempest",
+"name": "Ink of Combat",
 "count": 2,
-"text": "2-piece: Elemental damage +3%, rising to 10% while the monster is suppressed (Season 0 only)."
+"text": "2-piece: Affinity +5%."
 }
 ],
 "why": [
@@ -7396,7 +7396,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Pierce Lv4 (Elemental attack +25. After 3 hits on the same part within 8s: damage +16% for 30s.); Counter Boost Lv2 (After a Perfect Evade or Parry: damage +8% for 20s.); Guard Technique Lv1 (Slightly reduces impact when guarding.)",
 "Critical power: Battle Spirit Lv2 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Radiant Barroth, Radiant Jyuratodus, Apceros, Gajau. Active sets: Ink of Water x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Barroth, Radiant Barroth, Radiant Jyuratodus, Warrior Atecoli, Jagras. Active sets: Ink of Water x4; Ink of Combat x2."
 ]
 }
 ]
@@ -7669,8 +7669,8 @@
 }
 ],
 "defense": 968,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -7683,19 +7683,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -7740,7 +7740,7 @@
 "Weapon skills: Charged Power Shot Lv7 (Elemental attack +50. While holding a charge level: damage +37%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Critical Element Lv2, Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (2 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 },
 {
@@ -7970,8 +7970,8 @@
 ],
 "sets": [],
 "defense": 964,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -7984,19 +7984,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -8041,7 +8041,7 @@
 "Water Damage Up Lv6 gives +50% Water damage against Radiant monsters (only +20% against regular ones).",
 "Weapon skills: Charged Power Shot Lv2 (While holding a charge level: damage +9%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Unshaken Resolve Lv1 (Damage +3% during status ailments or Radiant Frenzy; Frenzy penalty 20% shorter.)",
 "Critical power: Critical Element Lv2, Unleashed Lv1 - affinity keeps Critical Element triggering.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 }
 ]
@@ -8293,8 +8293,8 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -8307,19 +8307,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Rathian",
-"cost": 3,
-"image": "f36f12e45c4279cf2935275576acd622.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Rathalos",
+"name": "Rathian",
 "cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"image": "f36f12e45c4279cf2935275576acd622.png",
 "sets": [
 "Ink of Flames"
 ],
@@ -8365,7 +8365,7 @@
 "Weapon skills: Charge Enhancement Lv6 (After a charged slash or blunt hit, damage +24% for 15s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.)",
 "Critical power: Critical Element Lv3 - affinity keeps Critical Element triggering.",
 "Set bonus active - Rathalos's Fervor (3 pieces): Critical Element +1: +5% elemental damage on critical hits.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Rathian, Radiant Rathalos, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Radiant Kulu-Ya-Ku, Rathian, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
 ]
 },
 {
@@ -8573,8 +8573,8 @@
 }
 ],
 "defense": 968,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Ruger Aidal",
@@ -8587,19 +8587,19 @@
 "coreEffect": "Core effect: When equipped with a fire weapon, fire damage +15% (Season 0 only)."
 },
 {
-"name": "Rathian",
-"cost": 3,
-"image": "f36f12e45c4279cf2935275576acd622.png",
+"name": "Radiant Kulu-Ya-Ku",
+"cost": 4,
+"image": "738ffa5e58a6de6b1f11c990ccefd36d.png",
 "sets": [
 "Ink of Flames"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Rathalos",
+"name": "Rathian",
 "cost": 3,
-"image": "5498322ec258915262c49cbafd48e4bc.png",
+"image": "f36f12e45c4279cf2935275576acd622.png",
 "sets": [
 "Ink of Flames"
 ],
@@ -8645,7 +8645,7 @@
 "Weapon skills: Charge Enhancement Lv3 (After a charged slash or blunt hit, damage +12% for 15s.); Wrecker Lv2 (After staggering a monster or breaking a part with a Great Sword: damage +3% for 60s (Lv1). Higher levels are stronger.)",
 "Critical power: Critical Element Lv3 - affinity keeps Critical Element triggering.",
 "Set bonus active - Rathalos's Fervor (4 pieces): Critical Element +1: +5% elemental damage on critical hits.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Ruger Aidal, Rathian, Radiant Rathalos, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Ruger Aidal, Radiant Kulu-Ya-Ku, Rathian, Jagras, Girros. Active sets: Ink of Flames x4; Ink of Combat x2."
 ]
 }
 ]
@@ -8897,8 +8897,8 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -8911,19 +8911,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -8969,7 +8969,7 @@
 "Weapon skills: Charged Power Shot Lv7 (Elemental attack +50. While holding a charge level: damage +37%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.); Ballistics Lv1 (Ammo and arrows reach full power at a shorter range.)",
 "Critical power: Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (3 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 },
 {
@@ -9177,8 +9177,8 @@
 }
 ],
 "defense": 966,
-"visagePattern": "33311",
-"visageCost": 11,
+"visagePattern": "43311",
+"visageCost": 12,
 "visages": [
 {
 "name": "Kushala Daora",
@@ -9191,19 +9191,19 @@
 "coreEffect": "Core effect: Elemental damage +10%, increased to 18% against a monster's broken parts (Season 0 only)."
 },
 {
-"name": "Pukei-Pukei",
-"cost": 3,
-"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
+"name": "Tobi-Kadachi",
+"cost": 4,
+"image": "ad9256c944f83f74d68109c71cfd3f41.png",
 "sets": [
 "Ink of Grace"
 ],
-"stats": "Main stats: Elemental damage +4.9-9.7%, Ultimate charge +3.4-6.7%",
+"stats": "Main stats: Affinity +3.5-7.0%, Ultimate charge +3.6-7.2%",
 "coreEffect": ""
 },
 {
-"name": "Radiant Pukei-Pukei",
+"name": "Pukei-Pukei",
 "cost": 3,
-"image": "675b7af3c0e67567f18568baff5a8f34.png",
+"image": "b9441e2dc0fd8b8b355fd0e46ebffd19.png",
 "sets": [
 "Ink of Grace"
 ],
@@ -9249,7 +9249,7 @@
 "Weapon skills: Charged Power Shot Lv5 (While holding a charge level: damage +24%.); Bow Skill Boost Lv2 (Bow Skill 1, 2 and 3 damage +8%.)",
 "Critical power: Weakspot Exploit Lv1, Insight Lv1, Unleashed Lv1 - affinity keeps Critical Element triggering.",
 "Set bonus active - Legiana Blessing (3 pieces): Blessing +1: 25% chance to cut incoming damage by 15%.",
-"Visages 33311 (cost 11/12), all Superior (gold), Core slot first: Kushala Daora, Pukei-Pukei, Radiant Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
+"Visages 43311 (cost 12/12), all Superior (gold), Core slot first: Kushala Daora, Tobi-Kadachi, Pukei-Pukei, Kelbi, Raphinos. Active sets: Ink of Grace x4; Kushala Daora's Tempest x2."
 ]
 }
 ]
